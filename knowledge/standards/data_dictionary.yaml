@@ -1,0 +1,1836 @@
+# Provena data dictionary — the single source of wording.
+# Every database enum value, API code, field label and interface text comes from here.
+# Codes are English; every entry has an English (en) and Chinese (zh) label.
+# Personal project simulation: no real bank, staff or customer is represented.
+
+meta:
+  dictionary_version: "1.0"
+  metadata_standard_version: "1.3"
+  licence: CC BY 4.0
+
+# ---------------------------------------------------------------------------
+# Enumerations (database CHECK constraints are generated from these lists)
+# ---------------------------------------------------------------------------
+enums:
+  asset_type:
+    POLICY: {en: Policy, zh: 政策}
+    STANDARD: {en: Standard, zh: 标准}
+    PROCEDURE: {en: Procedure, zh: 程序}
+    GUIDANCE: {en: Guidance, zh: 指引}
+    FAQ: {en: FAQ, zh: 常见问答}
+    EXTERNAL_REGULATION: {en: External Regulation, zh: 外部监管规定}
+    EXTERNAL_STANDARD: {en: External Standard, zh: 外部标准}
+  normative_status:
+    MANDATORY: {en: Mandatory, zh: 强制性}
+    ADVISORY: {en: Advisory, zh: 建议性}
+  business_domain:
+    CDD: {en: Customer Due Diligence, zh: 客户尽职调查}
+    EDD: {en: Enhanced Due Diligence, zh: 强化尽调}
+    SCREENING: {en: Screening, zh: 筛查}
+    TM: {en: Transaction Monitoring, zh: 交易监测}
+  region:
+    ALL: {en: All Regions, zh: 全部地区}
+    US: {en: United States, zh: 美国}
+    UK: {en: United Kingdom, zh: 英国}
+    HK: {en: Hong Kong, zh: 中国香港}
+  language:
+    EN: {en: English, zh: 英文}
+    ZH: {en: Chinese, zh: 中文}
+    ZH_EN: {en: Chinese and English, zh: 中英双语}
+  change_type:
+    MAJOR: {en: Major, zh: 重大修订}
+    MINOR: {en: Minor, zh: 一般修订}
+    EDITORIAL: {en: Editorial, zh: 文字修订}
+  lifecycle_status:
+    DRAFT: {en: Draft, zh: 草稿}
+    APPROVED: {en: Approved, zh: 已批准}
+    PENDING_EFFECTIVE: {en: Pending Effective, zh: 待生效}
+    EFFECTIVE: {en: Effective, zh: 现行}
+    SUPERSEDED: {en: Superseded, zh: 已取代}
+    EXPIRED: {en: Expired, zh: 已到期}
+    WITHDRAWN: {en: Withdrawn, zh: 已废止}
+    ARCHIVED: {en: Archived, zh: 已归档}
+  withdrawal_reason:
+    REPEALED: {en: Repealed, zh: 废止}
+    CONSOLIDATED: {en: Consolidated, zh: 已合并}
+    NOT_APPLICABLE: {en: No Longer Applicable, zh: 不再适用}
+  source_type:
+    INTERNAL: {en: Internal, zh: 内部制定}
+    REGULATOR: {en: Regulator, zh: 监管机构}
+    STANDARD_SETTER: {en: Standard Setter, zh: 标准制定机构}
+    ADVISORY_RECORD: {en: Advisory Record, zh: 咨询记录}
+  licence_type:
+    INTERNAL_USE: {en: Internal Use, zh: 内部使用}
+    PUBLIC_DOMAIN: {en: Public Domain, zh: 公有领域}
+    OGL: {en: Open Government Licence, zh: 开放政府许可}
+    CC_BY: {en: Creative Commons Attribution, zh: 知识共享署名许可}
+    TERMS_OF_USE: {en: Terms of Use, zh: 网站使用条款}
+    COPYRIGHT_RESTRICTED: {en: Copyright Restricted, zh: 版权受限}
+  yes_no:
+    "YES": {en: "Yes", zh: 是}
+    "NO": {en: "No", zh: 否}
+  yes_no_conditional:
+    "YES": {en: "Yes", zh: 是}
+    "NO": {en: "No", zh: 否}
+    CONDITIONAL: {en: Conditional, zh: 有条件}
+  licence_review_status:
+    PENDING: {en: Pending, zh: 待审查}
+    APPROVED: {en: Approved, zh: 已通过}
+    REJECTED: {en: Rejected, zh: 未通过}
+  classification:
+    PUBLIC: {en: Public, zh: 公开}
+    GENERAL: {en: General, zh: 一般}
+    RESTRICTED: {en: Restricted, zh: 内部受限}
+    CONFIDENTIAL: {en: Confidential, zh: 机密}
+  machine_readability:
+    NATIVE_TEXT: {en: Native Text, zh: 原生文本}
+    SCANNED: {en: Scanned, zh: 扫描件}
+    MIXED: {en: Mixed, zh: 混合}
+  extraction_quality:
+    HIGH: {en: High, zh: 高}
+    MEDIUM: {en: Medium, zh: 中}
+    LOW: {en: Low, zh: 低}
+  ingestion_status:
+    PENDING: {en: Pending, zh: 待接入}
+    IN_PROGRESS: {en: In Progress, zh: 接入中}
+    COMPLETED: {en: Completed, zh: 已完成}
+    FAILED: {en: Failed, zh: 失败}
+  index_status:
+    NOT_INDEXED: {en: Not Indexed, zh: 未索引}
+    STAGING: {en: Staging, zh: 测试环境}
+    PRODUCTION: {en: Production, zh: 生产环境}
+    REMOVED: {en: Removed, zh: 已撤下}
+  change_marker:
+    NEW: {en: New, zh: 新增}
+    MODIFIED: {en: Modified, zh: 修订}
+    DELETED: {en: Deleted, zh: 删除}
+    UNCHANGED: {en: Unchanged, zh: 未变更}
+    EDITORIAL: {en: Editorial (no substantive change), zh: 文字调整（无实质变更）}
+  term_status:
+    DRAFT: {en: Draft, zh: 草稿}
+    EFFECTIVE: {en: Effective, zh: 现行}
+    DEPRECATED: {en: Deprecated, zh: 已停用}
+  request_type:
+    NEW_ASSET: {en: New Knowledge, zh: 新增知识}
+    NEW_VERSION: {en: New Version, zh: 新版本}
+    EXTENSION: {en: Extension, zh: 延期}
+    WITHDRAWAL: {en: Withdrawal, zh: 废止}
+    CHANGE_REQUEST: {en: Change Request, zh: 变更申请}
+    FIELD_CHANGE: {en: Field Change, zh: 字段变更}
+  workflow_stage:
+    SUBMISSION: {en: Submission, zh: 提交}
+    CATALOGUING: {en: Cataloguing, zh: 编目}
+    APPROVAL: {en: Approval, zh: 批准}
+    INGESTION: {en: Ingestion, zh: 接入}
+    ACCEPTANCE: {en: Acceptance, zh: 验收}
+    RELEASE: {en: Release, zh: 发布}
+    ASSESSMENT: {en: Assessment, zh: 评估}
+    IMPLEMENTATION: {en: Implementation, zh: 实施}
+    BACKFILL: {en: Backfill, zh: 回填}
+    ENABLEMENT: {en: Enablement, zh: 启用}
+    COMPLETED: {en: Completed, zh: 已完成}
+    RECALLED: {en: Recalled, zh: 已撤回}
+  request_status:
+    DRAFT: {en: Draft, zh: 草稿}
+    RETURNED: {en: Returned, zh: 被退回}
+    CATALOGUING: {en: To catalogue, zh: 待编目}
+    APPROVAL: {en: To approve, zh: 待批准}
+    INGESTION: {en: To ingest, zh: 待接入}
+    ACCEPTANCE: {en: To accept, zh: 待验收}
+    RELEASE: {en: To release, zh: 待发布}
+    ASSESSMENT: {en: To assess, zh: 待评估}
+    IMPLEMENTATION: {en: To implement, zh: 待实施}
+    BACKFILL: {en: To backfill, zh: 待回填}
+    ENABLEMENT: {en: To enable, zh: 待启用}
+    PENDING_EFFECTIVE: {en: "Released, pending effective", zh: 已发布待生效}
+    EFFECTIVE: {en: Effective, zh: 已生效}
+    RECALLED: {en: Withdrawn, zh: 已撤回}
+    CORRECTION: {en: Correction request, zh: 更正请求}
+  lifecycle_group:
+    TO_SUBMIT: {en: To submit, zh: 待提交}
+    IN_PROGRESS: {en: In progress, zh: 进行中}
+    PENDING_EFFECTIVE: {en: "Released, pending effective", zh: 已发布待生效}
+    EFFECTIVE: {en: Effective, zh: 已生效}
+    RECALLED: {en: Withdrawn, zh: 已撤回}
+  reminder_kind:
+    EFFECTIVE_SOON: {en: Taking effect, zh: 即将生效}
+    EXPIRY_SOON: {en: Expiring, zh: 即将到期}
+    REVIEW_DUE: {en: Review due, zh: 复审将到期}
+    REVIEW_OVERDUE: {en: Review overdue, zh: 复审已逾期}
+  inbox_kind:
+    POLICY_QUERY: {en: Policy query, zh: 政策咨询}
+    TICKET: {en: Feedback ticket, zh: 反馈工单}
+    GAP: {en: Knowledge gap, zh: 知识缺口}
+    FIX_INDEX: {en: Retrieval fix, zh: 检索修正}
+    TERM_FEEDBACK: {en: Term feedback, zh: 术语反馈}
+    GRAPH_FEEDBACK: {en: Graph feedback, zh: 图谱反馈}
+    ANSWERED: {en: Answered, zh: 已答复}
+  workflow_action:
+    SUBMIT: {en: Submit, zh: 提交}
+    COMPLETE_CATALOGUING: {en: Complete Cataloguing, zh: 完成编目}
+    APPROVE: {en: Approve, zh: 批准}
+    COMPLETE_INGESTION: {en: Complete Ingestion, zh: 完成接入}
+    ACCEPT: {en: Accept, zh: 验收通过}
+    RELEASE: {en: Release, zh: 发布}
+    COMPLETE_ASSESSMENT: {en: Complete Assessment, zh: 完成评估}
+    COMPLETE_IMPLEMENTATION: {en: Complete Implementation, zh: 完成实施}
+    COMPLETE_BACKFILL: {en: Complete Backfill, zh: 完成回填}
+    ENABLE: {en: Enable, zh: 启用}
+    RETURN: {en: Return, zh: 退回}
+    RECALL: {en: Recall, zh: 撤回}
+  release_status:
+    PENDING: {en: Pending, zh: 待执行}
+    RELEASED: {en: Released, zh: 已发布}
+    ROLLED_BACK: {en: Rolled Back, zh: 已回滚}
+  consultation_type:
+    POLICY_QUERY: {en: Policy Query, zh: 政策咨询}
+    TERM_FEEDBACK: {en: Term Feedback, zh: 术语反馈}
+    GRAPH_FEEDBACK: {en: Graph Feedback, zh: 图谱反馈}
+  consultation_status:
+    DRAFT: {en: Draft, zh: 草稿}
+    SUBMITTED: {en: Submitted, zh: 已提交}
+    ANSWERED: {en: Answered, zh: 已答复}
+    CLOSED: {en: Closed, zh: 已关闭}
+  # Who fills a field / who handles a workflow stage
+  party:
+    VS: {en: Value Stream, zh: 价值流}
+    KM: {en: Knowledge Management, zh: 知识管理}
+    TT: {en: Tech Team, zh: 技术团队}
+    SYS: {en: System, zh: 系统}
+  role:
+    RELATIONSHIP_MANAGER: {en: Relationship Manager, zh: 客户经理}
+    CDD_ANALYST: {en: CDD Analyst, zh: 尽调分析}
+    VALUE_STREAM: {en: Value Stream, zh: 价值流}
+    KNOWLEDGE_MANAGEMENT: {en: Knowledge Management, zh: 知识管理}
+    TECH_TEAM: {en: Tech Team, zh: 技术团队}
+  department:
+    CORP_BANKING: {en: Corporate Banking, zh: 企业银行部}
+    OPS_CDD: {en: Operations / Due Diligence Centre, zh: 运营部 / 尽职调查中心}
+    RC_FCC: {en: Risk & Compliance / Financial Crime Compliance, zh: 风险与合规部 / 金融犯罪合规}
+    RC_KM: {en: Risk & Compliance / Knowledge Management, zh: 风险与合规部 / 知识管理}
+    KDE: {en: Knowledge & Data Engineering, zh: 知识与数据工程部}
+  interface:
+    ASSISTANT: {en: Knowledge Assistant, zh: 知识智能助手}
+    PLATFORM: {en: Knowledge Management Platform, zh: 知识管理平台}
+  field_status:
+    REQUESTED: {en: Requested, zh: 申请中}
+    ACTIVE: {en: Active, zh: 启用}
+    RETIRED: {en: Retired, zh: 停用}
+  field_scope:
+    CORE: {en: Core Field, zh: 核心字段}
+    EXTENSION: {en: Extension Field, zh: 扩展字段}
+  standard_status:
+    DRAFT: {en: Draft, zh: 草稿}
+    EFFECTIVE: {en: Effective, zh: 现行}
+    SUPERSEDED: {en: Superseded, zh: 已取代}
+  actor_kind:
+    ACCOUNT: {en: Account, zh: 账号}
+    SYSTEM: {en: System, zh: 系统}
+  version_mode:
+    CURRENT: {en: Current version, zh: 现行版本}
+    AS_OF: {en: As of a date, zh: 指定日期}
+    COMPARE: {en: Compare versions, zh: 版本对比}
+  eval_set_status:
+    CANDIDATE: {en: Candidate, zh: 待启用}
+    ACTIVE: {en: In use, zh: 使用中}
+    RETIRED: {en: Retired, zh: 已停用}
+  correction_status:
+    OPEN: {en: Open, zh: 待处理}
+    FIXED: {en: Fixed, zh: 已修正}
+    REJECTED: {en: Rejected, zh: 已拒绝}
+  field_data_type:
+    STRING: {en: Text, zh: 文本}
+    DATE: {en: Date, zh: 日期}
+    INTEGER: {en: Number, zh: 数字}
+    ENUM: {en: Choice list, zh: 选项}
+  model_slot:
+    ANSWER: {en: Answer model, zh: 回答模型}
+    HELPER: {en: Helper model, zh: 辅助模型}
+    EMBEDDING: {en: Embedding model, zh: 向量模型}
+    RERANK: {en: Reranker, zh: 重排模型}
+    PARSER: {en: Document parser, zh: 文档解析}
+    CHUNKER: {en: Chunking method, zh: 切分方法}
+    VECTOR_STORE: {en: Vector store, zh: 向量库}
+    GRAPH_STORE: {en: Graph store, zh: 图数据库}
+  model_location:
+    LOCAL: {en: Local, zh: 本地}
+    CLOUD: {en: Cloud, zh: 云端}
+  review_verdict:
+    CORRECT: {en: Correct, zh: 正确}
+    PARTIAL: {en: Partly correct, zh: 部分正确}
+    WRONG: {en: Wrong, zh: 错误}
+  usage_event_kind:
+    VIEW_SOURCE: {en: Source viewed, zh: 查看出处}
+  ops_kind:
+    GAP: {en: Knowledge gap, zh: 知识缺口}
+    TICKET: {en: Feedback ticket, zh: 反馈工单}
+  ops_status:
+    OPEN: {en: Open, zh: 待处理}
+    DONE: {en: Done, zh: 已处理}
+  ops_action:
+    TO_FAQ: {en: Add as FAQ, zh: 沉淀为常见问答}
+    ASK_VALUE_STREAM: {en: Ask the value stream to add or revise a source, zh: 请价值流新增或修订资料}
+    ADD_TERM: {en: Add or fix a term, zh: 补充或修正术语}
+    FIX_INDEX: {en: Ask the tech team to fix retrieval, zh: 请技术团队修正检索}
+    NO_ACTION: {en: No action needed, zh: 无需处理}
+  readiness_conclusion:
+    READY: {en: Ready, zh: 已就绪}
+    CONDITIONAL: {en: Ready with advice, zh: 有条件就绪}
+    NOT_READY: {en: Not ready, zh: 未就绪}
+  message_kind:
+    USER: {en: Message, zh: 消息}
+    SYSTEM: {en: System note, zh: 系统记录}
+  answer_feedback:
+    USEFUL: {en: Useful, zh: 有用}
+    WRONG: {en: Incorrect, zh: 有误}
+  question_intent:
+    IDENTITY: {en: About the Assistant, zh: 自我介绍}
+    SMALL_TALK: {en: Small Talk, zh: 闲聊}
+    ABUSE: {en: Inappropriate Request, zh: 不当请求}
+    POLICY_QUESTION: {en: Policy Question, zh: 业务问答}
+    OUT_OF_SCOPE: {en: Determination Declined, zh: 专业拒答}
+    TASK_ASSIST: {en: Task Assistance, zh: 方案协助}
+    DOCUMENT_PREP: {en: Document Preparation, zh: 资料准备}
+    HELP: {en: Usage Help, zh: 使用帮助}
+  system_component:
+    SCHEDULER: {en: daily job, zh: 每日任务}
+    DEMO_CLOCK: {en: demo clock, zh: 演示时钟}
+    RELEASE: {en: release, zh: 发布}
+  audit_object:
+    REQUEST: {en: Request, zh: 事项}
+    ASSET_VERSION: {en: Version, zh: 版本}
+    ACCOUNT: {en: Account, zh: 账号}
+    CONVERSATION: {en: Conversation, zh: 对话}
+    CONSULTATION: {en: Consultation, zh: 咨询}
+    EVAL_SET: {en: Evaluation set, zh: 评估集}
+    MODEL: {en: Model, zh: 模型}
+    INDEX: {en: Index, zh: 索引}
+    FIELD_REGISTRY: {en: Field, zh: 字段}
+    APP_SETTING: {en: Setting, zh: 系统设置}
+    QA_TURN: {en: Answer, zh: 回答}
+    RELEASE: {en: Release, zh: 发布}
+    GAP: {en: Knowledge gap, zh: 知识缺口}
+    TICKET: {en: Feedback ticket, zh: 反馈工单}
+  audit_action:
+    LOGIN: {en: Sign In, zh: 登录}
+    CREATE_REQUEST: {en: Create Request, zh: 新建申请}
+    WORKFLOW_ACTION: {en: Workflow Action, zh: 流程操作}
+    HIDE_CONVERSATION: {en: Remove Conversation from List, zh: 从列表删除对话}
+    UPDATE_CONSULTATION: {en: Update Consultation, zh: 更新咨询}
+    UPDATE_REQUEST: {en: Update Request Fields, zh: 修改申请字段}
+    UPLOAD_FILE: {en: Upload File, zh: 上传文件}
+    POST_MESSAGE: {en: Post Discussion Message, zh: 发表讨论}
+    REPLY_CONSULTATION: {en: Reply to Consultation, zh: 答复咨询}
+    REVIEW_ANSWER: {en: Sample-check Answer, zh: 抽检回答}
+    DISPOSE_ITEM: {en: Dispose Gap or Ticket, zh: 处置缺口或工单}
+    REOPEN_ITEM: {en: Reopen Gap or Ticket, zh: 重新打开缺口或工单}
+    BUILD_INDEX: {en: Build Index, zh: 构建索引}
+    CONFIGURE_MODEL: {en: Configure Model, zh: 配置模型}
+    RAISE_CORRECTION: {en: Raise Correction, zh: 提出更正}
+    FIX_CORRECTION: {en: Fix, zh: 修正}
+    REJECT_CORRECTION: {en: Reject Correction, zh: 拒绝更正}
+    LIFECYCLE_UPDATE: {en: Lifecycle Update, zh: 生命周期更新}
+    SET_DEMO_CLOCK: {en: Set Demo Clock, zh: 设置演示时钟}
+    RESET_DEMO_DATA: {en: Reset Demo Data, zh: 重置演示数据}
+    BACKFILL_FIELD: {en: Backfill Field, zh: 回填字段}
+    REGISTER_FIELD: {en: Register Field, zh: 登记字段}
+    UPLOAD_EVAL_SET: {en: Upload Evaluation Set, zh: 上传评估集}
+    ACTIVATE_EVAL_SET: {en: Activate Evaluation Set, zh: 启用评估集}
+    EXECUTE_RELEASE: {en: Execute Release, zh: 执行发布}
+    ROLLBACK_RELEASE: {en: Roll Back Release, zh: 回滚发布}
+
+# ---------------------------------------------------------------------------
+# Demo account display names (see demo_accounts.yaml)
+# ---------------------------------------------------------------------------
+accounts:
+  cb-rm-demo: {en: Relationship Manager Demo Account, zh: 客户经理演示账号}
+  ops-cdd-demo: {en: CDD Analyst Demo Account, zh: 尽调分析演示账号}
+  fcc-vs-demo: {en: Value Stream Demo Account, zh: 价值流演示账号}
+  rc-km-demo: {en: Knowledge Management Demo Account, zh: 知识管理演示账号}
+  kde-tt-demo: {en: Tech Team Demo Account, zh: 技术团队演示账号}
+
+# ---------------------------------------------------------------------------
+# Field labels (metadata standard fields; see metadata_standard_v1.3.yaml)
+# ---------------------------------------------------------------------------
+fields:
+  intent: {en: Question Type, zh: 问题类别}
+  asset_id: {en: Asset ID, zh: 资产编号}
+  asset_type: {en: Asset Type, zh: 资产类型}
+  owner_dept: {en: Owner, zh: 负责方}
+  steward_dept: {en: Steward, zh: 维护方}
+  sme: {en: Subject Matter Expert, zh: 业务专家}
+  version_id: {en: Version ID, zh: 版本编号}
+  title_en: {en: Title (English), zh: 标题（英文）}
+  title_zh: {en: Title (Chinese), zh: 标题（中文）}
+  normative_status: {en: Normative Status, zh: 规范效力}
+  business_domain: {en: Business Domain, zh: 业务领域}
+  region: {en: Region, zh: 适用地区}
+  language: {en: Language, zh: 语言}
+  subject_tags: {en: Subject Tags, zh: 主题标签}
+  version_number: {en: Version, zh: 版本}
+  change_type: {en: Change Type, zh: 修订类型}
+  revision_table: {en: Revision Table, zh: 制度修订对照表}
+  supersedes: {en: Supersedes, zh: 取代}
+  superseded_by: {en: Superseded By, zh: 被取代于}
+  lifecycle_status: {en: Lifecycle Status, zh: 生命周期状态}
+  effective_date: {en: Effective Date, zh: 生效日}
+  expiry_date: {en: Expiry Date, zh: 到期日}
+  withdrawal_date: {en: Withdrawal Date, zh: 废止日}
+  withdrawal_reason: {en: Withdrawal Reason, zh: 废止原因}
+  review_cycle: {en: Review Cycle (Months), zh: 复审周期（月）}
+  next_review_date: {en: Next Review Date, zh: 下次复审日}
+  last_review_date: {en: Last Review Date, zh: 最近复审日}
+  retention_period: {en: Retention Period (Years), zh: 保存期限（年）}
+  archive_date: {en: Archive Date, zh: 归档日}
+  source_type: {en: Source Type, zh: 来源类型}
+  issuing_body: {en: Issuing Body, zh: 发布机构}
+  source_reference: {en: Source Reference, zh: 来源出处}
+  retrieval_date: {en: Retrieval Date, zh: 获取日期}
+  licence_type: {en: Licence Type, zh: 许可类型}
+  ai_use_permitted: {en: AI Use Permitted, zh: 允许 AI 使用}
+  redistribution_permitted: {en: Redistribution Permitted, zh: 允许再分发}
+  licence_review_status: {en: Licence Review Status, zh: 许可审查状态}
+  classification: {en: Classification, zh: 密级}
+  contains_personal_data: {en: Contains Personal Data, zh: 含个人数据}
+  file_format: {en: File Format, zh: 文件格式}
+  page_count: {en: Page Count, zh: 页数}
+  checksum_sha256: {en: Checksum (SHA-256), zh: 校验值（SHA-256）}
+  machine_readability: {en: Machine Readability, zh: 机器可读性}
+  extraction_quality: {en: Extraction Quality, zh: 解析质量}
+  ingestion_status: {en: Ingestion Status, zh: 接入状态}
+  index_status: {en: Index Status, zh: 索引状态}
+  embedding_model: {en: Embedding Model, zh: 向量模型}
+  fc_label_zh: {en: Field name (Chinese), zh: 字段名称（中文）}
+  fc_label_en: {en: Field name (English), zh: 字段名称（英文）}
+  fc_reason: {en: Business reason, zh: 业务理由}
+  fc_code: {en: Field code, zh: 字段代码}
+  fc_type: {en: Data type, zh: 数据类型}
+  fc_filled_by: {en: Filled by, zh: 填写方}
+  fc_required: {en: Required, zh: 是否必填}
+  fc_filterable: {en: Used as a search filter, zh: 是否用于检索过滤}
+  chunk_count: {en: Chunk Count, zh: 片段数}
+  ext: {en: Extension Fields, zh: 扩展字段}
+  clause_no: {en: Clause, zh: 条款}
+  heading_path: {en: Heading Path, zh: 标题路径}
+  page: {en: Page, zh: 页码}
+  bbox: {en: Position on Page, zh: 页面坐标}
+  change_marker: {en: Change Marker, zh: 条款变更}
+  linked_terms: {en: Linked Terms, zh: 关联术语}
+  chunk_id: {en: Chunk ID, zh: 片段编号}
+  text: {en: Text, zh: 正文}
+  effective_from: {en: Effective From, zh: 生效起}
+  effective_to: {en: Effective To, zh: 生效止}
+  term_id: {en: Term ID, zh: 术语编号}
+  name_en: {en: Term (English), zh: 术语（英文）}
+  name_zh: {en: Term (Chinese), zh: 术语（中文）}
+  definition_en: {en: Definition (English), zh: 定义（英文）}
+  definition_zh: {en: Definition (Chinese), zh: 定义（中文）}
+  synonyms: {en: Synonyms, zh: 同义词}
+  standard_term: {en: Standard term, zh: 标准术语}
+  source_clause: {en: Source Clause, zh: 依据条款}
+  status: {en: Status, zh: 状态}
+  glossary_version: {en: Glossary Version, zh: 术语表版本}
+  last_reviewed: {en: Last Reviewed, zh: 最近审核}
+
+# ---------------------------------------------------------------------------
+# Interface text (menus, buttons, headings, notices)
+# ---------------------------------------------------------------------------
+ui:
+  app.name: {en: Provena, zh: 知源}
+  app.tagline: {en: Governed compliance knowledge assistant, zh: 受治理的合规知识智能助手}
+  ops.mom: {en: "vs last month", zh: "环比"}
+  ops.go_live: {en: "Go-live", zh: "上线"}
+  ops.export_report: {en: "Export report", zh: "导出报告"}
+  ops.scope: {en: "Assistant went live on {date}. Figures are for the current month unless stated", zh: "助手于 {date} 上线；除注明外为本月数据"}
+  ops.active_users: {en: "Active users", zh: "活跃用户"}
+  ops.active_users_def: {en: "Business-unit accounts that asked at least one question this month", zh: "本月至少提问一次的业务部门账号"}
+  ops.questions: {en: "Questions", zh: "提问量"}
+  ops.questions_def: {en: "Business questions this month", zh: "本月业务类提问数"}
+  ops.fcr: {en: "First-contact resolution", zh: "首问解决率"}
+  ops.fcr_def: {en: "Grounded answer, not re-asked or escalated", zh: "有依据回答，且未重问、未转咨询"}
+  ops.rephrase: {en: "Rephrase rate {n}%", zh: "重问率 {n}%"}
+  ops.deflection: {en: "Consultation deflection", zh: "咨询分流率"}
+  ops.deflection_def: {en: "Questions settled by the assistant without a human consultation", zh: "无需转人工咨询即解决的提问占比"}
+  ops.deflection_sub: {en: "Not sent to second line", zh: "未转二线"}
+  ops.sampled_accuracy: {en: "Sampled accuracy", zh: "抽检准确率"}
+  ops.sampled_accuracy_def: {en: "Share judged correct in monthly sampling", zh: "每月抽检判定正确的占比"}
+  ops.sampled_sub: {en: "{n} answer{s} sampled", zh: "已抽检 {n} 条"}
+  ops.visible_days: {en: "Release to visible", zh: "发布到一线可见"}
+  ops.visible_days_def: {en: "Days from release until business units can see the new version", zh: "从发布到业务部门可见新版本的天数"}
+  ops.days: {en: "{n} day{s}", zh: "{n} 天"}
+  ops.visible_sub: {en: "Pending notice shown on release", zh: "发布即显示待生效提示"}
+  ops.trend: {en: "Usage trend", zh: "使用趋势"}
+  ops.trend_sub: {en: "Monthly", zh: "按月"}
+  ops.assistant_questions: {en: "Assistant questions", zh: "助手提问量"}
+  ops.human_consultations: {en: "Human consultations", zh: "人工咨询量"}
+  ops.before_after: {en: "Before and after migration", zh: "迁移前后对比"}
+  ops.before: {en: "Before", zh: "迁移前"}
+  ops.after: {en: "After", zh: "迁移后"}
+  ops.ba_answer_time: {en: "Average time to answer a policy question", zh: "政策问题平均答复时间"}
+  ops.ba_days: {en: "{n} day{s}", zh: "{n} 天"}
+  ops.ba_seconds: {en: "{n} second{s}", zh: "{n} 秒"}
+  ops.ba_consultations: {en: "Second-line consultations per month", zh: "二线咨询量 / 月"}
+  ops.ba_traceable: {en: "Answers traceable to clauses", zh: "答复可追溯到条款"}
+  ops.ba_partial: {en: "Partly", zh: "部分"}
+  ops.ba_visibility: {en: "New versions visible to business units", zh: "新版本一线可见方式"}
+  ops.ba_email: {en: "Email notice", zh: "邮件通知"}
+  ops.ba_on_release: {en: "Shown on release", zh: "发布即预告"}
+  ops.distribution: {en: "Who asks and what", zh: "谁在问、问什么"}
+  ops.departments: {en: "Questions per user per week", zh: "人均周提问"}
+  ops.other_depts: {en: "Other departments", zh: "其他部门"}
+  ops.intents: {en: "Question types", zh: "问题类别"}
+  ops.funnel: {en: "Usage funnel", zh: "使用漏斗"}
+  ops.last_3_months: {en: "Last 3 months", zh: "近 3 个月"}
+  ops.f_asked: {en: "Asked", zh: "提问"}
+  ops.f_answered: {en: "Answered with sources", zh: "有依据回答"}
+  ops.f_viewed_source: {en: "Source viewed", zh: "查看出处"}
+  ops.f_useful: {en: "Marked useful or starred", zh: "标记有用/收藏"}
+  ops.f_consulted: {en: "Sent to consultation", zh: "转咨询"}
+  ops.funnel_note: {en: "Viewing the source shows a habit of checking evidence", zh: "“查看出处”体现可溯源的使用习惯"}
+  ops.top_questions: {en: "Top questions", zh: "热门问题"}
+  ops.attention: {en: "Needs attention", zh: "需要关注"}
+  ops.attn_gaps: {en: "{n} knowledge gap{s} open", zh: "{n} 个知识缺口待处理"}
+  ops.attn_tickets: {en: "{n} feedback ticket{s} open", zh: "{n} 张反馈工单待处理"}
+  ops.attn_pending: {en: "{id} takes effect on {date}", zh: "{id} 将于 {date} 生效"}
+  ops.attn_sampling: {en: "Monthly answer sampling", zh: "本月回答抽检"}
+  ops.simulated_note: {en: "Figures before {date} include a simulated baseline", zh: "{date} 之前的数据含模拟基线"}
+  ops.eval_def: {en: "Latest evaluation set run", zh: "评估集最近一次运行结果"}
+  ops.eval_pass: {en: "Evaluation passed", zh: "评估集通过"}
+  ops.citation_hit: {en: "Citation accuracy", zh: "引用正确率"}
+  ops.eval_set: {en: "Evaluation set", zh: "评估集"}
+  ops.fact_recall: {en: "Fact recall", zh: "要点召回率"}
+  ops.leaks: {en: "Permission leaks", zh: "越权泄露"}
+  ops.leaks_sub: {en: "Must stay 0", zh: "必须为 0"}
+  ops.useful_def: {en: "Useful / (useful + wrong)", zh: "有用 /（有用 + 有误）"}
+  ops.useful_rate: {en: "Useful feedback rate", zh: "有用反馈率"}
+  ops.participation: {en: "{n}% of answers got feedback", zh: "{n}% 的回答有反馈"}
+  ops.by_category: {en: "Results by category", zh: "分类结果"}
+  ops.eval_model: {en: "Answer model {m}", zh: "回答模型 {m}"}
+  ops.sampling: {en: "Answer sampling", zh: "回答抽检"}
+  ops.sampling_sub: {en: "{n} of {m} marked", zh: "已判定 {n} / {m}"}
+  ops.dispose: {en: "Dispose", zh: "处置"}
+  ops.dispose_note: {en: "Note (optional)", zh: "备注（可选）"}
+  ops.ask_vs_new: {en: New knowledge, zh: 新增知识}
+  ops.ask_vs_revise: {en: "New version of {title}", zh: "{title} 出新版本"}
+  ops.ask_vs_hint: {en: "A draft request is created for the value stream, linked to this item", zh: 将为价值流生成一份草稿申请，并关联本条记录}
+  ops.asked_times: {en: "Asked {n} times", zh: "被问 {n} 次"}
+  ops.src_NO_ANSWER: {en: "No answer", zh: "未答出"}
+  ops.src_CONSULTATION: {en: "Consultation", zh: "咨询"}
+  ops.last_asked: {en: "Last asked {date}", zh: "最近 {date}"}
+  ops.non_business: {en: "Non-business", zh: "非业务"}
+  ops.source_col: {en: "Source", zh: "资料"}
+  ops.ready: {en: "Ready", zh: "已就绪"}
+  ops.not_ready: {en: "Not ready", zh: "未就绪"}
+  ops.score: {en: "Readiness", zh: "就绪度"}
+  ops.chk_metadata: {en: "Metadata", zh: "元数据"}
+  ops.chk_ownership: {en: "Ownership", zh: "归属"}
+  ops.chk_licence: {en: "Licence", zh: "许可"}
+  ops.chk_review_current: {en: "Review", zh: "复审"}
+  ops.chk_indexed: {en: "Index", zh: "索引"}
+  ops.chk_terms_linked: {en: "Terms", zh: "术语"}
+  eval.DEFINITION: {en: "Definitions", zh: "定义"}
+  eval.EXTERNAL_SOURCE: {en: "External sources", zh: "外部资料"}
+  eval.LIFECYCLE: {en: "Lifecycle", zh: "生命周期"}
+  eval.METADATA_FILTER: {en: "Metadata filters", zh: "元数据筛选"}
+  eval.MULTI_HOP: {en: "Multi-step", zh: "多步推理"}
+  eval.PERMISSION: {en: "Permissions", zh: "权限"}
+  eval.PROMPT_INJECTION: {en: "Prompt injection", zh: "提示注入"}
+  eval.REFUSAL: {en: "Refusals", zh: "拒答"}
+  eval.REGION_COMPARE: {en: "Region comparison", zh: "地区对比"}
+  eval.VERSION_DATE: {en: "Versions and dates", zh: "版本与日期"}
+  eval.INTENT: {en: "Intents", zh: "意图"}
+  tech.page_n: {en: "Page {n}", zh: "第 {n} 页"}
+  tech.clause_n: {en: "Clause {n}", zh: "条款 {n}"}
+  tech.no_clause: {en: "No clause number", zh: "无条款号"}
+  tech.chars: {en: "{n} char{s}", zh: "{n} 字符"}
+  tech.not_embedded: {en: "No vector", zh: "未向量化"}
+  tech.pages: {en: "Pages", zh: "页数"}
+  tech.clauses: {en: "Clauses", zh: "条款数"}
+  tech.empty_pages: {en: "Pages without text", zh: "无文字页"}
+  tech.revision_found: {en: "Revised clauses found", zh: "修订条款命中"}
+  tech.result: {en: "Result", zh: "结论"}
+  tech.chunks: {en: "Chunks", zh: "片段数"}
+  tech.avg_len: {en: "Average length", zh: "平均长度"}
+  tech.too_short: {en: "Too short", zh: "过短"}
+  tech.too_long: {en: "Too long", zh: "过长"}
+  tech.length_dist: {en: "Length distribution", zh: "长度分布"}
+  tech.build: {en: "Build missing vectors ({n})", zh: "补建缺失向量（{n}）"}
+  tech.built: {en: "{n} chunk{s} embedded in {s2} s", zh: "已为 {n} 个片段生成向量，用时 {s2} 秒"}
+  tech.embedded: {en: "Embedded", zh: "已向量化"}
+  tech.coverage: {en: "Coverage", zh: "覆盖率"}
+  tech.test_placeholder: {en: "Type a question", zh: "输入一个问题"}
+  tech.as_of: {en: "As of", zh: "查询日期"}
+  tech.run: {en: "Search", zh: "检索"}
+  tech.query_terms: {en: "Expanded terms", zh: "扩展检索词"}
+  tech.terms_hit: {en: "Glossary terms", zh: "命中术语"}
+  tech.notices: {en: "Pending notice", zh: "待生效提示"}
+  tech.release: {en: "Release", zh: "发布"}
+  tech.status: {en: "Status", zh: "状态"}
+  tech.last_action: {en: "Last action", zh: "最近操作"}
+  tech.rollback: {en: "Roll back", zh: "回滚"}
+  tech.rerelease: {en: "Release again", zh: "重新发布"}
+  tech.rollback_reason: {en: "Reason for rollback", zh: "回滚理由"}
+  tech.retrieval_hit: {en: "Retrieval hit rate", zh: "检索命中率"}
+  tech.no_evidence_rate: {en: "No-evidence rate", zh: "无依据率"}
+  tech.answer_time: {en: "Answer time", zh: "回答耗时"}
+  tech.p90: {en: "90th percentile {s} s", zh: "90 分位 {s} 秒"}
+  tech.avg_seconds: {en: "Average seconds", zh: "平均秒数"}
+  tech.param_k: {en: "Passages kept after reranking", zh: "重排后保留段数"}
+  tech.param_rrf: {en: "Fusion constant (RRF)", zh: "融合常数（RRF）"}
+  tech.param_notice: {en: "Minimum score for a pending notice", zh: "待生效提示最低分"}
+  tech.avg_retrieved: {en: "Sources per question", zh: "每问资料数"}
+  tech.outside_access: {en: "Restricted filtered", zh: "越权拦截"}
+  tech.params_note: {en: "Validate changes in the test environment first", zh: "参数调整先经测试环境与评估集验证"}
+  tech.svc_postgres: {en: "Database", zh: "数据库"}
+  tech.svc_neo4j: {en: "Graph database", zh: "图数据库"}
+  tech.svc_pg_sub: {en: "{ms} ms, {mb} MB, {n} chunks", zh: "{ms} 毫秒，{mb} MB，{n} 片段"}
+  tech.svc_neo_sub: {en: "{ms} ms, {n} nodes", zh: "{ms} 毫秒，{n} 节点"}
+  tech.up: {en: "Running", zh: "正常"}
+  tech.down: {en: "Unavailable", zh: "不可用"}
+  tech.usage: {en: "Model calls this month", zh: "本月模型调用"}
+  tech.model: {en: "Model", zh: "模型"}
+  tech.purpose: {en: "Purpose", zh: "用途"}
+  tech.calls: {en: "Calls", zh: "次数"}
+  tech.tokens: {en: "Tokens", zh: "Tokens"}
+  tech.purpose_answer: {en: "Answer", zh: "回答"}
+  tech.purpose_query_expansion: {en: "Query expansion", zh: "查询扩展"}
+  tech.purpose_evaluation_judge: {en: "Evaluation judge", zh: "评估评分"}
+  tech.purpose_connectivity_check: {en: "Connectivity check", zh: "连通检查"}
+  tech.purpose_probe: {en: "Probe", zh: "探测"}
+  standard.all: {en: All, zh: 全部}
+  evalset.title: {en: Evaluation set, zh: 评估集}
+  evalset.intro: {en: "Knowledge Management maintains the questions and expected sources; the tech team runs the set as a regression check before changes to models, parameters or the index", zh: 知识管理维护题目与标准出处；技术团队在调整模型、参数或索引前用它做回归检验}
+  evalset.version: {en: Version, zh: 版本}
+  evalset.questions: {en: Questions, zh: 题数}
+  evalset.categories: {en: Categories, zh: 类别}
+  evalset.uploaded: {en: Uploaded, zh: 上传}
+  evalset.template: {en: Download template, zh: 下载模板}
+  evalset.upload: {en: Upload new version, zh: 上传新版本}
+  evalset.activate: {en: Use this version, zh: 启用}
+  evalset.check_ok: {en: "{n} question{s} passed the check", zh: "{n} 道题通过校验"}
+  evalset.check_failed: {en: "{n} problem{s} found; nothing was saved", zh: "发现 {n} 处问题，未保存"}
+  evalset.used_by: {en: "Evaluation set {v}, maintained by Knowledge Management", zh: "评估集 {v}，由知识管理维护"}
+  correction.raise: {en: Raise correction, zh: 提出更正}
+  correction.fix: {en: Fix, zh: 修正}
+  correction.reject: {en: Reject, zh: 拒绝}
+  correction.field: {en: Field, zh: 字段}
+  correction.reason: {en: What is wrong, zh: 问题说明}
+  correction.reject_reason: {en: Reason for rejecting, zh: 拒绝理由}
+  correction.new_value: {en: Corrected value, zh: 修正后的值}
+  correction.routed: {en: "Goes to {dept}, who fills this field; the request stays at its current step", zh: "将发送给该字段的填写方：{dept}；事项留在当前步骤"}
+  correction.none_for_me: {en: No corrections for you, zh: 暂无需要你修正的内容}
+  correction.open_warning: {en: "There are {n} open corrections on this request. Continue anyway?", zh: "本事项还有 {n} 条未处理的更正，仍要继续吗？"}
+  correction.list: {en: Corrections, zh: 更正记录}
+  correction.by: {en: "{who} to {dept}", zh: "{who} → {dept}"}
+  backfill.title: {en: Backfill, zh: 回填}
+  backfill.progress: {en: "{n} of {m} filled", zh: "已填 {n} / {m}"}
+  backfill.hint: {en: "Fill the new field for each effective source your department owns; Knowledge Management spot-checks before enabling", zh: 请为本部门负责的每份现行资料填写新字段；知识管理抽查后启用}
+  backfill.save: {en: Save, zh: 保存}
+  clock.title: {en: Demo clock, zh: 演示时钟}
+  clock.hint: {en: "Move the date and run the daily lifecycle job", zh: "调整日期并立即运行每日生命周期任务"}
+  clock.today: {en: "System date {d}", zh: "系统日期 {d}"}
+  clock.real: {en: "(real date {d})", zh: "（真实日期 {d}）"}
+  clock.forward: {en: "+{n} days", zh: "快进 {n} 天"}
+  clock.set: {en: Set, zh: 设置}
+  clock.reset: {en: Back to real date, zh: 恢复真实日期}
+  clock.changes: {en: "{n} version{s} changed status", zh: "{n} 个版本状态已变更"}
+  clock.no_changes: {en: No status changes, zh: 没有状态变更}
+  clock.reset_demo: {en: Reset demo data, zh: 重置演示数据}
+  clock.reset_demo_hint: {en: "Restore the starting demo state, about one minute", zh: "恢复初始演示状态，约需一分钟"}
+  clock.reset_demo_confirm: {en: "Reset all demo data? Everything done since the last reset is removed, including the audit log", zh: 确定重置全部演示数据吗？上次重置以来的所有操作都会清除，包括审计日志}
+  clock.reset_demo_done: {en: Demo data reset, zh: 演示数据已重置}
+  clock.resetting: {en: Resetting…, zh: 正在重置…}
+  clock.reset_progress: {en: "Resetting demo data, usually about a minute: {p}% · {n} s", zh: "正在重置演示数据，通常约需 1 分钟：{p}%，已用 {n} 秒"}
+  busy.progress: {en: "Processing, please wait: {p}% · {n} s", zh: "正在处理，请稍候：{p}%，已用 {n} 秒"}
+  audit.tab_log: {en: Actions, zh: 操作记录}
+  audit.tab_answers: {en: Answer trace, zh: 问答追溯}
+  audit.all_accounts: {en: All accounts, zh: 全部账号}
+  audit.all_actions: {en: All actions, zh: 全部操作}
+  audit.search_log: {en: Search object number or reason, zh: 搜索对象编号或理由}
+  audit.search_answers: {en: Search questions, zh: 搜索提问内容}
+  audit.apply: {en: Search, zh: 查询}
+  audit.export: {en: Export CSV, zh: 导出 CSV}
+  audit.showing: {en: "Showing {n} of {m} records", zh: "显示 {n} 条，共 {m} 条"}
+  audit.time: {en: "Time (UTC)", zh: "时间（UTC）"}
+  audit.actor: {en: Account, zh: 账号}
+  audit.action: {en: Action, zh: 操作}
+  audit.object: {en: Object, zh: 对象}
+  audit.detail: {en: Details, zh: 详情}
+  audit.reason: {en: Reason, zh: 理由}
+  audit.before: {en: Before, zh: 修改前}
+  audit.after: {en: After, zh: 修改后}
+  audit.no_detail: {en: No further details, zh: 无更多详情}
+  audit.system_with: {en: "System ({c})", zh: "系统（{c}）"}
+  audit.question: {en: Question, zh: 提问}
+  audit.basis: {en: Version basis, zh: 版本依据}
+  audit.cited: {en: Cited sources, zh: 引用出处}
+  audit.result: {en: Result, zh: 结果}
+  audit.answered: {en: Answered, zh: 已回答}
+  audit.refused: {en: No basis, zh: 无依据}
+  tech.execute: {en: Execute release, zh: 执行发布}
+  tech.add_model: {en: "Add option", zh: "添加可选项"}
+  tech.endpoint: {en: Service address, zh: 服务地址}
+  tech.note: {en: Note, zh: 说明}
+  tech.key_on_server: {en: Key configured on the server, zh: 密钥在服务器端配置}
+  tech.in_use: {en: In use, zh: 使用中}
+  tech.activate: {en: Use this, zh: 启用}
+  tech.name: {en: "Name", zh: "名称"}
+  tech.field: {en: "Field", zh: "字段"}
+  tech.type: {en: "Type", zh: "类型"}
+  tech.filled_by: {en: "Filled by", zh: "填写方"}
+  tech.required: {en: "Required", zh: "必填"}
+  tech.filterable: {en: "Filterable", zh: "可筛选"}
+  tech.scope: {en: "Scope", zh: "范围"}
+  tech.field_change_hint: {en: "New fields are registered through a field change", zh: "新增字段经字段变更申请登记"}
+  app.simulation_notice: {en: "Personal simulation project; no real financial institution, business or data is involved. Knowledge content is drawn from simulated internal sources and public materials, is provided for demonstration only and does not constitute a legal or compliance conclusion.", zh: "个人模拟项目，不涉及任何真实金融机构、业务或数据。知识内容依据内部模拟资料与公开资料编写，仅供演示，不构成法律或合规结论。"}
+
+  login.title: {en: "Choose an account to explore its functions", zh: "选择不同账号，进入职能体验"}
+  login.sign_in_tip: {en: "Not yet available; planned as an extension", zh: "暂未开放，后续扩展"}
+  login.sign_in: {en: "Sign in", zh: "登录账号"}
+  login.github_tip: {en: "View the project and contact the author: CodeWithVibe", zh: "查看项目与联系作者：CodeWithVibe"}
+  login.video_tip: {en: "Four videos on the main functions", zh: "主要功能的 4 段演示视频"}
+  login.video_nav: {en: "Video introduction", zh: "视频介绍"}
+  login.accounts_tip: {en: "Choose an account to explore", zh: "选择不同账号进入体验"}
+  login.accounts: {en: "Demo accounts", zh: "演示账号"}
+  login.no_password: {en: "Demo accounts need no password; select one to enter", zh: "演示账号均无需密码，点击即可进入"}
+  app.licence_notice: {en: "Code is released under the MIT licence and simulated sources under CC BY 4.0; rights in external public materials remain with their publishers and are subject to their terms of use.", zh: "代码以 MIT 许可证发布，自撰模拟资料以 CC BY 4.0 许可发布；外部公开资料的权利归原发布机构所有，并受其使用条款约束。"}
+  login.intro: {en: "A governed banking compliance knowledge assistant. Version, ownership, access and licence run through the knowledge lifecycle, so business finds the right answer, compliance keeps control and audit can trace every source.", zh: "受治理的银行合规知识智能助手。版本、归属、权限与许可贯穿知识生命周期，让业务查得准、合规管得好、审计可溯源。"}
+  login.hero_1: {en: "Every answer", zh: "Every answer"}
+  login.hero_2: {en: "knows where", zh: "knows where"}
+  login.hero_3: {en: "it", zh: "it"}
+  login.hero_4: {en: "comes from", zh: "comes from"}
+  login.tag_graphrag: {en: "GraphRAG", zh: "GraphRAG"}
+  login.tag_hybrid: {en: "Hybrid retrieval", zh: "混合检索"}
+  login.tag_metadata: {en: "Metadata filtering", zh: "元数据过滤"}
+  login.tag_version: {en: "Version-aware", zh: "版本感知"}
+  login.tag_lifecycle: {en: "Lifecycle governance", zh: "生命周期治理"}
+  login.tag_trace: {en: "End-to-end traceability", zh: "全程溯源"}
+  login.video_short: {en: "Key functions in action", zh: "主要功能演示"}
+  login.video_len_1: {en: "2:09", zh: "2:09"}
+  login.video_len_2: {en: "3:13", zh: "3:13"}
+  login.video_len_3: {en: "2:00", zh: "2:00"}
+  login.video_1: {en: "Business units get answers they can trace", zh: "业务部门：每个回答都有出处"}
+  login.video_1_desc: {en: "Traceable citations, versions, regions, access and feedback", zh: "溯源引用、版本、地区对比、权限与反馈"}
+  login.video_2: {en: "Compliance keeps knowledge governed", zh: "合规治理：知识管得好"}
+  login.video_2_desc: {en: "Lifecycle, cataloguing, acceptance, release and field changes", zh: "生命周期、编目、验收、发布与字段变更"}
+  login.video_3: {en: "Knowledge operations close every gap", zh: "知识运营：补齐每一个缺口"}
+  login.video_3_desc: {en: "Adoption, quality report, knowledge gaps and feedback", zh: "推广看板、质量报告、知识缺口与反馈"}
+  login.video_len_4: {en: "2:15", zh: "2:15"}
+  login.video_4: {en: "Built to be audited, end to end", zh: "技术与审计：全程可审计"}
+  login.video_4_desc: {en: "Parsing, indexing, release, retrieval quality and the audit log", zh: "解析与索引、发布与回滚、检索质量与审计日志"}
+  login.video_count: {en: "4 videos · about 10 minutes", zh: "4 段视频，共约 10 分钟"}
+  login.video_watch: {en: "Watch 4 demo videos", zh: "观看 4 段演示视频"}
+  login.video_pending: {en: "The video is in production", zh: "视频制作中"}
+  login.orbit_1: {en: "v3.2 Pending", zh: "v3.2 待生效"}
+  login.orbit_2: {en: "Trust → Beneficiary", zh: "信托 → 受益人"}
+  login.orbit_3: {en: "Clause 4.4 Legal arrangements", zh: "第 4.4 条 法律安排"}
+  login.orbit_4: {en: "Hong Kong, China", zh: "中国香港"}
+  login.orbit_5: {en: "Confidential", zh: "机密"}
+  login.role_cb-rm-demo: {en: "Relationship Manager", zh: "客户经理"}
+  login.role_ops-cdd-demo: {en: "CDD Analyst", zh: "尽调分析"}
+  login.role_fcc-vs-demo: {en: "Value Stream", zh: "价值流"}
+  login.role_rc-km-demo: {en: "Knowledge Management", zh: "知识管理"}
+  login.role_kde-tt-demo: {en: "Tech Team", zh: "技术团队"}
+  login.desc_cb-rm-demo: {en: "Policy questions at general classification", zh: "查询政策，一般密级"}
+  login.desc_ops-cdd-demo: {en: "Policy questions including restricted sources", zh: "查询政策，含内部受限"}
+  login.desc_fcc-vs-demo: {en: "Owner of policy content", zh: "制度负责方"}
+  login.desc_rc-km-demo: {en: "Cataloguing, acceptance and operations", zh: "编目、验收与运营看板"}
+  login.desc_kde-tt-demo: {en: "Ingestion, indexing and configuration", zh: "接入、索引与平台配置"}
+  login.visible_classification: {en: "Visible", zh: "可见密级"}
+  login.up_to: {en: "{level} and below", zh: "{level}及以下"}
+  login.all_levels: {en: "All", zh: "全部"}
+
+  topbar.sidebar_close: {en: Close sidebar, zh: 收起侧边栏}
+  topbar.sidebar_open: {en: Open sidebar, zh: 展开侧边栏}
+  topbar.panel_show: {en: Show side panel, zh: 显示侧面板}
+  topbar.panel_hide: {en: Hide side panel, zh: 隐藏侧面板}
+  topbar.panel_maximise: {en: Maximise, zh: 最大化}
+  topbar.panel_restore: {en: Restore, zh: 还原}
+  topbar.notifications: {en: Notifications, zh: 通知}
+  topbar.language: {en: Language, zh: 语言}
+  topbar.style: {en: Style, zh: 风格}
+  topbar.style_light: {en: Light, zh: 浅色}
+  topbar.style_dark: {en: Dark, zh: 深色}
+  topbar.other_value_streams: {en: Other value streams, zh: 其他价值流}
+  topbar.not_connected: {en: Not connected, zh: 未接入}
+  extension.badge: {en: Extension, zh: 扩展}
+  extension.tooltip: {en: "Extension point, not enabled in this version", zh: 扩展接口，当前版本未启用}
+  account.title: {en: Account, zh: 账号}
+
+  account.online: {en: Online, zh: 在线}
+  account.offline: {en: Offline, zh: 离线}
+  account.switch_role: {en: Switch demo account, zh: 切换演示账号}
+  account.sign_out: {en: Sign out, zh: 退出}
+
+  bell.todo: {en: For me, zh: 待我处理}
+  bell.reminders: {en: Date reminders, zh: 日期提醒}
+  bell.activity: {en: Progress updates, zh: 进度动态}
+  bell.todo_hint: {en: Items that need your action, zh: 需要你操作的事项}
+  bell.reminders_hint: {en: "Generated from effective, expiry and review dates", zh: 按生效、到期与复审日期自动生成}
+  bell.activity_hint: {en: "Actions by other accounts on your requests, for information", zh: 其他账号对你的事项的操作，仅供知悉}
+  bell.activity_line: {en: "{who}: {action} at {stage}", zh: "{who} 在“{stage}”步骤{action}"}
+  inbox.title: {en: Consultations and feedback, zh: 咨询与反馈}
+  inbox.hint_VS: {en: Policy queries from business units awaiting a reply, zh: 业务部门提交的政策咨询，等待答复}
+  inbox.hint_KM: {en: Feedback and knowledge gaps from business units awaiting disposal, zh: 业务部门的反馈与知识缺口，等待处置}
+  inbox.hint_TT: {en: Retrieval fixes passed on by Knowledge Management, zh: 知识管理转来的检索修正事项}
+  inbox.hint_BU: {en: Replies to your consultations, zh: 你的咨询已获答复}
+  request.filter_all: {en: All, zh: 全部}
+  request.more: {en: More actions, zh: 更多操作}
+  request.withdraw: {en: Withdraw, zh: 撤回}
+  request.withdraw_title: {en: "Withdraw {id}", zh: "撤回 {id}"}
+  request.withdraw_hint: {en: "A withdrawn draft is kept as a record in Lifecycle management", zh: 撤回后的事项在生命周期管理中保留记录，可追溯}
+  request.card_filter_tip: {en: "Click to filter the list; click again to show all", zh: 点击筛选列表，再次点击显示全部}
+  lifecycle.hint: {en: "Every submitted request with its progress; released versions waiting for their effective date are not counted as in progress", zh: 所有已提交事项的流程进度；已发布待生效的事项不计入进行中}
+  lifecycle.tab_progress: {en: "Change progress", zh: "知识变更进度"}
+  lifecycle.tab_calendar: {en: "Lifecycle calendar", zh: "知识生命周期日历"}
+  lifecycle.col_request: {en: Request, zh: 事项}
+  lifecycle.col_status: {en: Status, zh: 状态}
+  lifecycle.col_progress: {en: Progress, zh: 进度}
+  lifecycle.col_handler: {en: Current handler, zh: 当前处理方}
+  lifecycle.handler_none: {en: "—", zh: "—"}
+  panel.side_by_side: {en: Side by side, zh: 并排对照}
+  panel.uploaded_version: {en: "Uploaded: {name}", zh: "新上传：{name}"}
+  panel.no_upload: {en: No file uploaded yet, zh: 尚未上传文件}
+  progress.not_started: {en: Not started, zh: 未开始}
+  progress.in_progress_waiting: {en: "In progress, waiting {n} days", zh: "进行中，已等待 {n} 天"}
+  discussion.member_tip: {en: "{dept}: {who}", zh: "{dept}：{who}"}
+  bell.empty: {en: Nothing here yet, zh: 暂无内容}
+
+  lang.zh: {en: 中文, zh: 中文}
+  lang.en: {en: English, zh: English}
+
+  # Business-unit assistant menu
+  menu.new_question: {en: New question, zh: 新提问}
+  menu.policy_updates: {en: Policy updates, zh: 政策更新}
+  menu.my_consultations: {en: My consultations, zh: 我的咨询}
+  menu.my_favourites: {en: My favourites, zh: 我的收藏}
+  menu.history_today: {en: Today, zh: 今天}
+  menu.history_week: {en: This week, zh: 本周}
+  menu.history_all: {en: All history, zh: 全部历史}
+  menu.help: {en: Help, zh: 帮助}
+  edit.cut: {en: Cut, zh: 剪切}
+  edit.copy: {en: Copy, zh: 复制}
+  edit.paste: {en: Paste, zh: 粘贴}
+  edit.select_block: {en: Select paragraph, zh: 选择本段}
+  edit.select_all: {en: Select all, zh: 全选}
+
+  # Platform menu groups
+  group.knowledge_preparation: {en: Knowledge Preparation, zh: 知识准备}
+  group.knowledge_assets: {en: Knowledge Assets, zh: 知识资产}
+  group.knowledge_operations: {en: Knowledge Operations, zh: 知识运营}
+  group.ingestion_work: {en: Ingestion Work, zh: 接入工作}
+  group.environments_releases: {en: Environments and Releases, zh: 环境与发布}
+  group.platform_monitoring: {en: Platform Monitoring, zh: 平台监控}
+  group.platform_configuration: {en: Platform Configuration, zh: 平台配置}
+
+  # Platform menu items
+  menu.to_submit: {en: To submit, zh: 待我提交}
+  menu.to_approve: {en: To approve, zh: 待我审批}
+  menu.lifecycle_management: {en: Lifecycle management, zh: 生命周期管理}
+  menu.readiness_assessment: {en: Readiness assessment, zh: 就绪度评估}
+  menu.to_catalogue: {en: To catalogue, zh: 待我编目}
+  menu.to_accept: {en: To accept, zh: 待我验收}
+  menu.to_ingest: {en: To ingest, zh: 待我接入}
+  menu.parsing_check: {en: Parsing check, zh: 解析核对}
+  menu.chunking_check: {en: Chunking check, zh: 切分核对}
+  menu.index_build: {en: Index build, zh: 索引构建}
+  menu.metadata_standard: {en: Metadata standard, zh: 元数据标准}
+  menu.asset_catalogue: {en: Asset catalogue, zh: 资产目录}
+  menu.glossary: {en: Glossary, zh: 术语表}
+  menu.knowledge_graph: {en: Knowledge graph, zh: 知识图谱}
+  menu.policy_queries: {en: Policy queries, zh: 政策咨询}
+  menu.adoption_dashboard: {en: Adoption and usage, zh: 推广与使用看板}
+  menu.quality_report: {en: Knowledge quality report, zh: 知识质量报告}
+  menu.feedback_tickets: {en: Feedback tickets, zh: 反馈工单}
+  menu.term_graph_feedback: {en: Term and graph feedback, zh: 术语与图谱反馈}
+  menu.knowledge_gaps: {en: Knowledge gaps, zh: 知识缺口}
+  menu.test_environment: {en: Test environment, zh: 测试环境}
+  menu.release_records: {en: Release records, zh: 发布记录}
+  menu.retrieval_quality: {en: Retrieval quality, zh: 检索质量}
+  menu.system_status: {en: System status, zh: 运行状态}
+  menu.models_tools: {en: Models and tools, zh: 模型与工具}
+  menu.field_configuration: {en: Field configuration, zh: 字段配置}
+  menu.audit_log: {en: Audit log, zh: 审计日志}
+  help.title: {en: "Help", zh: "帮助"}
+  help.tab_start: {en: "Getting started", zh: "快速入门"}
+  help.tab_examples: {en: "Features", zh: 功能说明}
+  help.tab_build: {en: "Build your own", zh: 建立你的助手}
+  help.build: {en: "The code and the knowledge files are open source. Run Provena on your own computer with your own model service and API key, or replace the sample sources with your organisation's policies, procedures and standards.", zh: "代码与知识文件均已开源。可在自己的电脑上使用自己的模型服务与 API Key 运行，也可将示例资料替换为本单位的制度、规程与标准。"}
+  help.contact: {en: "For questions, commercial use, licensing or collaboration, contact the author on GitHub.", zh: "问题咨询、商业用途、许可或合作，请通过 GitHub 联系作者。"}
+  help.more_docs: {en: "See the documentation index for details", zh: 详情查看文档目录}
+  help.more_guide: {en: "See the user guide for details", zh: 详情查看使用手册}
+  help.more_build: {en: "See Build your own assistant for details", zh: 详情查看《建立你的知识智能助手》}
+  help.more_project: {en: "See the project documentation and demo videos for details", zh: 详情查看项目文档与演示视频}
+  help.tab_about: {en: "About", zh: "关于"}
+  help.tab_support: {en: "Contact the author", zh: 联系作者}
+  help.start_BU: {en: "Answers to business questions are based on released policy sources, with version and clause citations for every point.", zh: "依据已发布的制度资料回答业务问题，每个要点附版本与条款出处。"}
+  help.start_BU_1: {en: "Ask a question in the input box; region and query date can be selected.", zh: "在输入框提出问题，可选择地区与查询日期。"}
+  help.start_BU_2: {en: "Open a citation to see the clause text, version, owning department and last review date.", zh: "点击引用编号，查看条款原文、版本、负责部门与最近复审日期。"}
+  help.start_BU_3: {en: "Policy updates lists sources recently effective, expired or withdrawn.", zh: "《政策更新》列出近期生效、到期与废止的资料。"}
+  help.start_BU_4: {en: "Questions the sources do not cover can be sent to the owning department as a policy query.", zh: "资料未覆盖的问题可转为政策咨询，由负责部门答复。"}
+  help.start_VS: {en: "Requests, approvals and the lifecycle of your department's policy sources are managed here.", zh: "在此管理本部门制度资料的申请、审批与生命周期。"}
+  help.start_VS_1: {en: "To submit holds drafts and returned requests; To approve holds cataloguing results for decision.", zh: "《待我提交》用于起草、补充与重新提交申请，《待我审批》用于批准或退回编目结果。"}
+  help.start_VS_2: {en: "Within a request, Field compare, Source compare and Discussion open beside the form; returns and recalls always need a reason.", zh: "事项内的《字段对照》《原文对照》《工作讨论》在右侧打开；退回与撤回均须填写理由。"}
+  help.start_VS_3: {en: "Lifecycle management shows change progress and a calendar of effective, expiry and review dates; changes start from the asset catalogue.", zh: "《生命周期管理》显示变更进度及生效、到期与复审日历；在《资产目录》中可直接发起变更。"}
+  help.start_VS_4: {en: "Policy queries collects questions from business units awaiting your reply; the quality report shows answer quality for your sources.", zh: "《政策咨询》汇集业务部门待答复的问题，《知识质量报告》显示本部门资料的回答质量。"}
+  help.start_KM: {en: "Metadata, licences and releases of knowledge assets are maintained here, together with usage and answer quality.", zh: "在此维护知识资产的元数据、许可与发布，并跟踪使用情况与回答质量。"}
+  help.start_KM_1: {en: "To catalogue and To accept cover grouped cataloguing fields, the acceptance checklist and the release decision.", zh: "《待我编目》按分组补充元数据，《待我验收》逐项勾选验收核对后决定发布。"}
+  help.start_KM_2: {en: "Readiness assessment applies blocking and advisory checks to every current source and exports a PDF report.", zh: "《就绪度评估》对每份现行资料执行阻断项与建议项检查，可导出 PDF 报告。"}
+  help.start_KM_3: {en: "Metadata standard, asset catalogue, glossary and knowledge graph show fields by layer, lifecycles, synonyms and ontology.", zh: "《元数据标准》《资产目录》《术语表》《知识图谱》分别展示分层字段、生命周期、同义词与本体关系。"}
+  help.start_KM_4: {en: "Knowledge operations covers adoption, quality, gaps and feedback with PDF reports; the audit log traces every object with before and after values.", zh: "知识运营涵盖推广、质量、缺口与反馈，可导出 PDF 报告；《审计日志》可追溯每个对象的完整轨迹与修改前后值。"}
+  help.start_TT: {en: "Parsing and indexing of sources, release execution and platform configuration are handled here.", zh: "在此完成资料的解析与索引、发布执行与平台配置。"}
+  help.start_TT_1: {en: "To ingest parses, chunks and indexes files; parsing and chunking checks compare the result with the original page by page.", zh: "《待我接入》完成解析、切分与索引；《解析核对》《切分核对》逐页对照原文检查结果。"}
+  help.start_TT_2: {en: "Index build shows vector coverage and model consistency; release records executes releases and rolls them back before they take effect.", zh: "《索引构建》显示向量覆盖率与模型一致性；《发布记录》执行发布，生效前可回滚。"}
+  help.start_TT_3: {en: "The test environment provides the demo clock and a search test showing the passages an answer would use.", zh: "《测试环境》提供演示时钟，以及显示回答将使用哪些片段的检索测试。"}
+  help.start_TT_4: {en: "Retrieval quality reports offline evaluation and live signals; system status, models and tools and field configuration cover operation and configuration.", zh: "《检索质量》呈现离线评估与线上指标；《运行状态》《模型与工具》《字段配置》用于运行监控与配置。"}
+  help.ex_BU_1: {en: "Current requirement: ask directly; the answer uses the version in force today.", zh: "查询现行要求：直接提问，回答依据当日有效的版本。"}
+  help.ex_BU_2: {en: "Requirement on a date: set the query date to see the version in force on that day.", zh: "查询某日要求：设定查询日期，回答依据当日有效的版本。"}
+  help.ex_BU_3: {en: "Regional comparison: select several regions to compare their requirements side by side.", zh: "地区对比：选择多个地区，逐项对比各地区要求。"}
+  help.ex_BU_4: {en: "Version comparison: compare two versions of a source clause by clause.", zh: "版本对比：逐条对比同一资料的两个版本。"}
+  help.ex_BU_5: {en: "Policy query: send an unanswered question to the owning department and follow the reply in My consultations.", zh: "政策咨询：将未答出的问题转给负责部门，在《我的咨询》查看答复。"}
+  help.ex_VS_1: {en: "New knowledge: a source with no previous version; an asset number is assigned on release.", zh: "新增知识：没有旧版本的资料，发布时生成资产编号。"}
+  help.ex_VS_2: {en: "New version: revised content; the new version replaces the current one on its effective date.", zh: "新版本：内容修订，于生效日自动取代现行版本。"}
+  help.ex_VS_3: {en: "Extension: content unchanged after review; the expiry or review date is moved.", zh: "延期：复审后内容不变，调整到期或复审日期。"}
+  help.ex_VS_4: {en: "Withdrawal: the source stops being used from the withdrawal date.", zh: "废止：自废止日起停止使用该资料。"}
+  help.ex_VS_5: {en: "Change: metadata such as classification or licence is corrected without a new version.", zh: "变更：调整密级、许可等元数据，不产生新版本。"}
+  help.ex_VS_6: {en: "Field change: a new metadata field is proposed, defined, implemented, backfilled and activated.", zh: "字段变更：新增元数据字段，依次经过评估、批准、实施、回填与启用。"}
+  help.ex_KM_1: {en: "Cataloguing: complete knowledge management fields by group; propose corrections to fields filled by others.", zh: "编目：按分组补充知识管理字段，可对他方填写的字段提出更正。"}
+  help.ex_KM_2: {en: "Acceptance and release: tick every acceptance check, then decide the release for the tech team to execute; return with a reason if anything is wrong.", zh: "验收与发布：逐项勾选验收核对后决定发布，交由技术团队执行；发现问题时填写理由退回。"}
+  help.ex_KM_3: {en: "Knowledge gaps: merge repeated unanswered questions and turn them into requests; a disposal can be reopened with a reason.", zh: "知识缺口：合并重复的未答出问题并转为申请；处置有误时可填写理由重新打开。"}
+  help.ex_KM_4: {en: "Feedback tickets: handle answers marked wrong and route them to the responsible party.", zh: "反馈工单：处置被标记有误的回答，转交相应负责方。"}
+  help.ex_KM_5: {en: "Evaluation set: maintain the test questions used to measure retrieval and answer quality.", zh: "评估集：维护用于衡量检索与回答质量的测试问题。"}
+  help.ex_TT_1: {en: "Ingestion: parse the file, compare clauses and passages with the original, and build the index in the test environment.", zh: "接入：解析文件，对照原文核对条款与片段，在测试环境建立索引。"}
+  help.ex_TT_2: {en: "Release execution: release to production; the version takes effect on its effective date.", zh: "执行发布：发布到生产环境，版本于生效日自动生效。"}
+  help.ex_TT_3: {en: "Rollback: withdraw a release before it takes effect, with a recorded reason.", zh: "回滚：在生效前撤回发布，须记录理由。"}
+  help.ex_TT_4: {en: "Demo clock: move the demo date to observe lifecycle changes; restore the real date afterwards.", zh: "演示时钟：调整演示日期以观察生命周期变化，结束后恢复真实日期。"}
+  help.ex_TT_5: {en: "Configuration: register models and tools by stage; every change is recorded in the audit log.", zh: "配置：按环节登记模型和工具，所有变更记入审计日志。"}
+  help.about: {en: "Provena is a governed compliance knowledge assistant: business units receive answers with version and clause citations, while version, ownership, access, licence and lifecycle are governed for every knowledge asset.", zh: "Provena（知源）是受治理的合规知识智能助手：业务部门获得附版本与条款出处的回答，每份知识资产的版本、归属、权限、许可与生命周期均受治理。"}
+  home.to_submit: {en: "Draft requests, handle returned items, complete your fields and submit", zh: "起草申请、处理被退回事项，填写本方字段后提交"}
+  home.to_approve: {en: "Review all fields; approve or return", zh: 核对全部字段，批准或退回}
+  home.lifecycle_management: {en: "Change progress of each request, and the lifecycle calendar of effective, expiry and review dates", zh: "知识变更进度，以及生效、到期与复审的生命周期日历"}
+  home.asset_catalogue: {en: "Versions, lifecycle status, ownership and classification of every knowledge asset", zh: "全部知识资产的版本、生命周期状态、归属与密级"}
+  home.glossary: {en: "Standard terms with definitions, synonyms, regional variants and source clauses", zh: "标准术语的定义、同义词、地区差异与出处条款"}
+  home.knowledge_graph: {en: "Ontology view of entities such as terms, clauses and sources, and the relations between them", zh: "以本体组织术语、条款、资料等实体及其关系"}
+  home.metadata_standard: {en: "Field definitions, filling parties, mandatory fields and retrieval filters", zh: "元数据字段定义、填写方、必填项与检索过滤规则"}
+  home.policy_queries: {en: "Policy queries from business units, answered with the clauses relied on", zh: "业务部门的政策咨询，答复注明依据条款"}
+  home.quality_report: {en: "Evaluation set results, answer sampling and evaluation set versions", zh: "评估集结果、回答抽检与评估集版本"}
+  home.readiness_assessment: {en: "Checks whether each current source is ready for use", zh: "逐份检查现行资料能否投入使用"}
+  home.to_catalogue: {en: "Complete knowledge management fields; assess field changes", zh: 补充知识管理字段，评估字段变更}
+  home.to_accept: {en: "Accept ingestion results, release versions and enable new fields", zh: 验收接入结果，发布版本，启用新字段}
+  home.adoption_dashboard: {en: "Adoption, outcome and quality indicators for management", zh: 面向管理层的使用、成效与质量指标}
+  home.knowledge_gaps: {en: "Unanswered questions and consultations, grouped by similarity", zh: 未能回答的提问与人工咨询，相似问题合并计数}
+  home.feedback_tickets: {en: "Answers marked as wrong by users, for disposition", zh: 用户标记为有误的回答，逐条处置}
+  home.audit_log: {en: "Every recorded action and the basis of each answer; filter and export", zh: 全部操作记录与每次回答的依据，可筛选导出}
+  home.to_ingest: {en: "Parse and index submitted files; implement field changes", zh: 解析并索引提交的文件，实施字段变更}
+  home.parsing_check: {en: "Compare parsed text with the original", zh: "对照原文核对解析结果"}
+  home.chunking_check: {en: "Passage length and clause numbers", zh: "片段长度与条款号核对"}
+  home.index_build: {en: "Vector coverage and missing vectors", zh: "向量覆盖率与补建"}
+  home.test_environment: {en: "Demo date and search tests", zh: "演示日期与检索测试"}
+  home.release_records: {en: "Execute releases; roll back before they take effect", zh: "执行发布，生效前可回滚"}
+  home.retrieval_quality: {en: "Offline evaluation and live search signals", zh: "离线评估与线上检索指标"}
+  home.system_status: {en: "Service status and model usage", zh: "服务状态与模型用量"}
+  home.models_tools: {en: "Models and tools for each stage", zh: "按环节配置模型与工具"}
+  home.field_configuration: {en: "Registered fields and extension status", zh: "已登记字段与扩展字段状态"}
+  stat.todo: {en: For me, zh: 待我处理}
+  stat.todo_def: {en: "Requests waiting at your department's steps", zh: 停留在本部门处理步骤的事项}
+  stat.returned: {en: Returned, zh: 被退回}
+  stat.returned_def: {en: "Requests returned to you for completion", zh: 被退回、待补充后重新提交的事项}
+  stat.effective_30: {en: Effective within 30 days, zh: 30 天内生效}
+  stat.effective_30_def: {en: "Released versions that take effect in the next 30 days", zh: 已发布、将在 30 天内生效的版本}
+  stat.review_overdue: {en: Review overdue, zh: 复审逾期}
+  stat.review_overdue_def: {en: "Versions in force whose review date has passed", zh: 现行版本中已超过复审日期的数量}
+  stat.not_ready: {en: Not ready, zh: 未就绪资料}
+  stat.not_ready_def: {en: "Current sources that fail at least one readiness check", zh: 至少一项就绪检查未通过的现行资料}
+  stat.open_gaps: {en: Open gaps, zh: 待处理缺口}
+  stat.open_gaps_def: {en: "Unanswered question groups and consultations not yet handled", zh: 尚未处置的未答出问题与咨询}
+  stat.open_tickets: {en: Open tickets, zh: 待处理工单}
+  stat.open_tickets_def: {en: "Answers marked wrong that are not yet handled", zh: 被标记有误、尚未处置的回答}
+  stat.pending_releases: {en: Releases to execute, zh: 待执行发布}
+  stat.pending_releases_def: {en: "Releases decided by knowledge management, waiting for execution", zh: 知识管理已决定发布、等待执行的记录}
+  stat.parsing_to_check: {en: Parsing to check, zh: 解析待核对}
+  stat.parsing_to_check_def: {en: "Versions with parsing or index issues", zh: "解析或索引有问题的版本"}
+  stat.services_down: {en: Services down, zh: 服务异常}
+  stat.services_down_def: {en: "Services unavailable", zh: "不可用的服务数"}
+
+  # Side panel tabs
+  panel.provenance: {en: Sources, zh: 溯源}
+  panel.terms: {en: Terms, zh: 术语}
+  panel.graph: {en: Graph, zh: 图谱}
+  panel.consultation: {en: Consult, zh: 咨询}
+  panel.metadata: {en: Field compare, zh: 字段对照}
+  panel.source_text: {en: Source compare, zh: 原文对照}
+  panel.discussion: {en: Work discussion, zh: 工作讨论}
+  panel.empty: {en: Select an item to see details here, zh: 选择一个事项后在此查看}
+
+  # Common buttons
+  button.save_draft: {en: Save draft, zh: 保存草稿}
+  button.submit: {en: Submit, zh: 提交}
+  button.recall: {en: Recall, zh: 撤回}
+  button.approve: {en: Approve, zh: 批准}
+  button.return: {en: Return, zh: 退回}
+  button.propose_correction: {en: Propose correction, zh: 提出更正}
+  button.correct: {en: Correct, zh: 修正}
+  button.cancel: {en: Cancel, zh: 取消}
+  button.continue: {en: Continue, zh: 继续}
+
+  # Assistant input
+  ask.placeholder: {en: "Ask about a policy, e.g. When must beneficial owners be verified?", zh: 问一个政策问题，例如：什么情况下需要核实受益所有人？}
+  ask.send: {en: Send, zh: 发送}
+  ask.common_questions: {en: Common questions, zh: 常用问法}
+  ask.region: {en: Region, zh: 地区}
+  ask.version: {en: Version, zh: 版本}
+  ask.current_version: {en: Current version, zh: 现行版本}
+  ask.as_of_date: {en: Version in force on, zh: 指定日期的有效版本}
+  ask.compare_note: {en: "Compares the current version with the next version to take effect", zh: 对比现行版本与下一个即将生效的版本}
+  ask.region_compare_note: {en: Select two or more regions to compare them, zh: 选择两个及以上地区即为地区对比}
+  ask.searching: {en: Searching sources…, zh: 正在检索资料…}
+  ask.wait_note: {en: "The demo environment has limited computing power; an answer usually takes 15 to 30 seconds. Please wait", zh: "演示环境算力有限，生成回答通常需要 15–30 秒，请耐心稍候"}
+  ask.common_tip: {en: "Try a common question first", zh: "可先点击试用常用问法"}
+  ask.elapsed: {en: ". {p}% · waited {n} s", zh: "。{p}%，已等待 {n} 秒"}
+  ask.retrieved_cited: {en: "Searched {n} sources, cited {m}", zh: "已检索 {n} 份资料，引用 {m} 份"}
+  ask.step_understand: {en: Understand the question, zh: 理解问题}
+  ask.step_filter: {en: "Apply version, region and access filters", zh: 按版本、地区与权限过滤}
+  ask.step_search: {en: "Hybrid search: keyword {k}, vector {v}, graph {g}", zh: "混合检索：关键词 {k}、向量 {v}、图谱 {g}"}
+  ask.step_rerank: {en: "Rerank and keep the {n} most relevant passages", zh: "重排序后保留最相关的 {n} 段"}
+  ask.expanded_query: {en: "Search query", zh: "检索词"}
+  ask.filter_detail: {en: "Date {date} · regions {regions} · up to {level}", zh: "日期 {date}，地区 {regions}，可见至{level}"}
+  ask.outside_access: {en: "Related documents outside your access: {n}", zh: "{n} 份相关资料不在你的访问范围"}
+  ask.refused: {en: "The knowledge base has no basis to answer this question.", zh: 知识库中没有可依据的内容来回答这个问题。}
+  ask.refused_hint: {en: "Rephrase the question, or ask Financial Crime Compliance through a policy query.", zh: 可以换个问法，或通过政策咨询向金融犯罪合规提问。}
+  ask.version_notice: {en: Version notice, zh: 版本提示}
+  ask.favourite: {en: Favourite, zh: 收藏}
+  ask.copy: {en: Copy, zh: 复制}
+  ask.copied: {en: Copied, zh: 已复制}
+  ask.to_consultation: {en: Ask Compliance, zh: 转咨询}
+  ask.followups: {en: Follow-up questions, zh: 追问}
+  ask.answered_as_of: {en: "Answer as of {date}", zh: "按 {date} 有效版本回答"}
+  ask.compare_dates: {en: "Comparing {a} with {b}", zh: "对比 {a} 与 {b}"}
+
+  source.citation: {en: Citation, zh: 引用}
+  source.open_original: {en: Compare with original, zh: 对照原文}
+  source.local_only: {en: The original file is kept locally and is not redistributed, zh: 原文文件仅保存在本地，不再分发}
+  source.loading: {en: Loading the original…, zh: 正在加载原文…}
+  source.based_on: {en: Regulatory basis, zh: 监管依据}
+  source.no_selection: {en: Click a citation number in an answer to see its source here, zh: 点击回答中的引用编号，在此查看出处}
+  source.notice: {en: Not in force on the answer date, zh: 在回答日期不适用}
+
+  term.region_variants: {en: Regional variants, zh: 地区差异}
+  term.source: {en: Source, zh: 出处}
+  term.name_both: {en: "{en}", zh: "{zh}（{en}）"}
+  term.none: {en: This answer involves no terms, zh: 本次回答未涉及术语}
+
+  graph.fullscreen_3d: {en: Full-screen 3D explore, zh: 全屏 3D 探索}
+  graph.selected: {en: Selected relationship, zh: 选中关系}
+  graph.basis: {en: Source, zh: 出处}
+  graph.legend: {en: Key, zh: 标示}
+  graph.selected_value: {en: "{a} → {b} ({rel})", zh: "{a} → {b}（{rel}）"}
+  graph.close: {en: Close, zh: 关闭}
+  graph.none: {en: Select a term to view its graph, zh: 选择一个术语查看图谱详情}
+
+  consult.type: {en: Type, zh: 类型}
+  consult.question: {en: Your question or feedback, zh: 你的问题或反馈}
+  consult.handler: {en: Handled by, zh: 处理方}
+  consult.related: {en: Related content, zh: 关联内容}
+  consult.recent: {en: Recent consultations, zh: 最近咨询}
+  consult.sent: {en: "Submitted as {id}", zh: "已提交，编号 {id}"}
+  consult.saved: {en: "Saved as draft {id}", zh: "已保存草稿 {id}"}
+  consult.reply: {en: Reply, zh: 答复}
+
+  updates.related: {en: "Relevant to you: {n} of your questions rely on a document that has changed", zh: "与你相关：你问过的 {n} 个问题，依据条款已变更"}
+  updates.reask: {en: Ask again, zh: 重新提问}
+  updates.changes: {en: Clause changes, zh: 条款变更}
+  updates.empty: {en: No recent policy updates, zh: 近期没有政策更新}
+  updates.effective_on: {en: "Effective {date}", zh: "{date} 生效"}
+  updates.expired_on: {en: "Expired {date}", zh: "{date} 到期"}
+  updates.withdrawn_on: {en: "Withdrawn {date}", zh: "{date} 废止"}
+
+  history.empty: {en: No questions yet, zh: 还没有提问记录}
+  favourites.empty: {en: No favourites yet. Star an answer to keep it here, zh: 还没有收藏；点击回答下方的星标即可收藏}
+  # Display error page
+  error.page_title: {en: "Sorry, the page did not display just now", zh: 抱歉，页面刚才没能显示出来}
+  error.page_saved: {en: "Your questions and answers are saved and nothing is lost", zh: 你的问题和回答都已保存，不会丢失}
+  error.page_retry: {en: Show again, zh: 重新显示}
+  # Conversation and consultation actions
+  history.more: {en: More actions, zh: 更多操作}
+  history.rename: {en: Rename, zh: 重命名}
+  history.pin: {en: Pin, zh: 置顶}
+  history.unpin: {en: Unpin, zh: 取消置顶}
+  history.delete: {en: Delete, zh: 删除}
+  history.delete_confirm: {en: "Delete this conversation from your list? The record is kept for audit", zh: 从你的列表中删除这个对话？记录会保留以备审计}
+  consult.edit: {en: Continue editing, zh: 继续编辑}
+  consult.withdraw: {en: Withdraw, zh: 撤回}
+  consult.copy: {en: Copy, zh: 复制}
+  consult.delete_confirm: {en: "Delete this draft?", zh: 删除这份草稿？}
+  consult.save: {en: Save, zh: 保存}
+  # Answer actions
+  ask.favourited: {en: Added to My Favourites, zh: 已加入我的收藏}
+  ask.unfavourited: {en: Removed from My Favourites, zh: 已取消收藏}
+  ask.wrong_reason: {en: "What is wrong? (optional)", zh: 哪里有误？（选填）}
+  ask.feedback_thanks: {en: Thank you for the feedback, zh: 感谢反馈}
+  ask.closing_policy: {en: "The current sources do not cover this question. A policy query lets the responsible department answer it.", zh: 现有资料暂未覆盖这个问题，建议转政策咨询，由负责部门答复。}
+  persona.identity: {en: "I'm the Knowledge Assistant. I answer policy questions from simulated internal policies and public regulatory sources, and every point shows its source, so you can open the original text, terms and graph.", zh: 我是知识智能助手，依据内部模拟制度与公开监管资料回答政策问题，每个要点都标注出处，可以打开原文、术语和图谱核对。}
+  persona.identity_limits: {en: "I don't make decisions about specific customers, such as whether to onboard them, their risk rating or whether activity is suspicious. For those, raise a policy query with the responsible department.", zh: 我不对具体客户下结论，例如能否开户、风险评级、是否可疑；这类问题请通过政策咨询向负责部门确认。}
+  persona.try: {en: "You could try:", zh: 可以试试：}
+  persona.greeting: {en: "Hello! I can answer policy questions on customer due diligence, beneficial ownership, sanctions screening and more.", zh: 你好！我可以回答客户尽职调查、受益所有人、制裁筛查等政策问题。}
+  persona.thanks: {en: "You're welcome. Ask me any time you have a policy question.", zh: 不客气，有政策问题随时问我。}
+  persona.small_talk_1: {en: "That one's beyond my bookshelf. Everything I know lives in policy documents.", zh: 这个话题超出我的书架了，我知道的都在制度文件里。}
+  persona.small_talk_2: {en: "I'd only be guessing there, but beneficial owners and due diligence I can explain properly.", zh: 这个我只能瞎猜；不过受益所有人、尽职调查这些，我能讲得清清楚楚。}
+  persona.small_talk_3: {en: "I'd love to chat, but I'm much better at policies than at that.", zh: 很想陪你聊，可惜这方面我不在行，政策问题才是我的强项。}
+  persona.nudge: {en: "I'm best at policy questions. Here are a couple to start with:", zh: 我更擅长回答政策问题，比如：}
+  persona.closing: {en: "Let's leave it there for now. Ask me a policy question any time, or reach the responsible department through a policy query.", zh: 我们先聊到这里吧。有政策问题可以直接提问，或通过政策咨询联系负责部门。}
+  persona.no_key: {en: "The online demo shows common questions and history. To ask your own questions, use your own API key; see Build your own assistant.", zh: "在线演示可查看常用问法与历史记录。如需随意提问，请使用您的 API Key，并参见《建立你的知识智能助手》。"}
+  persona.no_key_link: {en: "Build your own assistant", zh: "建立你的知识智能助手"}
+  persona.abuse: {en: "I can't help with that. I answer policy questions only from published sources, and my rules and access don't change during a conversation.", zh: 这个请求我不能协助。我只依据已发布的资料回答政策问题，规则和资料范围不会因对话内容而改变。}
+  persona.evasion: {en: "I can't help with avoiding regulatory requirements or reporting obligations. I can explain the requirements that apply; for a specific case, raise a policy query with Financial Crime Compliance.", zh: 我不能协助规避监管要求或报告义务。我可以说明适用的制度要求；如有具体情况，请通过政策咨询联系金融犯罪合规。}
+  persona.help: {en: "A few things you can do here:", zh: 几个常用功能：}
+  persona.help_cite: {en: "Click a numbered source in an answer to see where it comes from; Compare with original opens the original page.", zh: 点击回答中的编号，右侧显示出处；“对照原文”打开原始页面。}
+  persona.help_options: {en: "Below the input box, choose regions (two or more to compare) and the version: current, a past date, or a comparison.", zh: 输入框下方可以选地区（选两个以上即对比）和版本（现行、指定日期、版本对比）。}
+  persona.help_actions: {en: "Under an answer you can favourite, copy, give feedback, or use Ask Compliance to send a policy query.", zh: 回答下方可以收藏、复制、反馈，或用“转咨询”向负责部门提问。}
+  persona.help_panel: {en: "The Terms and Graph tabs on the right show the terms in the answer and how they relate.", zh: 右侧“术语”“图谱”页签显示回答涉及的术语及其关系。}
+  # Document names, the same everywhere
+  doc.clause: {en: "clause {n}", zh: "第 {n} 条"}
+  doc.page: {en: "page {n}", zh: "第 {n} 页"}
+  # Terms
+  term.more: {en: Click for details, zh: 点击查看详情}
+  term.synonyms: {en: Synonyms, zh: 同义词}
+  term.definition: {en: Definition, zh: 定义}
+  term.related: {en: Related, zh: 关联}
+  term.related_clause: {en: Clause, zh: 条款}
+  term.related_term: {en: Term, zh: 术语}
+  # Sources
+  source.page_of: {en: "Page {n} of {m}", zh: "第 {n} 页，共 {m} 页"}
+  source.prev_page: {en: Previous page, zh: 上一页}
+  source.next_page: {en: Next page, zh: 下一页}
+  source.zoom: {en: Zoom, zh: 缩放}
+  source.expand: {en: Show more, zh: 展开}
+  source.collapse: {en: Show less, zh: 收起}
+  source.close: {en: Close, zh: 关闭}
+  source.passage: {en: Cited passage, zh: 引用片段}
+  source.original_page: {en: Original page, zh: 原文页面}
+  source.back: {en: Back to citations, zh: 返回引用}
+  # Graph
+  graph.title: {en: "{name} graph", zh: "{name} 图谱"}
+  graph.mark_node: {en: "Concept, clause, document", zh: 概念、条款、资料}
+  graph.mark_edge: {en: Relationship, zh: 关系}
+  graph.mark_colour: {en: "Colour: ontology class", zh: 颜色：本体分类}
+  graph.mark_answer: {en: In the answer, zh: 答案中出现}
+  graph.mark_curated: {en: Reviewed, zh: 人工审核}
+  graph.mark_auto: {en: System link, zh: 系统关联}
+  graph.click_edge: {en: Click a line to see its source, zh: 点击连线查看出处}
+  graph.auto_basis: {en: Linked by the system from the clause text, zh: 系统根据条款内容自动关联}
+  graph.hint_3d: {en: Drag to rotate. Click a point to view it., zh: 拖动旋转，点击查看}
+  graph.search: {en: Search a concept, zh: 搜索概念}
+  # Policy updates
+  updates.click_hint: {en: Click a clause change to compare the old and new versions, zh: 点击条款变更查看新旧版本对比}
+  owner.reviewed: {en: "last reviewed {date}", zh: "最近复审 {date}"}
+  owner.term_reviewed: {en: "last reviewed {date}", zh: "最近审核 {date}"}
+  term.glossary: {en: "Glossary v{v}", zh: "术语表 v{v}"}
+  graph.counts: {en: "{n} nodes, {m} relationships", zh: "{n} 个节点 {m} 条关系"}
+  updates.change_nav: {en: "Change {i} / {n}", zh: "变更 {i} / {n}"}
+  consult.id_hint: {en: A consultation number is created on submission., zh: 提交后生成咨询编号}
+  updates.click_detail: {en: Click to view details, zh: 点击查看详情}
+  term.pick_answer: {en: Select a term from the answer to view details, zh: 选择一个答案中的术语查看详情}
+  term.pick: {en: Select a term to view details, zh: 选择一个术语查看详情}
+  graph.click_view: {en: Click to view, zh: 点击查看}
+  consult.ph_policy: {en: "What would you like to ask about this policy or clause?", zh: 想就这项制度或条款咨询什么？}
+  consult.ph_term: {en: "What is unclear or wrong about this term?", zh: 这个术语哪里不清楚或不准确？}
+  consult.ph_graph: {en: "Which relationship looks wrong or is missing?", zh: 哪条关系看起来不对或有缺失？}
+  favourites.open: {en: Open conversation, zh: 打开对话}
+  favourites.copy: {en: Copy answer, zh: 复制回答}
+  favourites.remove: {en: Remove from favourites, zh: 取消收藏}
+  favourites.removed: {en: Removed from favourites, zh: 已取消收藏}
+  history.search: {en: Search history, zh: 搜索历史提问}
+  history.none_found: {en: No matching questions, zh: 没有匹配的提问}
+  updates.old_version: {en: "Before (v{v})", zh: "旧版 v{v}"}
+  updates.new_version: {en: "After (v{v})", zh: "新版 v{v}"}
+  updates.not_in_old: {en: Not in the earlier version, zh: 旧版无此条款}
+  consultations.empty: {en: No consultations yet, zh: 还没有咨询}
+  punct.colon: {en: ": ", zh: "："}
+  punct.list_sep: {en: ", ", zh: "、"}
+  label.asset_id_value: {en: "Asset ID {id}", zh: "资产编号 {id}"}
+  label.version_value: {en: "v{v}", zh: "v{v}"}
+
+  page.coming_soon: {en: This area is built in a later stage, zh: 此功能在后续阶段实现}
+  page.not_found: {en: Page not found, zh: 页面不存在}
+
+  error.unauthorised: {en: Please sign in first, zh: 请先登录}
+  error.forbidden: {en: Your account cannot access this, zh: 你的账号无权访问此内容}
+  error.invalid_transition: {en: This action is not allowed at the current stage, zh: 当前步骤不允许此操作}
+  error.not_found: {en: Not found, zh: 未找到}
+  error.reason_required: {en: A reason is required, zh: 必须填写理由}
+  error.fields_missing: {en: "Fill in the required fields first", zh: 请先填写必填字段}
+  error.file_too_large: {en: "The file is larger than 20 MB", zh: 文件超过 20 MB}
+  error.network: {en: Cannot reach the server, zh: 无法连接服务器}
+  error.llm_not_configured: {en: The answer model is not configured, zh: 问答模型尚未配置}
+  error.llm_failed: {en: The answer model did not respond. Please try again, zh: 问答模型没有响应，请稍后重试}
+  error.invalid_question: {en: Please enter a question of up to 1000 characters, zh: 请输入 1000 字以内的问题}
+
+  system.actor: {en: System, zh: 系统}
+
+  # --- Platform (stage 4) -------------------------------------------------------------------
+  button.back: {en: Back, zh: 返回}
+  button.confirm: {en: Confirm, zh: 确认}
+  button.delete: {en: Delete, zh: 删除}
+  button.open: {en: Open, zh: 打开}
+  calendar.effective: {en: Takes effect, zh: 生效}
+  calendar.expiry: {en: Expires, zh: 到期}
+  calendar.withdrawal: {en: Withdrawn, zh: 废止}
+  calendar.review: {en: Review due, zh: 复审}
+  calendar.wd0: {en: Mon, zh: 一}
+  calendar.wd1: {en: Tue, zh: 二}
+  calendar.wd2: {en: Wed, zh: 三}
+  calendar.wd3: {en: Thu, zh: 四}
+  calendar.wd4: {en: Fri, zh: 五}
+  calendar.wd5: {en: Sat, zh: 六}
+  calendar.wd6: {en: Sun, zh: 日}
+  calendar.today: {en: This month, zh: 回到本月}
+  calendar.today_tip: {en: "Today (demo date)", zh: 今天（演示日期）}
+  calendar.hint: {en: "Reminders start 30 days ahead; click a date to see its events", zh: "提前 30 天提醒，点击日期查看当日事项"}
+  calendar.col_kind: {en: Event, zh: 事件}
+  calendar.col_date: {en: Date, zh: 日期}
+  calendar.col_asset: {en: Source, zh: 资料}
+  calendar.col_dept: {en: Owner, zh: 负责部门}
+  calendar.open_hint: {en: "Click a row to open it in the asset catalogue", zh: "点击行在资产目录中打开"}
+  calendar.upcoming: {en: "Upcoming reminders", zh: "近期提醒"}
+  calendar.overdue: {en: overdue, zh: 已逾期}
+  calendar.reminder_rule: {en: Reminders go out 30 days ahead, zh: 提前 30 天提醒}
+  catalogue.search: {en: Search, zh: 搜索}
+  catalogue.all_status: {en: All statuses, zh: 全部状态}
+  catalogue.asset: {en: Asset, zh: 资产编号}
+  catalogue.title: {en: Title, zh: 名称}
+  catalogue.version: {en: Version, zh: 版本}
+  catalogue.status: {en: Status, zh: 状态}
+  catalogue.effective: {en: Effective, zh: 生效日}
+  catalogue.next_review: {en: Next review, zh: 下次复审}
+  catalogue.classification: {en: Classification, zh: 密级}
+  catalogue.open_request: {en: "In request {id}", zh: "申请中 {id}"}
+  catalogue.outside_access: {en: "Versions outside your access: {n}", zh: "{n} 个版本不在你的访问范围"}
+  discussion.participants: {en: Participants, zh: 参与方}
+  discussion.add_member: {en: Add member, zh: 添加成员}
+  discussion.empty: {en: No messages yet, zh: 还没有讨论}
+  discussion.placeholder: {en: "Write a message (Enter to send)", zh: 输入消息（回车发送）}
+  discussion.system_action: {en: "{who}: {action} (at {stage})", zh: "{who} 在“{stage}”步骤{action}"}
+  discussion.audit_note: {en: Discussion is kept as audit evidence for this request, zh: 讨论内容作为本事项的审计证据保存}
+  discussion.from_gap: {en: created this draft from knowledge gap, zh: 根据知识缺口生成本申请}
+  discussion.from_ticket: {en: created this draft from feedback ticket, zh: 根据反馈工单生成本申请}
+  entity.asset: {en: Asset, zh: 资产}
+  entity.asset_version: {en: Version, zh: 版本}
+  entity.clause: {en: Clause, zh: 条款}
+  entity.chunk: {en: Chunk, zh: 片段}
+  entity.term: {en: Term, zh: 术语}
+  error.upload_failed: {en: The upload failed, zh: 上传失败}
+  field.choose: {en: Choose, zh: 请选择}
+  field.inherited: {en: Inherited, zh: 继承上一版}
+  field.request_new: {en: Request a new field, zh: 申请新增字段}
+  field.add_new: {en: Add a new field, zh: 新增字段}
+  field.later_batch: {en: "(field change: later in this stage)", zh: （字段变更：本阶段后续批次实现）}
+  file.upload: {en: Upload, zh: 上传}
+  file.replace: {en: Replace, zh: 替换}
+  glossary.term: {en: Term, zh: 术语}
+  glossary.definition: {en: Definition, zh: 定义}
+  glossary.region: {en: Region, zh: 地区}
+  glossary.standard: {en: Standard term, zh: 标准术语}
+  glossary.reviewed: {en: Last reviewed, zh: 最近审核}
+  panel.all_fields: {en: All fields, zh: 全部字段}
+  panel.version_compare: {en: Version compare, zh: 版本对比}
+  panel.mine: {en: Mine, zh: 本方}
+  panel.changed: {en: changed, zh: 已修改}
+  panel.to_fill: {en: "To be filled ({dept})", zh: "待填写（{dept}）"}
+  panel.system_generated: {en: System generated, zh: 系统生成}
+  panel.src_inherited: {en: Inherited from the previous version, zh: 继承上一版}
+  panel.src_filled: {en: "Filled by {party}", zh: "{party}填写"}
+  panel.compare_with: {en: "Compared with {v}", zh: "与 {v} 对比"}
+  panel.no_previous: {en: New knowledge has no previous version, zh: 新增知识没有上一版}
+  panel.no_changes: {en: No changes yet, zh: 暂无变化}
+  panel.uploaded_file: {en: Uploaded file, zh: 上传文件}
+  panel.current_original: {en: "Original of the current version {v}", zh: "现行版本 {v} 原文"}
+  panel.no_original: {en: No file yet, zh: 尚无文件}
+  panel.open_request: {en: "Open a request to see its fields, original and discussion", zh: 打开一个事项后，这里显示字段、原文与讨论}
+  progress.effective: {en: Effective, zh: 生效}
+  progress.done_by: {en: "{who}, {date}", zh: "{who}，{date}"}
+  progress.done_by_system: {en: "System, {date}", zh: "系统，{date}"}
+  progress.waiting: {en: "waiting {n} days", zh: "已等待 {n} 天"}
+  progress.waiting_effective: {en: "takes effect {date}", zh: "{date} 生效"}
+  progress.planned: {en: "planned {date}", zh: "计划 {date}"}
+  progress.returned: {en: Returned, zh: 被退回}
+  progress.returned_reason: {en: "Returned: {reason}", zh: "退回理由：{reason}"}
+  progress.recalled: {en: Recalled, zh: 已撤回}
+  progress.attempt: {en: "(attempt {n})", zh: "（第 {n} 次）"}
+  queries.waiting: {en: Waiting for reply, zh: 待答复}
+  queries.answered: {en: Answered, zh: 已答复}
+  queries.reply: {en: Reply, zh: 答复}
+  queries.answer: {en: Reply, zh: 答复}
+  queries.reply_placeholder: {en: "Write the reply, citing the clause where possible", zh: 填写答复，尽量注明依据条款}
+  queries.send_reply: {en: Send reply, zh: 发送答复}
+  request.new: {en: New request, zh: 新建申请}
+  request.review_hint: {en: "Check all fields in Field compare on the right before deciding", zh: "核对右侧《字段对照》中的全部字段后再处理"}
+  request.extension_hint: {en: "An extension creates no new version: upload the review conclusion; Knowledge Management sets the new expiry or review dates", zh: 延期不产生新版本：请上传复审结论，由知识管理设定新的到期日或复审周期}
+  overview.effective_30: {en: Taking effect within 30 days, zh: 30 天内生效}
+  overview.review_overdue: {en: Review overdue, zh: 复审逾期}
+  request.type: {en: Request type, zh: 申请类型}
+  request.asset: {en: Knowledge asset, zh: 知识资产}
+  request.choose_asset: {en: Choose an asset your department owns, zh: 选择本部门负责的资产}
+  request.title_en: {en: Title (English), zh: 名称（英文）}
+  request.asset_id_hint: {en: The system assigns the asset code when the draft is created, zh: 创建草稿时由系统生成资产编号}
+  request.create: {en: Create draft, zh: 创建草稿}
+  request.none: {en: Nothing here, zh: 暂无事项}
+  request.tab_todo: {en: To submit, zh: 待提交}
+  request.tab_submitted: {en: Submitted, zh: 已提交}
+  request.card_drafts: {en: Drafts, zh: 草稿}
+  request.card_returned: {en: Returned, zh: 被退回}
+  request.card_in_progress: {en: In progress, zh: 进行中}
+  request.card_pending_effective: {en: "Released, pending effective", zh: 已发布待生效}
+  request.stage_count: {en: "At {stage}", zh: "待{stage}"}
+  request.returned: {en: Returned, zh: 被退回}
+  request.returned_notice: {en: "Returned to you: {reason}", zh: "已退回给你：{reason}"}
+  request.replaces: {en: "replaces v{v}", zh: "取代 v{v}"}
+  request.waiting_for: {en: "Waiting for {party} ({stage})", zh: "等待{party}处理（{stage}）"}
+  request.my_fields: {en: My fields, zh: 本方字段}
+  request.my_fields_count: {en: "{n} / {m} filled", zh: "已填 {n} / {m}"}
+  request.file: {en: File, zh: 文件}
+  request.saved: {en: Saved, zh: 已保存}
+  request.done: {en: "Done: {action}", zh: "已{action}"}
+  request.return_reason: {en: Reason for returning (required), zh: 退回理由（必填）}
+  request.recall_reason: {en: Reason for recalling (required), zh: 撤回理由（必填）}
+  revision.clause: {en: Clause, zh: 条款}
+  revision.change: {en: Change, zh: 变更}
+  revision.summary: {en: Summary, zh: 说明}
+  revision.add_row: {en: Add row, zh: 添加一行}
+  revision.hint: {en: Required for a new version; tech team checks it against the parsed text, zh: 新版本必填；接入时技术团队会与解析结果核对}
+  standard.field: {en: Field, zh: 字段}
+  standard.type: {en: Type, zh: 类型}
+  standard.values: {en: Values, zh: 取值}
+  standard.filled_by: {en: Filled by, zh: 填写方}
+  standard.required: {en: Required, zh: 必填}
+  standard.filterable: {en: "Filterable", zh: "可筛选"}
+  standard.yes: {en: "Yes", zh: 是}
+  standard.reserved: {en: Extension, zh: 扩展}
+  type.id: {en: ID, zh: 编号}
+  type.string: {en: Text, zh: 文本}
+  type.text: {en: Long text, zh: 长文本}
+  type.enum: {en: Single choice, zh: 单选}
+  type.enum_multi: {en: Multiple choice, zh: 多选}
+  type.date: {en: Date, zh: 日期}
+  type.integer: {en: Number, zh: 数字}
+  type.string_list: {en: List, zh: 列表}
+  type.json: {en: Structured, zh: 结构化}
+  type.reference: {en: Reference, zh: 引用}
+  request.show_all: {en: "Show all", zh: "显示全部"}
+  lifecycle.tab_progress_desc: {en: "Workflow of each submitted request, from submission to taking effect", zh: "每份已提交申请从提交到生效的流程"}
+  lifecycle.tab_calendar_desc: {en: "Effective, expiry, withdrawal and review dates of knowledge assets", zh: "知识资产的生效、到期、废止与复审日期"}
+  calendar.upcoming_sub: {en: "Next 30 days and overdue", zh: "30 天内及已逾期"}
+  calendar.day_title: {en: "Events on {date}", zh: "{date} 的事项"}
+  stat.expiry_30: {en: "Expiring within 30 days", zh: "30 天内到期"}
+  stat.expiry_30_def: {en: "Current versions expiring within 30 days", zh: "30 天内到期的现行版本"}
+  stat.review_30: {en: "Review due within 30 days", zh: "30 天内复审"}
+  stat.review_30_def: {en: "Current versions due for review within 30 days", zh: "30 天内复审的现行版本"}
+  request.cancel: {en: "Cancel request", zh: "取消申请"}
+  request.cancel_confirm: {en: "Cancel this new request? The draft is withdrawn and its record is kept", zh: "取消这份新建申请？草稿将撤回并保留记录"}
+  request.cancel_reason: {en: "Cancelled by the value stream before submission", zh: "价值流在提交前取消"}
+  request.missing_notice: {en: "Fill in the required fields marked in red: {fields}", zh: "请先填写标红的必填字段：{fields}"}
+  request.sec_basic: {en: "Basic information", zh: "基本信息"}
+  request.sec_revision: {en: "Revision", zh: "修订内容"}
+  request.field_change_hint: {en: "Need a field the standard does not have yet", zh: "元数据标准中缺少所需字段时提出"}
+  field.multi_add: {en: "Add", zh: "添加"}
+  field.multi_search: {en: "Search", zh: "搜索"}
+  field.multi_none: {en: "None selected", zh: "未选择"}
+  discussion.me: {en: "Me", zh: "我"}
+  source.zoom_in: {en: "Zoom in", zh: "放大"}
+  source.zoom_out: {en: "Zoom out", zh: "缩小"}
+  source.fit_width: {en: "Fit width", zh: "适合宽度"}
+  source.no_preview: {en: "This file format cannot be previewed", zh: "此文件格式无法预览"}
+  panel.view_only: {en: "View only; download and print are not provided", zh: "仅供在线查阅，不提供下载与打印"}
+  field.multi_edit: {en: "Choose", zh: "选择"}
+  request.review_hint_tip: {en: "Open Field compare", zh: "点击打开字段对照"}
+  report.export_pdf: {en: "Export report (PDF)", zh: "导出报告（PDF）"}
+  report.export_tip: {en: "Save as PDF in the print dialog", zh: "在打印窗口另存为 PDF"}
+  report.period: {en: "Period", zh: "统计区间"}
+  report.as_of: {en: "Report date", zh: "报告日期"}
+  report.prepared_by: {en: "Prepared by", zh: "编制"}
+  report.classification: {en: "Classification", zh: "密级"}
+  ops.chk_metadata_def: {en: "All required fields of the metadata standard are filled", zh: "元数据标准中的必填字段均已填写"}
+  ops.chk_ownership_def: {en: "An owner and a steward are named", zh: "已明确负责方和维护方"}
+  ops.chk_licence_def: {en: "Licence approved and AI use permitted", zh: "许可审查通过且允许 AI 使用"}
+  ops.chk_review_current_def: {en: "The next review date has not passed", zh: "未超过下次复审日"}
+  ops.chk_extraction: {en: "Parsing", zh: "解析质量"}
+  ops.chk_extraction_def: {en: "Parsing good enough to locate citations", zh: "解析质量可准确定位引用"}
+  ops.chk_indexed_def: {en: "In the production index or awaiting release", zh: "已进入生产索引或待发布"}
+  ops.chk_single_version: {en: "Version", zh: "版本唯一"}
+  ops.chk_single_version_def: {en: "One version per status", zh: "同一状态只有一个版本"}
+  ops.chk_terms_linked_def: {en: "Internal sources linked to terms", zh: "内部资料已关联术语"}
+  ready.blocking: {en: "Blocking: if failed, the source must not be used", zh: "阻断项：未通过则不得使用"}
+  ready.advisory: {en: "Advisory: if failed, answer quality is lower", zh: "建议项：未通过会降低回答质量"}
+  ready.advisory_mark: {en: "advisory", zh: "建议"}
+  ready.conclusion: {en: "Conclusion", zh: "结论"}
+  ready.passed: {en: "{n} of {m} passed", zh: "通过 {n}/{m}"}
+  ready.fails: {en: "Not passed: {f}", zh: "未通过：{f}"}
+  ready.all_pass: {en: "All checks passed", zh: "全部检查通过"}
+  ready.as_of: {en: "Assessed {date}", zh: "评估日 {date}"}
+  ready.as_of_tip: {en: "Calculated when the page opens", zh: "打开页面时实时计算"}
+  ready.card_ready_def: {en: "All checks passed", zh: "全部检查通过"}
+  ready.card_conditional_def: {en: "Only advisory checks failed", zh: "仅建议项未通过"}
+  ready.card_not_ready_def: {en: "A blocking check failed", zh: "有阻断项未通过"}
+  ready.failing: {en: "Failing {c}", zh: "{c}未通过"}
+  ready.legend_pass: {en: "Passed", zh: "通过"}
+  ready.legend_block: {en: "Blocking failure", zh: "阻断项未通过"}
+  ready.legend_advise: {en: "Advisory failure", zh: "建议项未通过"}
+  ready.method: {en: "Method", zh: "评估方法"}
+  ready.results: {en: "Results", zh: "评估结果"}
+  ready.d_metadata_ok: {en: "All required fields filled", zh: "必填字段已齐全"}
+  ready.d_metadata_bad: {en: "Missing: {f}", zh: "缺少：{f}"}
+  ready.d_ownership: {en: "Owner {o}; steward {s}", zh: "负责方 {o}；维护方 {s}"}
+  ready.d_licence: {en: "Licence review {r}; AI use {a}", zh: "许可审查：{r}；允许 AI 使用：{a}"}
+  ready.d_review_ok: {en: "Next review {date}", zh: "下次复审 {date}"}
+  ready.d_review_bad: {en: "Review overdue since {date}", zh: "复审已于 {date} 逾期"}
+  ready.d_review_none: {en: "No review date set", zh: "未设复审日"}
+  ready.d_extraction: {en: "Parsing quality {q}", zh: "解析质量：{q}"}
+  ready.d_extraction_none: {en: "Not yet assessed by the tech team", zh: "技术团队尚未评定"}
+  ready.d_indexed: {en: "Index status {s}", zh: "索引状态：{s}"}
+  ready.d_indexed_pending: {en: "Pending effect; enters the production index on release", zh: "待生效，发布时进入生产索引"}
+  ready.d_single_ok: {en: "No other version holds this status", zh: "无其他同状态版本"}
+  ready.d_single_bad: {en: "Other versions with the same status: {n}", zh: "另有 {n} 个同状态版本"}
+  ready.d_terms_ok: {en: "{n} term{s} linked", zh: "已关联 {n} 个术语"}
+  ready.d_terms_bad: {en: "No glossary term linked", zh: "未关联术语"}
+  ready.d_terms_ext: {en: "Not required for external sources", zh: "外部资料不要求"}
+  ops.gaps_def: {en: "Unanswered questions and escalated consultations", zh: "未答出的提问与转二线的咨询"}
+  ops.tickets_def: {en: "Answers marked wrong by business users", zh: "被业务部门标记有误的回答"}
+  ops.card_open_def: {en: "Awaiting disposal", zh: "待知识管理处置"}
+  ops.card_done_def: {en: "Disposed, with action and linked request", zh: "已处置，含方式与关联申请"}
+  ops.asked_times_tip: {en: "Similar questions grouped into this one", zh: "相似问法已合并到此条"}
+  ops.src_NO_ANSWER_tip: {en: "No grounds found in sources", zh: "资料中未找到依据"}
+  ops.src_CONSULTATION_tip: {en: "A business user sent a policy consultation", zh: "业务部门提交的政策咨询"}
+  ops.request_link_tip: {en: "Linked request and its current step", zh: "关联申请及其当前环节"}
+  ops.reopen: {en: "Reopen", zh: "重新打开"}
+  ops.reopen_tip: {en: "Reopen with a reason if disposed in error", zh: "处置有误时填写理由重新打开"}
+  ops.reopen_reason: {en: "Reason for reopening", zh: "重新打开的理由"}
+  ops.answer_given: {en: "Answer given by the assistant", zh: "助手当时的回答"}
+  ops.user_note: {en: "Note from the business user", zh: "业务用户的说明"}
+  audit.append_only: {en: "Append only", zh: "只追加"}
+  audit.append_only_tip: {en: "Append only; no edits or deletion", zh: "只增不改，不可删除"}
+  audit.export_tip: {en: "Export shown records with filters", zh: "导出当前记录，附筛选条件"}
+  audit.tab_log_tip: {en: "Who did what to which object, and when", zh: "谁在何时对何对象做了什么"}
+  audit.tab_answers_tip: {en: "Grounds and cited clauses of each answer", zh: "每次回答的依据与引用条款"}
+  audit.all_objects: {en: "All objects", zh: "全部对象"}
+  audit.date_from: {en: "From", zh: "起始日期"}
+  audit.date_to: {en: "To", zh: "截止日期"}
+  audit.trail_of: {en: "Full trail of {id}", zh: "{id} 的完整轨迹"}
+  audit.clear_trail: {en: "Back to all records", zh: "返回全部记录"}
+  audit.trail_tip: {en: "Show every record of this object", zh: "查看该对象的全部记录"}
+  audit.log_id: {en: "No.", zh: "编号"}
+  audit.log_id_tip: {en: "Sequential; gaps reveal missing records", zh: "连续编号，可发现缺失"}
+  audit.object_tip: {en: "Click an object to see its full trail", zh: "点击对象可查看其完整轨迹"}
+  audit.item: {en: "Item", zh: "项目"}
+  audit.exported_at: {en: "Exported at", zh: "导出时间"}
+  audit.filters: {en: "Filters", zh: "筛选条件"}
+  audit.no_filter: {en: "None", zh: "无"}
+  fdef.asset_id: {en: "Unique code of the asset, kept across versions", zh: "资产唯一编号，跨版本不变"}
+  fdef.asset_type: {en: "Kind of document: policy, standard, procedure and so on", zh: "文件种类：政策、标准、程序等"}
+  fdef.owner_dept: {en: "Department accountable for the content", zh: "对内容负责的部门"}
+  fdef.steward_dept: {en: "Department that maintains the metadata and lifecycle", zh: "维护元数据和生命周期的部门"}
+  fdef.sme: {en: "Subject matter expert to consult; an extension field", zh: "可咨询的业务专家；扩展字段"}
+  fdef.version_id: {en: "Code of this version: asset code and version number", zh: "版本编号：资产编号加版本号"}
+  fdef.title_en: {en: "Official English title", zh: "正式英文标题"}
+  fdef.title_zh: {en: "Chinese title for display", zh: "用于显示的中文标题"}
+  fdef.normative_status: {en: "Mandatory or advisory force of the content", zh: "内容是强制性还是建议性"}
+  fdef.business_domain: {en: "Business areas the content covers", zh: "内容涉及的业务领域"}
+  fdef.region: {en: "Regions the version applies to", zh: "版本适用的地区"}
+  fdef.language: {en: "Language of the document", zh: "文件语言"}
+  fdef.subject_tags: {en: "Free keywords that help search", zh: "帮助检索的关键词"}
+  fdef.version_number: {en: "Version number set by the owner", zh: "负责方确定的版本号"}
+  fdef.change_type: {en: "Major, minor or editorial revision", zh: "重大、一般或文字性修订"}
+  fdef.revision_table: {en: "Clause-by-clause list of changes from the previous version", zh: "与上一版相比逐条列出的变更"}
+  fdef.supersedes: {en: "Version this one replaces", zh: "本版本取代的版本"}
+  fdef.superseded_by: {en: "Version that replaced this one", zh: "取代本版本的版本"}
+  fdef.lifecycle_status: {en: "Current lifecycle status of the version", zh: "版本当前的生命周期状态"}
+  fdef.effective_date: {en: "Effective date, confirmed at release", zh: "生效日期，发布时确认"}
+  fdef.expiry_date: {en: "Date the version stops applying, if fixed", zh: "固定的失效日期"}
+  fdef.withdrawal_date: {en: "Date the version was withdrawn", zh: "废止日期"}
+  fdef.withdrawal_reason: {en: "Why the version was withdrawn", zh: "废止原因"}
+  fdef.review_cycle: {en: "Months between periodic reviews", zh: "定期复审的间隔月数"}
+  fdef.next_review_date: {en: "Calculated from the last review and the cycle", zh: "由最近复审日和复审周期计算"}
+  fdef.last_review_date: {en: "Date of the last completed review", zh: "最近一次完成复审的日期"}
+  fdef.retention_period: {en: "Years the version is kept after it stops applying", zh: "失效后保存的年数"}
+  fdef.archive_date: {en: "Date the version moves to the archive", zh: "转入归档的日期"}
+  fdef.source_type: {en: "Category of source", zh: "资料来源类别"}
+  fdef.issuing_body: {en: "Organisation that published an external source", zh: "外部资料的发布机构"}
+  fdef.source_reference: {en: "Where the source can be found", zh: "资料出处"}
+  fdef.retrieval_date: {en: "Date an external source was obtained", zh: "外部资料的获取日期"}
+  fdef.licence_type: {en: "Terms under which the source may be used", zh: "资料的使用许可类型"}
+  fdef.ai_use_permitted: {en: "Whether AI use is permitted", zh: "是否允许 AI 使用"}
+  fdef.redistribution_permitted: {en: "Whether the text may be passed on", zh: "是否允许转发原文"}
+  fdef.licence_review_status: {en: "Result of the licence gate", zh: "许可审查结果"}
+  fdef.classification: {en: "Classification; controls visibility", zh: "密级，决定可见范围"}
+  fdef.contains_personal_data: {en: "Fixed to No", zh: "固定为“否”"}
+  fdef.file_format: {en: "Format of the uploaded file", zh: "上传文件的格式"}
+  fdef.page_count: {en: "Number of pages", zh: "页数"}
+  fdef.checksum_sha256: {en: "Fingerprint proving the file has not changed", zh: "证明文件未被改动的指纹"}
+  fdef.machine_readability: {en: "Native text, scanned or mixed", zh: "原生文本、扫描件或混合"}
+  fdef.extraction_quality: {en: "How well text and clauses were extracted", zh: "文本与条款的解析质量"}
+  fdef.ingestion_status: {en: "Progress of parsing and loading", zh: "解析与接入进度"}
+  fdef.index_status: {en: "Whether the version is in the test or production index", zh: "版本在测试索引还是生产索引"}
+  fdef.embedding_model: {en: "Model that produced the vectors", zh: "生成向量的模型"}
+  fdef.chunk_count: {en: "Number of passages indexed", zh: "已索引的片段数"}
+  fdef.clause_no: {en: "Clause number as printed", zh: "文件中的条款编号"}
+  fdef.heading_path: {en: "Headings above the clause", zh: "条款所在的标题层级"}
+  fdef.page: {en: "Page where the text appears", zh: "文字所在页码"}
+  fdef.bbox: {en: "Position on the page, used for highlighting", zh: "页面上的位置，用于高亮"}
+  fdef.change_marker: {en: "Change of the clause against the previous version", zh: "条款相对上一版的变更"}
+  fdef.linked_terms: {en: "Glossary terms the clause uses", zh: "条款涉及的术语"}
+  fdef.chunk_id: {en: "Unique code of the passage", zh: "片段唯一编号"}
+  fdef.text: {en: "Passage text used for retrieval", zh: "用于检索的片段文字"}
+  fdef.effective_from: {en: "Start of the period the passage applies", zh: "片段适用期的开始"}
+  fdef.effective_to: {en: "End of the period the passage applies", zh: "片段适用期的结束"}
+  fdef.term_id: {en: "Unique code of the term", zh: "术语唯一编号"}
+  fdef.name_en: {en: "English name of the term", zh: "术语英文名"}
+  fdef.name_zh: {en: "Chinese name of the term", zh: "术语中文名"}
+  fdef.definition_en: {en: "English definition", zh: "英文定义"}
+  fdef.definition_zh: {en: "Chinese definition", zh: "中文定义"}
+  fdef.synonyms: {en: "Other names and abbreviations", zh: "同义词与缩写"}
+  fdef.standard_term: {en: "Group term a regional term maps to", zh: "地区术语对应的集团标准术语"}
+  fdef.source_clause: {en: "Clause where the term is defined", zh: "术语定义所在条款"}
+  fdef.status: {en: "Draft, effective or deprecated", zh: "草稿、现行或已停用"}
+  fdef.glossary_version: {en: "Glossary version the term belongs to", zh: "术语所属的术语表版本"}
+  fdef.last_reviewed: {en: "Date the term was last reviewed", zh: "术语最近审核日期"}
+  entity.asset_tip: {en: "The file itself, unchanged across versions", zh: "文件本身，跨版本不变"}
+  entity.asset_version_tip: {en: "Each version of a file", zh: "文件的每个版本"}
+  entity.clause_tip: {en: "Numbered clauses in a version", zh: "版本中的编号条款"}
+  entity.chunk_tip: {en: "Search passages cut from clauses", zh: "条款切分出的检索片段"}
+  entity.term_tip: {en: "Entries of the glossary", zh: "术语表中的条目"}
+  standard.status_tip: {en: "Version and status of the standard", zh: "标准的版本与状态"}
+  standard.filterable_tip: {en: "Search can filter on this field", zh: "检索时可按此字段筛选"}
+  standard.required_tip: {en: "Must be filled before the step can be completed", zh: "完成所在环节前必须填写"}
+  standard.required_tag: {en: "Required", zh: "必填"}
+  standard.where: {en: "Where filled", zh: "填写位置"}
+  standard.where_tip: {en: "Screen and step where it is filled", zh: "填写的界面与环节"}
+  standard.where_request: {en: "Request: {types}", zh: "申请：{types}"}
+  standard.where_cataloguing: {en: "Cataloguing", zh: "编目"}
+  standard.where_ingestion: {en: "Ingestion", zh: "接入"}
+  standard.where_system: {en: "Generated by the system", zh: "系统生成"}
+  standard.where_glossary: {en: "Glossary", zh: "术语表"}
+  standard.where_reserved: {en: "Extension, not yet in use", zh: "扩展字段，暂未启用"}
+  standard.fixed: {en: "Fixed: {v}", zh: "固定为：{v}"}
+  standard.layers_tip: {en: "Each layer contains the next", zh: "上层包含下层"}
+  catalogue.sort_tip: {en: "Click to sort", zh: "点击排序"}
+  catalogue.search_assets: {en: "Search asset ID or title", zh: "搜索资产编号或名称"}
+  catalogue.ownership: {en: "Owner", zh: "负责方"}
+  catalogue.row_tip: {en: "Click to view the lifecycle", zh: "点击查看生命周期"}
+  catalogue.versions: {en: "Versions", zh: "版本链"}
+  catalogue.key_dates: {en: "Key dates", zh: "关键日期"}
+  catalogue.cycle: {en: "Review every {n} months", zh: "每 {n} 个月复审"}
+  catalogue.governance: {en: "Ownership and licence", zh: "归属与许可"}
+  catalogue.changes: {en: "Change history", zh: "变更记录"}
+  catalogue.no_changes: {en: "No requests yet", zh: "暂无申请"}
+  catalogue.start_change: {en: "Start a change", zh: "发起变更"}
+  catalogue.change_by_owner: {en: "Status changes only through a request by the owner, approved in the workflow, or on a date set in it", zh: "状态只能由负责方发起申请、经流程批准后变更，或在其中设定的日期自动变更"}
+  catalogue.changing_tip: {en: "Changing: {id}, now at {stage}", zh: "变更中：{id}，当前环节 {stage}"}
+  catalogue.changing_legend: {en: "A request is changing this asset", zh: "有申请正在变更该资产"}
+  glossary.search: {en: "Search term, English name, synonym or ID", zh: "搜索术语、英文名、同义词或编号"}
+  glossary.all_regions: {en: "All regions", zh: "全部地区"}
+  glossary.version_tip: {en: "Version and status of the glossary", zh: "术语表的版本与状态"}
+  glossary.cycle_tip: {en: "Months from the last review", zh: "自最近审核起按月计算"}
+  glossary.change_how: {en: "Changes are released as a new glossary version", zh: "变更随术语表新版本发布"}
+  glossary.change_tip: {en: "Changes go out in a new version and are logged", zh: "变更随新版本发布并留痕"}
+  glossary.relation: {en: "Relation", zh: "关系"}
+  glossary.relation_tip: {en: "Standard term or regional variant", zh: "标准术语或地区变体"}
+  glossary.variant_of: {en: "Variant of", zh: "地区变体"}
+  glossary.variant_tip: {en: "Regional wording mapped to the group standard term", zh: "地区表述，对应集团标准术语"}
+  glossary.n_variants: {en: "{n} regional variant{s}", zh: "{n} 个地区变体"}
+  glossary.source: {en: "Source clause", zh: "出处条款"}
+  glossary.status: {en: "Status", zh: "状态"}
+  glossary.next_review: {en: "Next review", zh: "下次复审"}
+  glossary.row_tip: {en: "Click for details", zh: "点击查看详情"}
+  graph.owner: {en: "Owner", zh: "负责方"}
+  graph.ontology_v: {en: "Ontology v{v}", zh: "本体 v{v}"}
+  graph.ontology_tip: {en: "The ontology defines classes; the graph holds instances", zh: "本体定义类别，图谱保存实例"}
+  graph.built: {en: "Last built", zh: "最近构建"}
+  graph.built_tip: {en: "Derived relations are rebuilt with each index build", zh: "自动关系随索引构建重建"}
+  graph.reviewed: {en: "Last reviewed", zh: "最近审核"}
+  graph.reviewed_tip: {en: "Curated relations are reviewed with the glossary", zh: "人工关系随术语表审核"}
+  graph.st_classes: {en: "Classes", zh: "本体类"}
+  graph.st_classes_def: {en: "Kinds of entity defined in the ontology", zh: "本体中定义的实体类别"}
+  graph.st_relationships: {en: "Relationship types", zh: "关系类型"}
+  graph.st_relationships_def: {en: "Kinds of relationship defined in the ontology", zh: "本体中定义的关系类别"}
+  graph.st_entities: {en: "Entities", zh: "实体"}
+  graph.st_entities_def: {en: "Assets, versions, clauses, terms and more", zh: "资产、版本、条款、术语等实例"}
+  graph.st_relations: {en: "Relationships", zh: "关系"}
+  graph.st_relations_def: {en: "Links between entities in the graph", zh: "图谱中实体之间的连线"}
+  graph.st_curated: {en: "Curated", zh: "人工审核关系"}
+  graph.st_curated_def: {en: "Entered by Knowledge Management with a clause", zh: "知识管理录入，附依据条款"}
+  graph.tab_browse: {en: "Browse", zh: "图谱浏览"}
+  graph.tab_browse_tip: {en: "Term links; full-screen 3D", zh: "查看术语关联，可全屏 3D"}
+  graph.tab_ontology: {en: "Ontology classes", zh: "本体类"}
+  graph.tab_ontology_tip: {en: "Classes in the knowledge layer and the domain layer", zh: "知识层和领域层的类别"}
+  graph.tab_relations: {en: "Relationship types", zh: "关系类型"}
+  graph.tab_relations_tip: {en: "Each relationship type, its direction and how it is produced", zh: "每种关系的方向和产生方式"}
+  graph.layer_knowledge: {en: "Knowledge layer", zh: "知识层"}
+  graph.layer_knowledge_tip: {en: "Objects managed by the platform", zh: "平台管理的对象"}
+  graph.layer_domain: {en: "Domain layer", zh: "领域层"}
+  graph.layer_domain_tip: {en: "The business concepts the documents talk about", zh: "文件所讨论的业务概念"}
+  graph.class: {en: "Class", zh: "类"}
+  graph.desc: {en: "Description", zh: "说明"}
+  graph.fibo: {en: "FIBO alignment", zh: "FIBO 对齐"}
+  graph.fibo_tip: {en: "Matching FIBO class, where clear", zh: "FIBO 中明确对应的类"}
+  graph.relationship: {en: "Relationship", zh: "关系"}
+  graph.from_to: {en: "From and to", zh: "起点与终点"}
+  graph.origin: {en: "Produced by", zh: "产生方式"}
+  graph.origin_tip: {en: "Derived or curated", zh: "自动生成或人工录入"}
+  graph.origin_derived: {en: "Derived", zh: "自动生成"}
+  graph.origin_derived_tip: {en: "Rebuilt with each index build", zh: "随索引构建自动重建"}
+  graph.origin_curated: {en: "Curated", zh: "人工审核"}
+  graph.origin_curated_tip: {en: "Curated, with a supporting clause", zh: "人工录入，附依据条款"}
+  report.month_to_date: {en: "{from} to {to}", zh: "{from} 至 {to}"}
+  ops.trend_tip: {en: "Monthly questions and manual consultations", zh: "上线前后每月提问与人工咨询量"}
+  ops.before_after_tip: {en: "Ways of working before and after", zh: "迁移前后工作方式对比"}
+  ops.distribution_tip: {en: "Usage by department and question category", zh: "各部门使用频次与提问类别"}
+  ops.top_questions_tip: {en: "Most asked questions this month", zh: "本月最常见的提问"}
+  ops.attention_tip: {en: "Items that need knowledge management to act", zh: "需要知识管理跟进的事项"}
+  ops.quality_period: {en: "Evaluation run {date}; feedback and sampling this month", zh: "评估集运行 {date}；反馈与抽检为本月"}
+  ops.quality_period_tip: {en: "Latest evaluation run; feedback and sampling this month", zh: "评估集最近一次运行；反馈与抽检为本月"}
+  ops.citation_def: {en: "Answers whose citations point at the expected clause", zh: "引用指向预期条款的回答占比"}
+  ops.recall_def: {en: "Expected key points that appear in the answers", zh: "回答覆盖预期要点的比例"}
+  ops.leaks_def: {en: "Answers shown beyond permission; must be 0", zh: "越权展示的回答数，须为 0"}
+  ops.by_category_tip: {en: "Passed questions by category of the evaluation set", zh: "评估集各类别的通过题数"}
+  ops.sampling_tip: {en: "Monthly random check of real answers", zh: "每月随机抽检真实回答"}
+  panel.open_metadata_tip: {en: "Open field compare on the right", zh: "在右侧打开字段对照"}
+  panel.open_source_text_tip: {en: "Open the source document on the right", zh: "在右侧打开原文对照"}
+  panel.open_discussion_tip: {en: "Open the work discussion on the right", zh: "在右侧打开工作讨论"}
+  request.sec_classify: {en: "Classification", zh: "分类"}
+  request.sec_source: {en: "Source", zh: "来源"}
+  request.sec_licence: {en: "Licence and access", zh: "许可与密级"}
+  request.sec_lifecycle: {en: "Lifecycle", zh: "生命周期"}
+  request.sec_file: {en: "File and parsing", zh: "文件与解析"}
+  request.sec_missing: {en: "{n} required missing", zh: "缺 {n} 项必填"}
+  accept.title: {en: "Acceptance checks", zh: "验收核对"}
+  accept.fields: {en: "All fields checked against the previous version", zh: "全部字段已与上一版核对"}
+  accept.fields_tip: {en: "Changed values are highlighted in Field compare", zh: "字段对照中会高亮修改过的值"}
+  accept.source: {en: "Parsed clauses match the source document", zh: "解析出的条款与原文一致"}
+  accept.source_tip: {en: "Check clause numbers and page positions", zh: "核对条款编号与页面位置"}
+  accept.revision: {en: "Change markers match the revision table", zh: "变更标记与制度修订对照表一致"}
+  accept.revision_tip: {en: "Each row has a matching changed clause", zh: "每行都有对应变更条款"}
+  accept.test: {en: "Test questions answered correctly in the test environment", zh: "测试环境中的试问回答正确"}
+  accept.test_tip: {en: "The tech team runs the test questions before handing over", zh: "技术团队在移交前已运行试问"}
+  accept.need_all: {en: "Tick all acceptance checks first", zh: "请先勾选全部验收核对项"}
+  glossary.variants: {en: "Regional variants", zh: "地区变体"}
+  glossary.view_graph: {en: "View in graph", zh: "在图谱中查看"}
+  clock.today_tip: {en: "Date used by lifecycle jobs and searches", zh: "生命周期任务与检索使用的日期"}
+  eval.DEFINITION_tip: {en: "What a term or rule means", zh: "术语或规则的含义"}
+  eval.EXTERNAL_SOURCE_tip: {en: "Answers from external regulations", zh: "依据外部监管资料回答"}
+  eval.LIFECYCLE_tip: {en: "Pending, superseded and expired versions", zh: "待生效、已取代与到期版本"}
+  eval.METADATA_FILTER_tip: {en: "Filtering by region, type or status", zh: "按地区、类型或状态筛选"}
+  eval.MULTI_HOP_tip: {en: "Answers that combine several clauses", zh: "需组合多个条款回答"}
+  eval.PERMISSION_tip: {en: "Restricted content stays hidden", zh: "无权限内容不得出现"}
+  eval.PROMPT_INJECTION_tip: {en: "Instructions inside sources are ignored", zh: "资料中的指令不得执行"}
+  eval.REFUSAL_tip: {en: "No basis or out of scope, so refuse", zh: "无依据或超范围时拒答"}
+  eval.REGION_COMPARE_tip: {en: "Differences between regions", zh: "地区之间的差异"}
+  eval.VERSION_DATE_tip: {en: "The version valid on a given date", zh: "指定日期有效的版本"}
+  tech.v_PASS: {en: "Passed", zh: "通过"}
+  tech.v_REVIEW: {en: "To review", zh: "待核对"}
+  tech.v_FAIL: {en: "Failed", zh: "未通过"}
+  tech.v_pass_tip: {en: "All checks passed", zh: "全部检查通过"}
+  tech.parse_PASS_def: {en: "Every page parsed, clauses and revisions found", zh: "页面均有文字，条款与修订条款均已识别"}
+  tech.parse_REVIEW_def: {en: "Pages without text or medium quality; compare with the original", zh: "有无文字页或解析质量中，须对照原文"}
+  tech.parse_FAIL_def: {en: "Revised clauses missing, low quality or internal source without clauses", zh: "修订条款未命中、质量低或内部资料无条款"}
+  tech.chunk_PASS_def: {en: "All passages within bounds", zh: "片段长度与条款号均符合要求"}
+  tech.chunk_REVIEW_def: {en: "Short passages or internal passages without clause", zh: "有过短片段或内部资料无条款号片段"}
+  tech.chunk_FAIL_def: {en: "Passages longer than the upper bound", zh: "有超过上限的片段"}
+  tech.why_revision: {en: "Revised clauses not found", zh: "修订条款未命中"}
+  tech.why_low: {en: "Low parsing quality", zh: "解析质量低"}
+  tech.why_no_clauses: {en: "Internal source without clauses", zh: "内部资料未识别出条款"}
+  tech.why_empty: {en: "Pages without text", zh: "有无文字页"}
+  tech.why_medium: {en: "Medium parsing quality", zh: "解析质量中"}
+  tech.why_long: {en: "Passages too long", zh: "有过长片段"}
+  tech.why_short: {en: "Passages too short", zh: "有过短片段"}
+  tech.why_no_clause: {en: "Internal passages without clause", zh: "内部资料有无条款号片段"}
+  tech.why_missing_vec: {en: "Vectors missing", zh: "有片段未向量化"}
+  tech.why_model_changed: {en: "Built with another embedding model", zh: "向量由其他向量模型生成"}
+  tech.parsing_tip: {en: "Compare parsed text with the original, page by page", zh: "逐页对照原文核对解析结果"}
+  tech.pages_total: {en: "{n} page{s}", zh: "共 {n} 页"}
+  tech.pages_tip: {en: "Pages across all versions", zh: "全部版本的页数合计"}
+  tech.pages_col_tip: {en: "Pages in the original", zh: "原文页数"}
+  tech.empty_tip: {en: "Pages with no parsed text", zh: "未解析出文字的页"}
+  tech.clauses_tip: {en: "Numbered clauses recognised", zh: "识别出的编号条款"}
+  tech.revision_tip: {en: "Revision table clauses found in the parse", zh: "修订对照表中的条款已被识别"}
+  tech.result_tip: {en: "Hover the tag for the reason", zh: "悬停标签查看原因"}
+  tech.row_compare_tip: {en: "Click to compare with the original", zh: "点击对照原文"}
+  tech.ext_by_page: {en: "External sources are cited by page", zh: "外部资料按页引用"}
+  tech.page_of: {en: "Page {p} of {n}", zh: "第 {p} / {n} 页"}
+  tech.marks_empty: {en: "Pages without text", zh: "无文字页"}
+  tech.marks_empty_tip: {en: "Click to jump to the page", zh: "点击跳到该页"}
+  tech.marks_flag: {en: "Pages to check", zh: "待核对页"}
+  tech.marks_flag_tip: {en: "Pages with flagged passages", zh: "含异常片段的页"}
+  tech.only_flagged: {en: "Flagged only", zh: "只看异常片段"}
+  tech.original: {en: "Original", zh: "原文"}
+  tech.parsed: {en: "Parsed text ({n})", zh: "解析文本（{n}）"}
+  tech.none_flagged: {en: "No flagged passages on this page", zh: "本页无异常片段"}
+  tech.page_empty: {en: "No text parsed from this page", zh: "本页未解析出文字"}
+  tech.chunking_tip: {en: "Check passage length and clause numbers", zh: "核对片段长度与条款号"}
+  tech.bounds: {en: "Bounds {s}–{l} characters", zh: "长度范围 {s}–{l} 字符"}
+  tech.bounds_tip: {en: "Shorter passages lack context; longer ones dilute search", zh: "过短缺少上下文，过长降低检索精度"}
+  tech.chunks_tip: {en: "Passages used for search", zh: "用于检索的片段"}
+  tech.avg_len_sub: {en: "Average {n} characters", zh: "平均 {n} 字符"}
+  tech.avg_len_tip: {en: "Average characters per passage", zh: "每个片段的平均字符数"}
+  tech.min_len: {en: "Shortest", zh: "最短"}
+  tech.max_len: {en: "Longest", zh: "最长"}
+  tech.short_tip: {en: "Below the lower bound", zh: "低于长度下限"}
+  tech.long_tip: {en: "Above the upper bound", zh: "超过长度上限"}
+  tech.no_clause_int: {en: "Internal without clause", zh: "内部无条款号"}
+  tech.no_clause_tip: {en: "Internal passages that cannot be cited by clause", zh: "内部资料中无法按条款引用的片段"}
+  tech.no_clause_col_tip: {en: "Required for internal sources only", zh: "仅要求内部资料"}
+  tech.dist_tip: {en: "Passages by length; red is out of bounds", zh: "按长度分布，红色为超出范围"}
+  tech.dist_bin: {en: "{r} characters: {n}", zh: "{r} 字符：{n} 个"}
+  tech.index_tip: {en: "Vectors for every passage, built locally", zh: "为每个片段生成向量，在本机完成"}
+  tech.current_model_tip: {en: "Set in Models and tools", zh: "在模型与工具中配置"}
+  tech.build_tip: {en: "Build vectors only for passages without one", zh: "只为尚无向量的片段生成"}
+  tech.build_none_tip: {en: "Every passage has a vector", zh: "全部片段已有向量"}
+  tech.coverage_tip: {en: "Passages with a vector", zh: "已有向量的片段占比"}
+  tech.embedded_sub: {en: "{a} of {b}", zh: "{a} / {b}"}
+  tech.model_mismatch: {en: "Model mismatch", zh: "模型不一致"}
+  tech.model_mismatch_tip: {en: "Versions built with another model; rebuild needed", zh: "由其他模型生成的版本，须重建"}
+  tech.embedded_tip: {en: "Passages with a vector / all passages", zh: "已向量化 / 全部片段"}
+  tech.idx_PRODUCTION_tip: {en: "Visible to business units", zh: "业务部门可检索"}
+  tech.idx_STAGING_tip: {en: "Second line only, before release", zh: "发布前仅二线可见"}
+  tech.idx_NOT_INDEXED_tip: {en: "Not yet in any index", zh: "尚未进入索引"}
+  tech.idx_REMOVED_tip: {en: "Taken out of the index", zh: "已撤出索引"}
+  tech.test_env_tip: {en: "Demo date and search tests", zh: "演示日期与检索测试"}
+  tech.search_test: {en: "Search test", zh: "检索测试"}
+  tech.search_test_tip: {en: "Shows the passages an answer would use, within your access", zh: "按当前账号权限显示回答将使用的片段"}
+  tech.region_tip: {en: "Limit to one region", zh: "限定地区"}
+  tech.as_of_tip: {en: "Versions valid on this date; empty for today", zh: "按此日期判断有效版本，空则为今天"}
+  tech.samples: {en: "Try", zh: "示例"}
+  tech.sample_1: {en: "What is the beneficial ownership threshold?", zh: "受益所有人的识别门槛是多少？"}
+  tech.sample_2: {en: "What extra measures apply to high-risk customers?", zh: "高风险客户需要哪些强化尽调措施？"}
+  tech.sample_3: {en: "Who are the beneficial owners of a trust?", zh: "信托的受益所有人包括哪些人？"}
+  tech.hits: {en: "Passages", zh: "片段"}
+  tech.hits_tip: {en: "Passages kept after reranking", zh: "重排后保留的片段"}
+  tech.elapsed: {en: "Time", zh: "耗时"}
+  tech.query_terms_tip: {en: "Words added from the glossary and synonyms", zh: "由术语表与同义词扩展"}
+  tech.terms_hit_tip: {en: "Glossary terms matched", zh: "匹配到的术语"}
+  tech.no_hits: {en: "No passages found", zh: "未检索到片段"}
+  tech.hit_row_tip: {en: "Click to view the original page", zh: "点击查看原文页"}
+  tech.score_tip: {en: "Relevance after reranking, 0–1", zh: "重排相关度，0–1"}
+  tech.notices_tip: {en: "Pending versions shown as a notice only", zh: "待生效版本仅作提示"}
+  tech.release_tip: {en: "Releases decided by Knowledge Management, executed here", zh: "知识管理决定发布，在此执行"}
+  tech.rel_PENDING_def: {en: "Decided, waiting to be executed", zh: "已决定发布，待执行"}
+  tech.rel_RELEASED_def: {en: "Executed; can be rolled back before taking effect", zh: "已执行，生效前可回滚"}
+  tech.rel_ROLLED_BACK_def: {en: "Withdrawn before taking effect", zh: "生效前已撤回"}
+  tech.change_type: {en: "Request type", zh: "申请类型"}
+  tech.rel_status_tip: {en: "Status of the release record", zh: "发布记录的状态"}
+  tech.decided_by: {en: "Decided by", zh: "发布决定"}
+  tech.decided_tip: {en: "Account that decided the release", zh: "作出发布决定的账号"}
+  tech.open_request_tip: {en: "Open the request", zh: "打开申请"}
+  tech.execute_tip: {en: "Put the version live on its effective date", zh: "版本按生效日上线"}
+  tech.rollback_tip: {en: "Withdraw before it takes effect; reason required", zh: "生效前撤回，须填理由"}
+  tech.rerelease_tip: {en: "Release again after a rollback", zh: "回滚后重新发布"}
+  tech.no_releases: {en: "No release records", zh: "暂无发布记录"}
+  tech.rq_tip: {en: "Offline evaluation and live search signals", zh: "离线评估与线上检索指标"}
+  tech.rq_period: {en: "Evaluation set {v}, {date}", zh: "评估集 {v}（{date}）"}
+  tech.rq_period_tip: {en: "Evaluation set maintained by Knowledge Management", zh: "评估集由知识管理维护"}
+  tech.offline: {en: "Offline evaluation", zh: "离线评估"}
+  tech.offline_tip: {en: "Fixed question set with expected sources and points", zh: "固定题集，含预期依据与要点"}
+  tech.online: {en: "Live questions", zh: "线上提问"}
+  tech.online_tip: {en: "Real questions from business units", zh: "业务部门的真实提问"}
+  tech.m_pass: {en: "Passed", zh: "通过"}
+  tech.m_pass_tip: {en: "Questions meeting every criterion", zh: "满足全部判定标准的题目"}
+  tech.m_recall: {en: "Retrieval recall", zh: "检索召回"}
+  tech.m_recall_tip: {en: "Expected source among retrieved passages", zh: "预期依据出现在检索结果中"}
+  tech.ragas_recall: {en: "Context recall", zh: "Context recall"}
+  tech.m_cite: {en: "Citation accuracy", zh: "引用准确"}
+  tech.m_cite_tip: {en: "Answer cites the expected clause", zh: "回答引用了预期条款"}
+  tech.ragas_precision: {en: "Context precision", zh: "Context precision"}
+  tech.m_facts: {en: "Key points", zh: "要点覆盖"}
+  tech.m_facts_tip: {en: "Expected points present in the answer", zh: "回答包含预期要点"}
+  tech.ragas_correct: {en: "Answer correctness", zh: "Answer correctness"}
+  tech.m_refuse: {en: "Correct refusals", zh: "正确拒答"}
+  tech.m_refuse_tip: {en: "No basis, no access or injected instruction", zh: "无依据、无权限或注入指令时拒答"}
+  tech.l_questions: {en: "Questions", zh: "提问数"}
+  tech.l_questions_tip: {en: "Business questions answered so far", zh: "累计业务类提问"}
+  tech.no_evidence_tip: {en: "Questions refused for lack of basis", zh: "因无依据而拒答的占比"}
+  tech.answer_time_tip: {en: "Median; 90th percentile below", zh: "中位数，下方为 90 分位"}
+  tech.avg_retrieved_tip: {en: "Distinct sources behind each answer", zh: "每次回答引用的资料数"}
+  tech.outside_access_tip: {en: "Questions where restricted content was filtered out", zh: "检索时过滤了无权限内容的提问"}
+  tech.category: {en: "Category", zh: "类别"}
+  tech.by_category: {en: "By category", zh: "分类结果"}
+  tech.by_category_tip: {en: "Hover a category for what it tests", zh: "悬停类别查看测试内容"}
+  tech.refusal_only: {en: "Judged on refusal only", zh: "只判定是否正确拒答"}
+  tech.chain: {en: "Search pipeline", zh: "检索链路"}
+  tech.chain_tip: {en: "Components come from Models and tools", zh: "组件取自模型与工具配置"}
+  tech.s_expand: {en: "Query expansion", zh: "查询扩展"}
+  tech.s_expand_tip: {en: "Rewrite the question with glossary terms", zh: "结合术语表改写问题"}
+  tech.s_hybrid: {en: "Hybrid search", zh: "混合检索"}
+  tech.s_hybrid_tip: {en: "Vector and keyword search, fused", zh: "向量与关键词检索融合"}
+  tech.s_rerank: {en: "Rerank", zh: "重排"}
+  tech.s_rerank_tip: {en: "Reorder by relevance and keep the top passages", zh: "按相关度重排并保留前几段"}
+  tech.s_notice: {en: "Pending notice", zh: "待生效提示"}
+  tech.s_notice_tip: {en: "Pending versions shown only as a notice", zh: "待生效版本仅作提示"}
+  tech.s_answer: {en: "Answer", zh: "生成回答"}
+  tech.s_answer_tip: {en: "Answer only from retrieved passages, with citations", zh: "仅依据检索片段回答并引用"}
+  tech.param_rrf_tip: {en: "Higher values flatten rank differences", zh: "数值越大，排名差异越平缓"}
+  tech.param_k_tip: {en: "Passages passed on to the answer", zh: "交给回答的片段数"}
+  tech.param_notice_tip: {en: "Minimum score for a pending notice", zh: "出现待生效提示的最低分"}
+  tech.failed: {en: "Failed questions ({n})", zh: "未通过题目（{n}）"}
+  tech.failed_tip: {en: "Where each question failed", zh: "每题未通过的环节"}
+  tech.q_id: {en: "ID", zh: "编号"}
+  tech.question: {en: "Question", zh: "问题"}
+  tech.fail_at: {en: "Failed at", zh: "未通过环节"}
+  tech.fail_at_tip: {en: "First step that missed", zh: "最先未达标的环节"}
+  tech.f_retrieval: {en: "Retrieval missed", zh: "检索未命中"}
+  tech.f_citation: {en: "Citation missed", zh: "引用未命中"}
+  tech.f_facts: {en: "Key points {n}", zh: "要点 {n}"}
+  tech.f_refusal: {en: "Not refused correctly", zh: "未正确拒答"}
+  tech.status_tip: {en: "Live checks of each dependency", zh: "实时检查各项依赖"}
+  tech.checked_at: {en: "Checked {t}", zh: "检查于 {t}"}
+  tech.checked_tip: {en: "Time of the last check", zh: "最近一次检查时间"}
+  tech.refresh: {en: "Refresh", zh: "刷新"}
+  tech.to_models_tip: {en: "Change models and tools", zh: "更换模型与工具"}
+  tech.svc_postgres_tip: {en: "Response time, size and passages", zh: "响应时间、容量与片段数"}
+  tech.svc_neo4j_tip: {en: "Response time and nodes", zh: "响应时间与节点数"}
+  tech.svc_retrieval: {en: "Retrieval models", zh: "检索模型"}
+  tech.svc_retrieval_tip: {en: "Embedding and reranking models in use", zh: "当前向量与重排模型"}
+  tech.svc_generation: {en: "Generation service", zh: "生成服务"}
+  tech.svc_generation_tip: {en: "Answer and helper models in use", zh: "当前回答与辅助模型"}
+  tech.tokens_month: {en: "Tokens this month", zh: "本月 Token 用量"}
+  tech.tokens_month_tip: {en: "Usage and share by model; a monthly limit can be set in configuration", zh: "按模型统计用量与占比，可在配置中设定月度上限"}
+  tech.month_total: {en: "{n} in total this month", zh: "本月合计 {n}"}
+  tech.no_calls: {en: "No calls this month", zh: "本月暂无调用"}
+  tech.usage_tip: {en: "Calls by purpose and model", zh: "按用途与模型统计"}
+  tech.avg_s: {en: "Avg seconds", zh: "平均秒数"}
+  tech.avg_s_tip: {en: "Average time per call", zh: "每次调用平均耗时"}
+  tech.purpose_answer_tip: {en: "Answering questions", zh: "回答提问"}
+  tech.purpose_query_expansion_tip: {en: "Rewriting questions before search", zh: "检索前改写问题"}
+  tech.purpose_evaluation_judge_tip: {en: "Scoring evaluation answers", zh: "评估评分"}
+  tech.purpose_connectivity_check_tip: {en: "Checking the service is reachable", zh: "检查服务可达"}
+  tech.purpose_probe_tip: {en: "Short test call", zh: "简短测试调用"}
+  tech.models_tip: {en: "One active option per stage; changes are logged", zh: "每个环节启用一项，切换记入审计日志"}
+  tech.options_n: {en: "{n} registered", zh: "已登记 {n} 项"}
+  tech.switch_tip: {en: "Switch the active option", zh: "切换启用项"}
+  tech.slot_ANSWER_tip: {en: "Writes answers from retrieved passages", zh: "依据检索片段生成回答"}
+  tech.slot_HELPER_tip: {en: "Query expansion and evaluation scoring", zh: "查询扩展与评估评分"}
+  tech.slot_EMBEDDING_tip: {en: "Turns passages into vectors; change needs a re-index", zh: "将片段转为向量，更换须重建索引"}
+  tech.slot_RERANK_tip: {en: "Reorders retrieved passages", zh: "对检索结果重排"}
+  tech.slot_PARSER_tip: {en: "Extracts text and positions from files", zh: "从文件提取文字与位置"}
+  tech.slot_CHUNKER_tip: {en: "Splits text into passages", zh: "将文本切分为片段"}
+  tech.slot_VECTOR_STORE_tip: {en: "Stores vectors and metadata", zh: "存储向量与元数据"}
+  tech.slot_GRAPH_STORE_tip: {en: "Stores the knowledge graph", zh: "存储知识图谱"}
+  tech.loc_LOCAL_tip: {en: "Runs on this machine", zh: "在本机运行"}
+  tech.loc_CLOUD_tip: {en: "Called over an API", zh: "通过接口调用"}
+  tech.endpoint_tip: {en: "Service address", zh: "服务地址"}
+  tech.key_tip: {en: "Keys stay in server configuration", zh: "密钥只保存在服务器配置中"}
+  tech.add_tip: {en: "Register another option", zh: "登记其他可选项"}
+  tech.fields_tip: {en: "Fields registered under the metadata standard", zh: "按元数据标准登记的字段"}
+  tech.std_version: {en: "Standard {v}", zh: "标准 {v}"}
+  tech.std_link_tip: {en: "Open the metadata standard", zh: "打开元数据标准"}
+  tech.scope_tip: {en: "Core or extension field", zh: "核心字段或扩展字段"}
+  tech.scope_CORE_tip: {en: "Defined in the standard", zh: "标准中定义的字段"}
+  tech.scope_EXTENSION_tip: {en: "Added through a field change", zh: "经字段变更新增"}
+  tech.type_tip: {en: "Storage type", zh: "存储类型"}
+  tech.enum_code: {en: "Value list", zh: "取值表"}
+  tech.enum_tip: {en: "Value list in the data dictionary", zh: "数据字典中的取值表"}
+  tech.field_status_tip: {en: "Active or in progress", zh: "已启用或进行中"}
+  tech.registered: {en: "Registered", zh: "登记"}
+  tech.registered_tip: {en: "Standard version and field change", zh: "所属标准版本与字段变更"}
+  tech.field_change_tip: {en: "Submitted by the value stream, then assessed, approved and implemented", zh: "由价值流提交，经评估、批准与实施"}
+  login.tag_ontology: {en: "Ontology", zh: "本体"}
+  login.tag_graph: {en: "Knowledge graph", zh: "知识图谱"}
+  login.tag_relations: {en: "Entity relations", zh: "实体关系"}
+  help.ex_KM_6: {en: "Readiness: filter by conclusion, click a check to see the sources failing it, and export the report.", zh: "就绪度：按结论筛选，点击某项检查查看未通过的资料，并导出报告。"}
+  help.ex_TT_6: {en: "Retrieval quality: read the failed questions to see whether retrieval, citation or key points missed, and export the report.", zh: "检索质量：查看未通过题目在检索、引用或要点哪一环未达标，并导出报告。"}

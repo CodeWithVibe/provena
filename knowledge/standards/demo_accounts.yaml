@@ -1,0 +1,41 @@
+# Demo accounts and their access. Personal project simulation: these are role accounts, not people.
+# max_classification: the highest classification the account may see (enforced in the backend query layer).
+# Display names come from the data dictionary (accounts.<account_id>).
+
+accounts:
+  - account_id: cb-rm-demo
+    role: RELATIONSHIP_MANAGER
+    department: CORP_BANKING
+    interface: ASSISTANT
+    max_classification: GENERAL
+  - account_id: ops-cdd-demo
+    role: CDD_ANALYST
+    department: OPS_CDD
+    interface: ASSISTANT
+    max_classification: RESTRICTED
+  - account_id: fcc-vs-demo
+    role: VALUE_STREAM
+    department: RC_FCC
+    interface: PLATFORM
+    party: VS
+    max_classification: CONFIDENTIAL
+  - account_id: rc-km-demo
+    role: KNOWLEDGE_MANAGEMENT
+    department: RC_KM
+    interface: PLATFORM
+    party: KM
+    max_classification: CONFIDENTIAL
+  - account_id: kde-tt-demo
+    role: TECH_TEAM
+    department: KDE
+    interface: PLATFORM
+    party: TT
+    max_classification: CONFIDENTIAL
+
+# Classification order, lowest first
+classification_order: [PUBLIC, GENERAL, RESTRICTED, CONFIDENTIAL]
+
+# Department that handles each party's work (the value stream is the request's owner)
+party_department:
+  KM: RC_KM
+  TT: KDE

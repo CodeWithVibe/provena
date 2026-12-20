@@ -1,0 +1,49 @@
+# Source and event timeline. Personal project simulation.
+# Dates of simulated internal assets are relative to the demo date, so the story holds on any day:
+#   {q: n}        first day of the quarter n quarters from the demo quarter (effective dates)
+#   {m: n, d: k}  day k of the month n months from the demo month; d: last = last day of that month
+#   {before: n}   n days before the version's effective date (approval, submission)
+# Approval and submission dates that fall on a weekend move back to the Friday before;
+# withdrawal dates on a weekend move to the next Monday.
+# Effective dates sit on the first day of a month or quarter; no two assets share an effective date.
+# External sources keep their real publication dates (see sources/external/registry.yaml).
+
+assets:
+  INT-FCC-POL:
+    versions:
+      "4.0": {effective: {m: -18, d: 1}, approved: {before: 41}, review_cycle: 24}
+  INT-CDD-PRO:
+    versions:
+      "3.1": {effective: {m: -8, d: 1}, approved: {before: 29}, review_cycle: 12}
+      "3.2": {effective: {m: 2, d: 1}, submitted: {m: -2, d: 6}, approved: {m: -1, d: 19}, review_cycle: 12}
+  INT-BO-MAN:
+    versions:
+      "2.0": {effective: {m: -3, d: 1}, approved: {before: 24}, review_cycle: 12}
+  INT-CSN:
+    versions:
+      "1.0": {effective: {m: -1, d: 1}, approved: {before: 20}, review_cycle: 12}
+  INT-EDD-STD:
+    versions:
+      "2.1": {effective: {m: -11, d: 1}, approved: {before: 35}, review_cycle: 12}
+  INT-US-SUP:
+    versions:
+      "1.2": {effective: {m: -10, d: 1}, approved: {before: 27}, review_cycle: 12}
+  INT-UK-SUP:
+    versions:
+      "2.0": {effective: {m: -13, d: 1}, approved: {before: 38}, review_cycle: 24}
+  INT-HK-SCR:
+    versions:
+      "1.1": {effective: {m: -4, d: 1}, approved: {before: 33}, review_cycle: 12}
+  INT-REV-REC:
+    versions:
+      "1.3": {effective: {m: -12, d: 1}, approved: {before: 22}, review_cycle: 24}
+  INT-REMOTE:
+    versions:
+      "1.0": {effective: {m: -26, d: 1}, approved: {before: 16}, expiry: {m: -8, d: last}}
+  INT-TRAIN:
+    versions:
+      "1.4": {effective: {m: -30, d: 1}, approved: {before: 23}, withdrawn: {m: -5, d: 16},
+              withdrawal_reason: CONSOLIDATED}
+  INT-FAQ:
+    versions:
+      "1.0": {effective: {m: 0, d: 1}, approved: {before: 5}, review_cycle: 6}

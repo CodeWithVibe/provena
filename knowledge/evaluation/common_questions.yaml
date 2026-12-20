@@ -1,0 +1,8 @@
+# Common questions offered under the input box (personal project simulation). Each maps to an evaluation item.
+questions:
+  - {eval_id: D01, en: "What is a beneficial owner for a legal entity customer?", zh: "法人客户的受益所有人是指谁？"}
+  - {eval_id: V03, en: "What changed between CDD Procedure version 3.1 and 3.2?", zh: "客户尽调程序 3.1 版和 3.2 版有哪些变化？"}
+  - {eval_id: R01, en: "Compare the beneficial ownership thresholds in the US, UK and Hong Kong.", zh: "比较美国、英国、香港的受益所有人持股门槛。"}
+  - {eval_id: M01, en: "A customer has nominee shareholders. How often must its file be reviewed if it is rated High?", zh: "客户有代名股东，若评为高风险，多久复审一次？"}
+  - {eval_id: D04, en: "Who are the beneficial owners of a trust?", zh: "信托的受益所有人包括哪些人？"}
+  - {eval_id: L01, en: "Can we still onboard customers by video call under the remote onboarding measures?", zh: "现在还能按远程开户临时措施用视频方式开户吗？"}

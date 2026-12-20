@@ -1,0 +1,104 @@
+# Provena metadata standard v1.3 (seed version).
+# Labels live in data_dictionary.yaml (fields.<code>); enum values live in data_dictionary.yaml (enums.<enum>).
+# filled_by: VS = Value Stream, KM = Knowledge Management, TT = Tech Team, SYS = System.
+# Types: id, string, text, enum, enum_multi, date, integer, string_list, json, reference.
+# Personal project simulation.
+
+standard_version: "1.3"
+status: EFFECTIVE
+
+entities:
+  # Knowledge asset: identity that persists across versions
+  asset:
+    asset_id: {type: id, filled_by: SYS, required: true}
+    asset_type: {type: enum, enum: asset_type, filled_by: VS, required: true}
+    owner_dept: {type: enum, enum: department, filled_by: SYS, required: true}
+    steward_dept: {type: enum, enum: department, filled_by: SYS, required: true}
+    sme: {type: string, filled_by: VS, required: false, reserved: true}
+
+  # One version of an asset; most metadata is version-specific
+  asset_version:
+    version_id: {type: id, filled_by: SYS, required: true}
+    asset_id: {type: reference, filled_by: SYS, required: true}
+    title_en: {type: string, filled_by: VS, required: true}
+    title_zh: {type: string, filled_by: VS, required: false}
+    normative_status: {type: enum, enum: normative_status, filled_by: KM, required: true}
+    business_domain: {type: enum_multi, enum: business_domain, filled_by: KM, required: true}
+    region: {type: enum_multi, enum: region, filled_by: VS, required: true, filterable: true}
+    language: {type: enum, enum: language, filled_by: SYS, required: true}
+    subject_tags: {type: string_list, filled_by: KM, required: false}
+    version_number: {type: string, filled_by: VS, required: true}
+    change_type: {type: enum, enum: change_type, filled_by: VS, required: false}
+    revision_table: {type: json, filled_by: VS, required: false, note: required for new versions}
+    supersedes: {type: reference, filled_by: SYS, required: false}
+    superseded_by: {type: reference, filled_by: SYS, required: false}
+    lifecycle_status: {type: enum, enum: lifecycle_status, filled_by: SYS, required: true, filterable: true}
+    effective_date: {type: date, filled_by: VS, required: false, note: proposed by VS, confirmed by KM at release}
+    expiry_date: {type: date, filled_by: KM, required: false}
+    withdrawal_date: {type: date, filled_by: VS, required: false}
+    withdrawal_reason: {type: enum, enum: withdrawal_reason, filled_by: VS, required: false}
+    review_cycle: {type: integer, filled_by: KM, required: false}
+    next_review_date: {type: date, filled_by: SYS, required: false}
+    last_review_date: {type: date, filled_by: SYS, required: false}
+    retention_period: {type: integer, filled_by: KM, required: false}
+    archive_date: {type: date, filled_by: SYS, required: false}
+    source_type: {type: enum, enum: source_type, filled_by: KM, required: true}
+    issuing_body: {type: string, filled_by: KM, required: false}
+    source_reference: {type: string, filled_by: KM, required: false}
+    retrieval_date: {type: date, filled_by: KM, required: false}
+    licence_type: {type: enum, enum: licence_type, filled_by: KM, required: true}
+    ai_use_permitted: {type: enum, enum: yes_no_conditional, filled_by: KM, required: true}
+    redistribution_permitted: {type: enum, enum: yes_no, filled_by: KM, required: true}
+    licence_review_status: {type: enum, enum: licence_review_status, filled_by: KM, required: true}
+    classification: {type: enum, enum: classification, filled_by: KM, required: true, filterable: true}
+    contains_personal_data: {type: enum, enum: yes_no, filled_by: KM, required: true, fixed: "NO"}
+    file_format: {type: string, filled_by: TT, required: false}
+    page_count: {type: integer, filled_by: TT, required: false}
+    checksum_sha256: {type: string, filled_by: SYS, required: false}
+    machine_readability: {type: enum, enum: machine_readability, filled_by: TT, required: false}
+    extraction_quality: {type: enum, enum: extraction_quality, filled_by: TT, required: false}
+    ingestion_status: {type: enum, enum: ingestion_status, filled_by: SYS, required: true}
+    index_status: {type: enum, enum: index_status, filled_by: SYS, required: true}
+    embedding_model: {type: string, filled_by: SYS, required: false}
+    chunk_count: {type: integer, filled_by: SYS, required: false}
+    ext: {type: json, filled_by: VS, required: false, note: extension fields managed by the field registry}
+
+  clause:
+    version_id: {type: reference, filled_by: SYS, required: true}
+    clause_no: {type: string, filled_by: SYS, required: true}
+    heading_path: {type: string, filled_by: SYS, required: false}
+    page: {type: integer, filled_by: SYS, required: true}
+    bbox: {type: json, filled_by: SYS, required: false}
+    change_marker: {type: enum, enum: change_marker, filled_by: SYS, required: true}
+    linked_terms: {type: string_list, filled_by: KM, required: false}
+
+  # Chunk metadata is redundant with its version so retrieval can filter without joins
+  chunk:
+    chunk_id: {type: id, filled_by: SYS, required: true}
+    text: {type: text, filled_by: SYS, required: true}
+    asset_id: {type: reference, filled_by: SYS, required: true}
+    version_id: {type: reference, filled_by: SYS, required: true}
+    clause_no: {type: string, filled_by: SYS, required: false}
+    page: {type: integer, filled_by: SYS, required: true}
+    bbox: {type: json, filled_by: SYS, required: false}
+    region: {type: enum_multi, enum: region, filled_by: SYS, required: true, filterable: true}
+    classification: {type: enum, enum: classification, filled_by: SYS, required: true, filterable: true}
+    lifecycle_status: {type: enum, enum: lifecycle_status, filled_by: SYS, required: true, filterable: true}
+    effective_from: {type: date, filled_by: SYS, required: false, filterable: true}
+    effective_to: {type: date, filled_by: SYS, required: false, filterable: true}
+    ext: {type: json, filled_by: SYS, required: false}
+
+  term:
+    term_id: {type: id, filled_by: SYS, required: true}
+    name_en: {type: string, filled_by: KM, required: true}
+    name_zh: {type: string, filled_by: KM, required: false}
+    definition_en: {type: text, filled_by: KM, required: true}
+    definition_zh: {type: text, filled_by: KM, required: false}
+    synonyms: {type: string_list, filled_by: KM, required: false}
+    standard_term: {type: reference, filled_by: KM, required: false}   # group standard term this regional or local term maps to; empty = itself the standard term
+    region: {type: enum_multi, enum: region, filled_by: KM, required: true}
+    source_clause: {type: string, filled_by: KM, required: false}
+    status: {type: enum, enum: term_status, filled_by: SYS, required: true}
+    glossary_version: {type: string, filled_by: SYS, required: true}
+    last_reviewed: {type: date, filled_by: SYS, required: false}
+    sme: {type: string, filled_by: VS, required: false, reserved: true}

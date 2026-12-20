@@ -1,0 +1,67 @@
+# Allowed workflow transitions. The backend loads this table and rejects anything else.
+# actor: the party that may perform the action (VS Value Stream, KM Knowledge Management, TT Tech Team).
+# RETURN sends the whole request one step back to the previous handler and requires a reason.
+# RECALL is available to the submitting value stream until release; a draft (SUBMISSION) can be withdrawn the same way.
+# Personal project simulation.
+
+handler_party:
+  SUBMISSION: VS
+  CATALOGUING: KM
+  APPROVAL: VS
+  INGESTION: TT
+  ACCEPTANCE: KM
+  RELEASE: KM
+  ASSESSMENT: KM
+  IMPLEMENTATION: TT
+  BACKFILL: VS
+  ENABLEMENT: KM
+
+pathways:
+  # Content changes: the file goes through ingestion and acceptance
+  - request_types: [NEW_ASSET, NEW_VERSION, WITHDRAWAL]
+    transitions:
+      - {from: SUBMISSION, action: SUBMIT, actor: VS, to: CATALOGUING}
+      - {from: SUBMISSION, action: RECALL, actor: VS, to: RECALLED}
+      - {from: CATALOGUING, action: COMPLETE_CATALOGUING, actor: KM, to: APPROVAL}
+      - {from: CATALOGUING, action: RETURN, actor: KM, to: SUBMISSION}
+      - {from: CATALOGUING, action: RECALL, actor: VS, to: RECALLED}
+      - {from: APPROVAL, action: APPROVE, actor: VS, to: INGESTION}
+      - {from: APPROVAL, action: RETURN, actor: VS, to: CATALOGUING}
+      - {from: APPROVAL, action: RECALL, actor: VS, to: RECALLED}
+      - {from: INGESTION, action: COMPLETE_INGESTION, actor: TT, to: ACCEPTANCE}
+      - {from: INGESTION, action: RETURN, actor: TT, to: CATALOGUING}
+      - {from: INGESTION, action: RECALL, actor: VS, to: RECALLED}
+      - {from: ACCEPTANCE, action: ACCEPT, actor: KM, to: RELEASE}
+      - {from: ACCEPTANCE, action: RETURN, actor: KM, to: INGESTION}
+      - {from: ACCEPTANCE, action: RECALL, actor: VS, to: RECALLED}
+      - {from: RELEASE, action: RELEASE, actor: KM, to: COMPLETED}
+
+  # Metadata-only changes (extension, postponement): no new file, no ingestion
+  - request_types: [EXTENSION, CHANGE_REQUEST]
+    transitions:
+      - {from: SUBMISSION, action: SUBMIT, actor: VS, to: CATALOGUING}
+      - {from: SUBMISSION, action: RECALL, actor: VS, to: RECALLED}
+      - {from: CATALOGUING, action: COMPLETE_CATALOGUING, actor: KM, to: APPROVAL}
+      - {from: CATALOGUING, action: RETURN, actor: KM, to: SUBMISSION}
+      - {from: CATALOGUING, action: RECALL, actor: VS, to: RECALLED}
+      - {from: APPROVAL, action: APPROVE, actor: VS, to: RELEASE}
+      - {from: APPROVAL, action: RETURN, actor: VS, to: CATALOGUING}
+      - {from: APPROVAL, action: RECALL, actor: VS, to: RECALLED}
+      - {from: RELEASE, action: RELEASE, actor: KM, to: COMPLETED}
+
+  # Metadata standard change: a new field goes from request to enablement
+  - request_types: [FIELD_CHANGE]
+    transitions:
+      - {from: SUBMISSION, action: SUBMIT, actor: VS, to: ASSESSMENT}
+      - {from: SUBMISSION, action: RECALL, actor: VS, to: RECALLED}
+      - {from: ASSESSMENT, action: COMPLETE_ASSESSMENT, actor: KM, to: APPROVAL}
+      - {from: ASSESSMENT, action: RETURN, actor: KM, to: SUBMISSION}
+      - {from: ASSESSMENT, action: RECALL, actor: VS, to: RECALLED}
+      - {from: APPROVAL, action: APPROVE, actor: VS, to: IMPLEMENTATION}
+      - {from: APPROVAL, action: RETURN, actor: VS, to: ASSESSMENT}
+      - {from: APPROVAL, action: RECALL, actor: VS, to: RECALLED}
+      - {from: IMPLEMENTATION, action: COMPLETE_IMPLEMENTATION, actor: TT, to: BACKFILL}
+      - {from: IMPLEMENTATION, action: RETURN, actor: TT, to: ASSESSMENT}
+      - {from: BACKFILL, action: COMPLETE_BACKFILL, actor: VS, to: ENABLEMENT}
+      - {from: ENABLEMENT, action: ENABLE, actor: KM, to: COMPLETED}
+      - {from: ENABLEMENT, action: RETURN, actor: KM, to: BACKFILL}

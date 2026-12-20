@@ -1,0 +1,265 @@
+# Glossary v1.0. Personal project simulation.
+# source_clause: "INT-xxx@version#clause" for simulated policies, or "EXT-xxx#locator" for external sources.
+# Regional variants share a concept and differ by region; the group term applies to ALL.
+glossary_version: "1.0"
+# Governance of the glossary as a whole: owner and steward, effective date of this version, months between term reviews
+status: EFFECTIVE
+effective_date: "2026-10-01"
+owner_dept: RC_KM
+steward_dept: RC_KM
+review_cycle: 12
+
+terms:
+  # --- Customer due diligence ---------------------------------------------------------------
+  - {term_id: CDD, name_en: Customer Due Diligence, name_zh: 客户尽职调查, synonyms: [CDD, KYC measures, 客户尽调],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#3.1",
+     definition_en: "The measures a bank applies to identify and verify a customer and its beneficial owners, understand the purpose of the relationship and monitor it on an ongoing basis.",
+     definition_zh: 银行识别并核实客户及其受益所有人、了解业务关系目的并持续监控该关系所采取的措施。}
+  - {term_id: EDD, name_en: Enhanced Due Diligence, name_zh: 强化尽职调查, synonyms: [EDD, 加强尽调],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#1.1",
+     definition_en: "Additional measures applied, on top of standard CDD, to customers or situations presenting a higher risk of money laundering or terrorist financing.",
+     definition_zh: 在标准客户尽职调查之外，对洗钱或恐怖融资风险较高的客户或情形额外采取的措施。}
+  - {term_id: RISK_BASED_APPROACH, name_en: Risk-Based Approach, name_zh: 风险为本方法, synonyms: [RBA, 风险为本],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#3.1",
+     definition_en: "Setting the extent of controls in proportion to the risks identified, while applying the core measures to every customer.",
+     definition_zh: 按已识别风险的大小确定控制措施的力度，同时对每位客户都执行核心措施。}
+  - {term_id: CUSTOMER_RISK_RATING, name_en: Customer Risk Rating, name_zh: 客户风险评级, synonyms: [risk rating],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#3.4",
+     definition_en: "The Low, Medium or High rating assigned to a customer, which determines the depth of due diligence and the review frequency.",
+     definition_zh: 授予客户的低、中、高风险等级，决定尽职调查深度和复审频率。}
+  - {term_id: HIGHER_RISK_FACTOR, name_en: Higher-Risk Factor, name_zh: 高风险因素, synonyms: [risk factor],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#2.1",
+     definition_en: "A customer, geographic, product, service or channel characteristic that increases the risk of money laundering or terrorist financing.",
+     definition_zh: 会提高洗钱或恐怖融资风险的客户、地域、产品、服务或渠道特征。}
+  - {term_id: PURPOSE_INTENDED_NATURE, name_en: Purpose and Intended Nature of the Business Relationship, name_zh: 业务关系的目的和预期性质,
+     synonyms: [expected activity], region: [ALL], source_clause: "INT-CDD-PRO@3.1#4.4",
+     definition_en: "Information on why the customer uses the bank and how the account is expected to be used, including products, volumes and counterparties.",
+     definition_zh: 客户使用银行服务的原因及账户的预期使用方式，包括产品、交易量和交易对手。}
+  - {term_id: BUSINESS_RELATIONSHIP, name_en: Business Relationship, name_zh: 业务关系, synonyms: [客户关系],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#2.1",
+     definition_en: "An ongoing banking relationship with a customer, as opposed to a one-off occasional transaction.",
+     definition_zh: 与客户之间持续的银行业务往来，区别于一次性的偶发交易。}
+  - {term_id: OCCASIONAL_TRANSACTION, name_en: Occasional Transaction, name_zh: 偶发交易, synonyms: [],
+     region: [ALL], source_clause: "EXT-FATF-REC#Recommendation 10",
+     definition_en: "A transaction carried out for a person who has no business relationship with the bank; CDD applies above the applicable threshold.",
+     definition_zh: 为未与银行建立业务关系的人士办理的交易；超过适用门槛时须进行客户尽职调查。}
+  - {term_id: ANONYMOUS_ACCOUNT, name_en: Anonymous Account, name_zh: 匿名账户, synonyms: [fictitious name account],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#2.2",
+     definition_en: "An account held without identifying the holder, or in an obviously fictitious name; banks must not keep such accounts.",
+     definition_zh: 未识别持有人身份或使用明显虚构姓名开立的账户；银行不得持有此类账户。}
+  - {term_id: VERIFICATION, name_en: Identity Verification, name_zh: 身份核实, synonyms: [verification, 身份核实],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#4.1",
+     definition_en: "Confirming identity information against reliable, independent source documents, data or information.",
+     definition_zh: 以可靠、独立来源的文件、数据或信息核对身份信息。}
+  - {term_id: NON_FACE_TO_FACE, name_en: Customer Not Physically Present, name_zh: 非面对面客户,
+     synonyms: [non-face-to-face, remote onboarding, 非面对面, 远程开户], region: [ALL], source_clause: "INT-CDD-PRO@3.1#7.1",
+     definition_en: "A customer identified without being physically present; at least one additional measure is applied to mitigate impersonation risk.",
+     definition_zh: 未亲临现场完成身份识别的客户；须至少采取一项额外措施以降低冒名风险。}
+  - {term_id: ELECTRONIC_IDENTIFICATION, name_en: Electronic Identification Process, name_zh: 电子身份识别程序, synonyms: [e-ID],
+     region: [UK], source_clause: "INT-UK-SUP@2.0#4.1",
+     definition_en: "A secure electronic process for verifying identity whose output may be treated as coming from a reliable, independent source.",
+     definition_zh: 安全的电子身份核实程序，其结果可视为来自可靠、独立的来源。}
+
+  # --- Beneficial ownership -----------------------------------------------------------------
+  - {term_id: BENEFICIAL_OWNER, name_en: Beneficial Owner, name_zh: 受益所有人, synonyms: [BO, ultimate beneficial owner, UBO, 实际受益人, 最终受益人],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#3.2",
+     definition_en: "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     definition_zh: 最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。}
+  - {term_id: BENEFICIAL_OWNER_US, standard_term: BENEFICIAL_OWNER, name_en: Beneficial Owner (United States), name_zh: 受益所有人（美国）, synonyms: [],
+     region: [US], source_clause: "EXT-US-CFR-1010-230#(d)",
+     definition_en: "Each individual owning 25 percent or more of the equity interests of a legal entity customer, plus one individual with significant responsibility to control it.",
+     definition_zh: 持有法人客户 25% 或以上股权的每一位个人，加上一名对其负有重大控制责任的个人。}
+  - {term_id: BENEFICIAL_OWNER_UK, standard_term: BENEFICIAL_OWNER, name_en: Beneficial Owner (United Kingdom), name_zh: 受益所有人（英国）, synonyms: [],
+     region: [UK], source_clause: "EXT-UK-MLR-2017#reg. 5",
+     definition_en: "An individual who owns or controls more than 25% of the shares or voting rights of a body corporate, or who otherwise controls it.",
+     definition_zh: 拥有或控制法人团体超过 25% 股份或表决权，或以其他方式控制该法人团体的个人。}
+  - {term_id: BENEFICIAL_OWNER_HK, standard_term: BENEFICIAL_OWNER, name_en: Beneficial Owner (Hong Kong), name_zh: 受益所有人（中国香港）, synonyms: [],
+     region: [HK], source_clause: "EXT-HK-HKMA-AML#para. 4.4.6",
+     definition_en: "An individual owning or controlling more than 25% of the issued share capital or voting rights of a corporation, or exercising ultimate control over its management.",
+     definition_zh: 拥有或控制法团超过 25% 已发行股本或表决权，或对其管理层行使最终控制权的个人。}
+  - {term_id: OWNERSHIP_THRESHOLD, name_en: Beneficial Ownership Threshold, name_zh: 受益所有权门槛, synonyms: [threshold, 持股门槛],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.2#3.5",
+     definition_en: "The percentage above which an owner is a beneficial owner: 25% or more in the group, lowered to 10% or more for High-rated customers from version 3.2.",
+     definition_zh: 认定受益所有人的持股比例：集团标准为 25% 或以上；自 3.2 版起，高风险客户降为 10% 或以上。}
+  - {term_id: OWNERSHIP_PRONG, name_en: Ownership Prong, name_zh: 所有权标准, synonyms: [ownership test],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#3.1",
+     definition_en: "The test that identifies beneficial owners by direct and indirect shareholding, voting rights or equity interests.",
+     definition_zh: 按直接和间接持股、表决权或股权权益识别受益所有人的标准。}
+  - {term_id: CONTROL_PRONG, name_en: Control Prong, name_zh: 控制权标准, synonyms: [control test, control person],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#4.1",
+     definition_en: "The test that identifies at least one individual with significant responsibility to control, manage or direct the customer.",
+     definition_zh: 识别至少一名对客户负有重大控制、管理或指挥责任的个人的标准。}
+  - {term_id: INDIRECT_OWNERSHIP, name_en: Indirect Ownership, name_zh: 间接持股, synonyms: [],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#3.2",
+     definition_en: "An interest held through intermediate entities, calculated by multiplying the percentages along the ownership chain.",
+     definition_zh: 通过中间实体持有的权益，按股权链上各层比例相乘计算。}
+  - {term_id: OWNERSHIP_CONTROL_STRUCTURE, name_en: Ownership and Control Structure, name_zh: 股权与控制结构, synonyms: [structure chart],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.2#4.6",
+     definition_en: "The layers of ownership and control between a customer and its beneficial owners, documented in a structure chart.",
+     definition_zh: 客户与其受益所有人之间的各层所有权和控制关系，以结构图记录。}
+  - {term_id: BO_DECLARATION, name_en: Beneficial Ownership Declaration, name_zh: 受益所有人声明, synonyms: [certification form, beneficial ownership certification],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#2.2",
+     definition_en: "A statement by the person opening the account identifying the beneficial owners and certifying its accuracy to the best of their knowledge.",
+     definition_zh: 开户人就受益所有人作出并保证据其所知准确的书面声明。}
+  - {term_id: LEGAL_ENTITY_CUSTOMER, standard_term: LEGAL_PERSON, name_en: Legal Entity Customer, name_zh: 法人客户, synonyms: [],
+     region: [US], source_clause: "EXT-US-CFR-1010-230#(e)",
+     definition_en: "A corporation, limited liability company or other entity created by filing a public document with a Secretary of State or similar office, a general partnership, or a similar foreign entity that opens an account, subject to listed exclusions.",
+     definition_zh: 通过向州务卿或类似机构提交公开文件设立的公司、有限责任公司或其他实体、普通合伙，以及在境外设立并开户的类似实体，列明的豁免情形除外。}
+  - {term_id: LEGAL_PERSON, name_en: Legal Person, name_zh: 法人, synonyms: [body corporate, legal entity],
+     region: [ALL], source_clause: "INT-UK-SUP@2.0#2.1",
+     definition_en: "An entity other than a natural person that can establish a relationship with a bank, such as a company or partnership.",
+     definition_zh: 能与银行建立业务关系的非自然人实体，如公司或合伙企业。}
+  - {term_id: LEGAL_ARRANGEMENT, name_en: Legal Arrangement, name_zh: 法律安排, synonyms: [],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#5.1",
+     definition_en: "An express trust or similar arrangement, which is not a legal person but holds assets for beneficiaries.",
+     definition_zh: 明示信托或类似安排，本身不是法人，但为受益人持有资产。}
+  - {term_id: TRUST, name_en: Trust, name_zh: 信托, synonyms: [express trust],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#5.1",
+     definition_en: "A legal arrangement in which a trustee holds assets for beneficiaries under terms set by a settlor.",
+     definition_zh: 受托人按照委托人设定的条款为受益人持有资产的法律安排。}
+  - {term_id: SETTLOR, name_en: Settlor, name_zh: 委托人, synonyms: [],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#5.1",
+     definition_en: "The person who creates a trust and transfers assets into it.",
+     definition_zh: 设立信托并向其转入资产的人。}
+  - {term_id: TRUSTEE, name_en: Trustee, name_zh: 受托人, synonyms: [],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#5.1",
+     definition_en: "The person who holds and manages trust assets for the beneficiaries.",
+     definition_zh: 为受益人持有并管理信托资产的人。}
+  - {term_id: PROTECTOR, name_en: Protector, name_zh: 保护人, synonyms: [],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#5.1",
+     definition_en: "A person appointed under a trust to oversee the trustees, often with powers such as approving distributions or replacing trustees.",
+     definition_zh: 依信托设立的监督受托人的人，通常有权批准分配或更换受托人。}
+  - {term_id: TRUST_BENEFICIARY, name_en: Beneficiary (of a Trust), name_zh: 信托受益人, synonyms: [class of beneficiaries],
+     region: [ALL], source_clause: "INT-UK-SUP@2.0#3.2",
+     definition_en: "A person, or class of persons, entitled to benefit from a trust.",
+     definition_zh: 有权从信托中获益的个人或一类人。}
+  - {term_id: NOMINEE_SHAREHOLDER, name_en: Nominee Shareholder, name_zh: 代名股东, synonyms: [nominee arrangement, 名义股东],
+     region: [ALL], source_clause: "INT-CSN@1.0#3.3",
+     definition_en: "A person registered as shareholder on behalf of another person, the nominator, who may be the real owner.",
+     definition_zh: 代表他人（指定人）登记为股东的人，指定人可能才是真正的所有人。}
+  - {term_id: NOMINEE_DIRECTOR, name_en: Nominee Director, name_zh: 代名董事, synonyms: [名义董事],
+     region: [ALL], source_clause: "INT-BO-MAN@2.0#7.1",
+     definition_en: "A director who acts on the instructions of another person who is not disclosed on the register.",
+     definition_zh: 按未在登记册中披露的他人指示行事的董事。}
+  - {term_id: BEARER_SHARE, name_en: Bearer Share, name_zh: 不记名股份, synonyms: [bearer share warrant, 无记名股份],
+     region: [ALL], source_clause: "INT-CSN@1.0#3.4",
+     definition_en: "A share owned by whoever physically holds the certificate, making the owner hard to identify.",
+     definition_zh: 由实际持有股票凭证者拥有的股份，所有人难以识别。}
+  - {term_id: SHELL_COMPANY, name_en: Shell Company, name_zh: 空壳公司, synonyms: [空壳公司],
+     region: [ALL], source_clause: "INT-CSN@1.0#2.1",
+     definition_en: "A company with no significant operations or assets of its own, which can be used to obscure ownership.",
+     definition_zh: 本身没有实质经营或资产、可能被用来掩盖所有权的公司。}
+  - {term_id: COMPLEX_STRUCTURE, name_en: Complex Ownership Structure, name_zh: 复杂股权结构, synonyms: [multi-layer structure, layering, 多层股权结构],
+     region: [ALL], source_clause: "INT-CSN@1.0#3.1",
+     definition_en: "A structure with three or more layers of legal persons, or involving trusts, nominees, bearer shares or several jurisdictions, escalated for second-line advice.",
+     definition_zh: 含三层或以上法人，或涉及信托、代名人、不记名股份或多个司法管辖区的结构，须提交二线咨询。}
+
+  # --- Enhanced measures and monitoring -------------------------------------------------------
+  - {term_id: SENIOR_MANAGEMENT_APPROVAL, name_en: Senior Management Approval, name_zh: 高级管理层批准, synonyms: [高管审批],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#3.1",
+     definition_en: "Approval by a business senior manager and a Financial Crime Compliance officer to establish or continue a high-risk relationship.",
+     definition_zh: 建立或继续高风险业务关系须经业务高级管理人员和金融犯罪合规人员批准。}
+  - {term_id: SOURCE_OF_FUNDS, name_en: Source of Funds, name_zh: 资金来源, synonyms: [],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#3.2",
+     definition_en: "The origin of the particular funds used in a relationship or transaction.",
+     definition_zh: 业务关系或交易中所用具体资金的来源。}
+  - {term_id: SOURCE_OF_WEALTH, name_en: Source of Wealth, name_zh: 财富来源, synonyms: [财富来源],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#3.2",
+     definition_en: "How a person accumulated their total wealth, such as business ownership, employment or inheritance.",
+     definition_zh: 个人积累全部财富的方式，如经营企业、受雇收入或继承。}
+  - {term_id: CASH_INTENSIVE_BUSINESS, name_en: Cash-Intensive Business, name_zh: 现金密集型业务, synonyms: [],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#2.1",
+     definition_en: "A business that handles large volumes of cash, treated as a higher-risk customer factor.",
+     definition_zh: 经手大量现金的业务，属于客户层面的高风险因素。}
+  - {term_id: ONGOING_DUE_DILIGENCE, name_en: Ongoing Due Diligence, name_zh: 持续尽职调查, synonyms: [ongoing monitoring],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#4.5",
+     definition_en: "Scrutiny of transactions throughout a relationship to ensure they are consistent with the bank's knowledge of the customer, and keeping information up to date.",
+     definition_zh: 在业务关系存续期间审查交易是否与银行对客户的了解一致，并保持信息最新。}
+  - {term_id: ENHANCED_ONGOING_MONITORING, name_en: Enhanced Ongoing Monitoring, name_zh: 强化持续监控, synonyms: [],
+     region: [ALL], source_clause: "INT-EDD-STD@2.1#3.4",
+     definition_en: "Closer monitoring of high-risk relationships, with lower alert thresholds and more frequent activity reviews.",
+     definition_zh: 对高风险业务关系的更严密监控，采用更低的预警阈值和更频繁的交易回顾。}
+  - {term_id: PERIODIC_REVIEW, name_en: Periodic Review, name_zh: 定期复审, synonyms: [KYC refresh, 定期审查],
+     region: [ALL], source_clause: "INT-REV-REC@1.3#2.2",
+     definition_en: "A scheduled review of customer records: every 12 months for High, 24 months for Medium and 36 months for Low risk customers.",
+     definition_zh: 对客户资料的定期复审：高风险每 12 个月、中风险每 24 个月、低风险每 36 个月一次。}
+  - {term_id: TRIGGER_EVENT, name_en: Trigger Event, name_zh: 触发事件, synonyms: [],
+     region: [ALL], source_clause: "INT-REV-REC@1.3#3.1",
+     definition_en: "An event that requires an early review of customer records, such as a change of ownership or the re-activation of a dormant account.",
+     definition_zh: 需要提前复审客户资料的事件，如所有权变更或休眠账户重新启用。}
+  - {term_id: RELATIONSHIP_EXIT, name_en: Relationship Exit, name_zh: 退出业务关系, synonyms: [exit],
+     region: [ALL], source_clause: "INT-CDD-PRO@3.1#9.1",
+     definition_en: "Terminating a business relationship, for example when CDD cannot be completed or residual risk exceeds risk appetite.",
+     definition_zh: 终止业务关系，例如无法完成客户尽职调查或剩余风险超出风险偏好时。}
+  - {term_id: INTERNAL_SUSPICION_REPORT, name_en: Internal Suspicion Report, name_zh: 内部可疑报告, synonyms: [],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#11.1",
+     definition_en: "A report made by staff to Financial Crime Compliance when they know or suspect a connection with financial crime.",
+     definition_zh: 员工知悉或怀疑涉及金融犯罪时向金融犯罪合规部门提交的报告。}
+
+  # --- Screening ----------------------------------------------------------------------------
+  - {term_id: SANCTIONS_SCREENING, name_en: Sanctions Screening, name_zh: 制裁筛查, synonyms: [name screening, 名单筛查],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#6.1",
+     definition_en: "Comparing customers, beneficial owners and transaction parties against sanctions lists.",
+     definition_zh: 将客户、受益所有人和交易相关方与制裁名单进行比对。}
+  - {term_id: SCREENING_DATABASE, name_en: Screening Database, name_zh: 筛查数据库, synonyms: [watch list],
+     region: [HK], source_clause: "INT-HK-SCR@1.1#2.1",
+     definition_en: "The set of lists against which names are screened, kept up to date whenever a list changes.",
+     definition_zh: 用于名称筛查的名单集合，名单变动时须及时更新。}
+  - {term_id: DESIGNATION, name_en: Designation, name_zh: 指定名单, synonyms: [listing],
+     region: [ALL], source_clause: "INT-HK-SCR@1.1#3.2",
+     definition_en: "The addition of a person or entity to a sanctions or terrorist list.",
+     definition_zh: 将个人或实体列入制裁或恐怖分子名单。}
+  - {term_id: POSSIBLE_MATCH, name_en: Possible Match, name_zh: 疑似匹配, synonyms: [name match, alert, 疑似命中],
+     region: [ALL], source_clause: "INT-HK-SCR@1.1#4.1",
+     definition_en: "A screening result that resembles a listed name and needs enhanced checks.",
+     definition_zh: 与名单中名称相似、需要进一步核查的筛查结果。}
+  - {term_id: GENUINE_HIT, name_en: Genuine Hit, name_zh: 真实命中, synonyms: [true match, 真实命中],
+     region: [ALL], source_clause: "INT-HK-SCR@1.1#4.2",
+     definition_en: "A possible match confirmed by enhanced checks to be the listed person or entity.",
+     definition_zh: 经进一步核查确认为名单所列个人或实体的疑似匹配。}
+  - {term_id: CONNECTED_PARTY, name_en: Connected Party, name_zh: 关联方, synonyms: [],
+     region: [HK], source_clause: "INT-HK-SCR@1.1#3.4",
+     definition_en: "A person connected to a customer, such as a director or authorised signatory, included in screening on a risk-based approach.",
+     definition_zh: 与客户相关的人士，如董事或授权签字人，按风险为本方法纳入筛查。}
+  - {term_id: CROSS_BORDER_WIRE, name_en: Cross-Border Wire Transfer, name_zh: 跨境电汇, synonyms: [跨境汇款],
+     region: [ALL], source_clause: "INT-HK-SCR@1.1#3.3",
+     definition_en: "A funds transfer where the ordering and beneficiary institutions are in different jurisdictions; all relevant parties are screened before execution.",
+     definition_zh: 汇款机构与收款机构位于不同司法管辖区的资金转账；执行前须筛查所有相关方。}
+
+  # --- Records, training and governance -------------------------------------------------------
+  - {term_id: RECORD_RETENTION_PERIOD, name_en: Record Retention Period, name_zh: 记录保存期限, synonyms: [retention, 保存期限],
+     region: [ALL], source_clause: "INT-REV-REC@1.3#5.2",
+     definition_en: "How long CDD and transaction records are kept: at least five years after the relationship ends, with regional rules where stricter.",
+     definition_zh: 客户尽调和交易记录的保存时长：业务关系结束后至少五年，地区规定更严者从其规定。}
+  - {term_id: TRANSACTION_RECONSTRUCTION, name_en: Transaction Reconstruction, name_zh: 交易重现, synonyms: [],
+     region: [ALL], source_clause: "INT-REV-REC@1.3#5.1",
+     definition_en: "Keeping transaction records detailed enough for an individual transaction to be rebuilt.",
+     definition_zh: 交易记录须足够详尽，能够还原单笔交易。}
+  - {term_id: REFRESHER_TRAINING, name_en: Refresher Training, name_zh: 复训, synonyms: [annual training],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#7.1",
+     definition_en: "Regular repeat training that keeps staff informed of their responsibilities and new developments.",
+     definition_zh: 定期重复开展的培训，使员工了解自身职责和最新动态。}
+  - {term_id: THREE_LINES, name_en: Three Lines of Defence, name_zh: 三道防线, synonyms: [3LoD, 三道防线模型],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#4.1",
+     definition_en: "The governance model in which business units own risks, Compliance oversees and advises, and Internal Audit provides independent assurance.",
+     definition_zh: 业务部门承担风险、合规部门监督与指导、内部审计独立保证的治理模式。}
+  - {term_id: POLICY_FRAMEWORK, name_en: Policy Framework, name_zh: 制度体系, synonyms: [document hierarchy],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#9.1",
+     definition_en: "The hierarchy of policy, standards, procedures, and guidance and frequently asked questions.",
+     definition_zh: 由政策、标准、程序以及指引和常见问答构成的层级体系。}
+  - {term_id: REGIONAL_SUPPLEMENT, name_en: Regional Supplement, name_zh: 地区补充规定, synonyms: [],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#9.3",
+     definition_en: "A document that adds a region's stricter local requirements to a group document and applies only in that region.",
+     definition_zh: 在集团文件基础上补充某一地区更严格本地要求的文件，仅适用于该地区。}
+  - {term_id: POLICY_EXCEPTION, name_en: Policy Exception, name_zh: 制度例外, synonyms: [dispensation],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#10.1",
+     definition_en: "A time-limited, recorded departure from a policy requirement approved in writing by the Head of Financial Crime Compliance.",
+     definition_zh: 经金融犯罪合规负责人书面批准、有时限并留有记录的制度偏离。}
+  - {term_id: DOCUMENT_OWNER, name_en: Owner (Document), name_zh: 负责方, synonyms: [document owner],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#9.2",
+     definition_en: "The department accountable for a document's content.",
+     definition_zh: 对文件内容负责的部门。}
+  - {term_id: DOCUMENT_STEWARD, name_en: Steward (Document), name_zh: 维护方, synonyms: [document steward],
+     region: [ALL], source_clause: "INT-FCC-POL@4.0#9.2",
+     definition_en: "The department accountable for a document's publication, metadata and lifecycle.",
+     definition_zh: 对文件发布、元数据和生命周期负责的部门。}

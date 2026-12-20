@@ -1,0 +1,179 @@
+# External source registry: the licence gate. Originals live in sources/external/originals/
+# (local only, never committed). Reviewed 2026-12-13 against each publisher's own terms.
+# Personal project simulation: public documents are used as the regulatory basis of simulated
+# internal policies; no affiliation with, or endorsement by, any publisher is implied.
+
+sources:
+  - source_id: EXT-FATF-REC
+    asset_type: EXTERNAL_REGULATION
+    normative_status: ADVISORY
+    business_domain: [CDD, EDD, SCREENING, TM]
+    version_number: "2026-06"
+    effective_date: 2026-06-01
+    short_name: "FATF Recommendations"
+    file: fatf-recommendations.pdf
+    title_en: "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation: The FATF Recommendations"
+    issuing_body: Financial Action Task Force (FATF)
+    version_label: Updated June 2026
+    region: [ALL]
+    source_type: STANDARD_SETTER
+    licence_type: CC_BY
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: >-
+      FATF Terms and Conditions (fatf-terms.pdf, section 1) license written content under CC BY 4.0;
+      cite as [FATF (month, year), Title, URL], mark changes, never use the FATF logo, cover or images.
+      The PDF's older "all rights reserved" notice is superseded by the site terms; recorded as a known conflict.
+  - source_id: EXT-FATF-BO-LP
+    asset_type: EXTERNAL_REGULATION
+    normative_status: ADVISORY
+    business_domain: [CDD]
+    version_number: "2023-03"
+    effective_date: 2023-03-01
+    short_name: "FATF Guidance on Beneficial Ownership of Legal Persons"
+    file: fatf-bo-legal-persons.pdf
+    title_en: Guidance on Beneficial Ownership of Legal Persons
+    issuing_body: Financial Action Task Force (FATF)
+    version_label: March 2023
+    region: [ALL]
+    source_type: STANDARD_SETTER
+    licence_type: CC_BY
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: Same terms as EXT-FATF-REC.
+  - source_id: EXT-FATF-BO-LA
+    asset_type: EXTERNAL_REGULATION
+    normative_status: ADVISORY
+    business_domain: [CDD]
+    version_number: "2024-03"
+    effective_date: 2024-03-01
+    short_name: "FATF Guidance on Beneficial Ownership of Legal Arrangements"
+    file: fatf-bo-legal-arrangements.pdf
+    title_en: Guidance on Beneficial Ownership and Transparency of Legal Arrangements
+    issuing_body: Financial Action Task Force (FATF)
+    version_label: March 2024
+    region: [ALL]
+    source_type: STANDARD_SETTER
+    licence_type: CC_BY
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: Same terms as EXT-FATF-REC.
+  - source_id: EXT-US-CFR-1010-230
+    asset_type: EXTERNAL_REGULATION
+    normative_status: MANDATORY
+    business_domain: [CDD]
+    version_number: "2026-12-10"
+    effective_date: 2018-05-11
+    short_name: "31 CFR 1010.230"
+    file: us-31cfr1010-230.pdf
+    title_en: "31 CFR 1010.230 Beneficial ownership requirements for legal entity customers"
+    issuing_body: Financial Crimes Enforcement Network (FinCEN)
+    version_label: eCFR, up to date as of 2026-12-10
+    region: [US]
+    source_type: REGULATOR
+    licence_type: PUBLIC_DOMAIN
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: US federal government work (17 U.S.C. 105). eCFR states it is authoritative but unofficial.
+  - source_id: EXT-US-FFIEC-CDD
+    asset_type: EXTERNAL_REGULATION
+    normative_status: ADVISORY
+    business_domain: [CDD]
+    version_number: "2018-05-05"
+    effective_date: 2018-05-05
+    short_name: "FFIEC BSA/AML Examination Manual, CDD"
+    file: us-ffiec-cdd.pdf
+    title_en: "FFIEC BSA/AML Examination Manual: Customer Due Diligence, Overview"
+    issuing_body: Federal Financial Institutions Examination Council (FFIEC)
+    version_label: 2018-05-05
+    region: [US]
+    source_type: REGULATOR
+    licence_type: PUBLIC_DOMAIN
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: US federal government work (17 U.S.C. 105).
+  - source_id: EXT-US-FFIEC-BO
+    asset_type: EXTERNAL_REGULATION
+    normative_status: ADVISORY
+    business_domain: [CDD]
+    version_number: "2018-05-05"
+    effective_date: 2018-05-05
+    short_name: "FFIEC BSA/AML Examination Manual, Beneficial Ownership"
+    file: us-ffiec-beneficial-ownership.pdf
+    title_en: "FFIEC BSA/AML Examination Manual: Beneficial Ownership Requirements for Legal Entity Customers, Overview"
+    issuing_body: Federal Financial Institutions Examination Council (FFIEC)
+    version_label: 2018-05-05
+    region: [US]
+    source_type: REGULATOR
+    licence_type: PUBLIC_DOMAIN
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: US federal government work (17 U.S.C. 105).
+  - source_id: EXT-UK-MLR-2017
+    asset_type: EXTERNAL_REGULATION
+    normative_status: MANDATORY
+    business_domain: [CDD, EDD, TM]
+    version_number: "2026-07-03"
+    effective_date: 2017-06-26
+    short_name: "UK Money Laundering Regulations 2017"
+    file: uk-mlr-2017.pdf
+    title_en: "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017"
+    issuing_body: UK Government (legislation.gov.uk)
+    version_label: Revised, up to date to 2026-07-03
+    region: [UK]
+    source_type: REGULATOR
+    licence_type: OGL
+    ai_use_permitted: "YES"
+    redistribution_permitted: "YES"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-12
+    licence_note: Crown copyright, published by legislation.gov.uk under the Open Government Licence v3.0 (site-wide notice; the PDF itself carries no licence statement).
+  - source_id: EXT-HK-HKMA-AML
+    asset_type: EXTERNAL_REGULATION
+    normative_status: MANDATORY
+    business_domain: [CDD, EDD, SCREENING, TM]
+    version_number: "2023-05"
+    effective_date: 2023-06-01
+    short_name: "HKMA AML/CFT Guideline"
+    file: hk-hkma-aml-guideline_2023.pdf
+    title_en: "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)"
+    issuing_body: Hong Kong Monetary Authority (HKMA)
+    version_label: Revised May 2023, effective 2023-06-01
+    previous_version: {file: hk-hkma-aml-guideline_2018.pdf, version_number: "2018-10", effective_date: 2018-11-01,
+                       version_label: "Revised October 2018, effective 2018-11-01"}
+    region: [HK]
+    source_type: REGULATOR
+    licence_type: TERMS_OF_USE
+    ai_use_permitted: CONDITIONAL
+    redistribution_permitted: "NO"
+    licence_review_status: APPROVED
+    retrieval_date: 2026-12-13
+    licence_note: >-
+      HKMA Terms and Conditions of Use (hkma-copyright.pdf, paragraphs 12 to 15): non-commercial use only,
+      reproduce accurately without modification, attribute the HKMA, no implied endorsement, destroy copies on request.
+      Conditions applied: used locally for a non-commercial personal project; quoted verbatim with attribution;
+      originals and full text are never redistributed.
+  - source_id: EXT-UK-JMLSG
+    short_name: "JMLSG Guidance"
+    title_en: JMLSG Guidance
+    issuing_body: Joint Money Laundering Steering Group (JMLSG)
+    region: [UK]
+    source_type: STANDARD_SETTER
+    licence_type: COPYRIGHT_RESTRICTED
+    ai_use_permitted: "NO"
+    redistribution_permitted: "NO"
+    licence_review_status: REJECTED
+    retrieval_date: 2026-12-12
+    licence_note: Site footer states that any reproduction or reuse requires JMLSG consent. Registered only, to demonstrate the licence gate.

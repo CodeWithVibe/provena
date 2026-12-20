@@ -1,0 +1,32 @@
+# Provena local databases. Passwords come from .env (never committed). Ports bind to 127.0.0.1 only.
+name: provena
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-provena}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?create .env first}
+      POSTGRES_DB: ${POSTGRES_DB:-provena}
+    ports: ["127.0.0.1:${POSTGRES_PORT:-25432}:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      retries: 30
+  neo4j:
+    image: neo4j:5.26-community
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?create .env first}
+      NEO4J_server_memory_heap_max__size: 512M
+      NEO4J_server_memory_pagecache_size: 256M
+    ports: ["127.0.0.1:27474:7474", "127.0.0.1:27687:7687"]
+    volumes: [neo4jdata:/data]
+    mem_limit: 1500m
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:7474 >/dev/null || exit 1"]
+      interval: 5s
+      retries: 40
+volumes:
+  pgdata:
+  neo4jdata:

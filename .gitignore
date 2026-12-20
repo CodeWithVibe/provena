@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+*.tsbuildinfo
+# External source originals are downloaded locally, never committed
+sources/external/originals/
+sources/internal/pdf/

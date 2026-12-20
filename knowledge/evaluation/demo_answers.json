@@ -1,0 +1,4290 @@
+{
+ "en": {
+  "What is a beneficial owner for a legal entity customer?": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 6,
+   "steps": {
+    "expanded_query": [],
+    "query_terms": [
+     "beneficial",
+     "owner",
+     "legal",
+     "entity",
+     "customer",
+     "person",
+     "body",
+     "corporate"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-CDD-PRO@3.1#0006",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "3.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.9,
+       "top": 568.5,
+       "page": 1,
+       "bottom": 632.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | Beneficial owner: the natural person or persons who ultimately own or control a customer, or on whose behalf a transaction is conducted. For legal entity customers the Bank identifies (a) every individual who owns or controls, directly or indirectly, 25% or more of the shares, voting rights or equity interests, and (b) at least one individual who exercises control over the management of the customer. The detailed method is set out in the Beneficial Ownership Verification Manual (INT-BO-MAN).",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.999,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "EXT-FATF-REC@2026-06#0738",
+     "version_id": "EXT-FATF-REC@2026-06",
+     "asset_id": "EXT-FATF-REC",
+     "title_en": "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation: The FATF Recommendations",
+     "title_zh": null,
+     "version_number": "2026-06",
+     "clause_no": null,
+     "page": 127,
+     "bbox": [
+      {
+       "x0": 62.4,
+       "x1": 551.5,
+       "top": 95.1,
+       "page": 127,
+       "bottom": 800.9,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "126  2012-2026 Terms Definitions Beneficial owner In the context of legal persons , beneficial owner refers to the natural person(s) who ultimately owns or controls a customer and/or the natural person on whose behalf a transaction is being conducted. It also includes those natural persons who exercise ultimate effective control over a legal person. Only a natural person can be an ultimate beneficial owner, and more than one natural person can be the ultimate beneficial owner of a given legal person.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2026-06-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.993,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "EXT-FATF-BO-LP@2023-03#0088",
+     "version_id": "EXT-FATF-BO-LP@2023-03",
+     "asset_id": "EXT-FATF-BO-LP",
+     "title_en": "Guidance on Beneficial Ownership of Legal Persons",
+     "title_zh": null,
+     "version_number": "2023-03",
+     "clause_no": null,
+     "page": 17,
+     "bbox": [
+      {
+       "x0": 129.9,
+       "x1": 465.5,
+       "top": 194.5,
+       "page": 17,
+       "bottom": 301.8,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "Box 2. Definition of “ beneficial owner ” Beneficial owner refers to the natural person(s) who ultimately 70 owns or controls a customer 71 and/or the natural person on whose behalf a transaction is being conducted. It also includes those natural persons who exercise ultimate effective control over a legal person or arrangement. Only a natural person can be an ultimate beneficial owner, and more than one natural person can be the ultimate beneficial owner of a given legal person or arrangement. 72",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.971,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-US-FFIEC-BO@2018-05-05#0009",
+     "version_id": "EXT-US-FFIEC-BO@2018-05-05",
+     "asset_id": "EXT-US-FFIEC-BO",
+     "title_en": "FFIEC BSA/AML Examination Manual: Beneficial Ownership Requirements for Legal Entity Customers, Overview",
+     "title_zh": null,
+     "version_number": "2018-05-05",
+     "clause_no": null,
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 539.4,
+       "top": 152.6,
+       "page": 2,
+       "bottom": 261.3,
+       "page_h": 792.0,
+       "page_w": 612.0
+      }
+     ],
+     "text": "Under the ownership prong, a beneficial owner is each individual, if any , who, directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, owns 25 percent or more of the equity interests of a legal entity customer. 4 If a trust owns directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, 25 percent or more of the equity interests of a legal entity customer, the beneficial owner is the trustee. 5 Identification of a beneficial owner under the ownership prong is not required if no individual owns 25 percent or more of a legal entity customer. Therefore, all legal entity customers will have a total of between one and five beneficial owner(s) – one individual under",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2018-05-05",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Federal Financial Institutions Examination Council (FFIEC)",
+     "last_review_date": null,
+     "score": 0.995,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0163",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 28",
+     "page": 47,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 131.2,
+       "page": 47,
+       "bottom": 355.4,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "(4) Subject to paragraph (5), where the customer is beneficially owned by another person, the relevant person must— (a) identify the beneficial owner; (b) take reasonable measures to verify the identity of the beneficial owner so that the relevant person is satisfied that it knows who the beneficial owner is; and (c) if the beneficial owner is a legal person, trust, company, foundation or similar legal arrangement take reasonable measures to understand the ownership and control structure of that legal person, trust, company, foundation or similar legal arrangement. (5) Paragraphs (3)(b) [ F152 , (3A) ] and (4) do not apply where the customer is a company which is listed on a regulated market. (6) If the customer is a body corporate, and paragraph (7) applies, the relevant person may treat the senior person in that body corporate responsible for managing it as its beneficial owner. (7) This paragraph applies if (and only if) the relevant person has exhausted all possible means of identifying the beneficial owner of the body corporate and— (a) has not succeeded in doing so, or (b) is not satisfied that the individual identified is in fact the beneficial owner.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.95,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "INT-US-SUP@1.2#0002",
+     "version_id": "INT-US-SUP@1.2",
+     "asset_id": "INT-US-SUP",
+     "title_en": "United States Regional Supplement to Customer Due Diligence",
+     "title_zh": "美国地区客户尽职调查补充规定",
+     "version_number": "1.2",
+     "clause_no": "2.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 521.2,
+       "top": 412.5,
+       "page": 1,
+       "bottom": 435.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. When beneficial owners are identified | The beneficial owners of each legal entity customer are identified at the time each new account is opened, including when an existing customer opens a further account.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-02-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-01-05",
+     "score": 0.993,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0015",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "4.6",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 531.8,
+       "top": 505.5,
+       "page": 2,
+       "bottom": 555.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Core CDD measures | For legal persons, trusts and similar arrangements, take reasonable measures to understand and document the ownership and control structure, including every intermediate layer between the customer and its beneficial owners. Structures with three or more layers, or involving trusts, nominee shareholders or bearer shares, are escalated to Financial Crime Compliance for advice before approval.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.377,
+     "extras": []
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "BENEFICIAL_OWNER",
+     "name_en": "Beneficial Owner",
+     "name_zh": "受益所有人",
+     "definition_en": "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     "definition_zh": "最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#3.2"
+    },
+    {
+     "term_id": "LEGAL_ENTITY_CUSTOMER",
+     "name_en": "Legal Entity Customer",
+     "name_zh": "法人客户",
+     "definition_en": "A corporation, limited liability company or other entity created by filing a public document with a Secretary of State or similar office, a general partnership, or a similar foreign entity that opens an account, subject to listed exclusions.",
+     "definition_zh": "通过向州务卿或类似机构提交公开文件设立的公司、有限责任公司或其他实体、普通合伙，以及在境外设立并开户的类似实体，列明的豁免情形除外。",
+     "region": [
+      "US"
+     ],
+     "source_clause": "EXT-US-CFR-1010-230#(e)"
+    },
+    {
+     "term_id": "LEGAL_PERSON",
+     "name_en": "Legal Person",
+     "name_zh": "法人",
+     "definition_en": "An entity other than a natural person that can establish a relationship with a bank, such as a company or partnership.",
+     "definition_zh": "能与银行建立业务关系的非自然人实体，如公司或合伙企业。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-UK-SUP@2.0#2.1"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "A beneficial owner is the natural person who ultimately owns or controls the customer, or on whose behalf a transaction is conducted; for legal entities the Bank identifies every individual holding 25% or more of shares, voting rights or equity, directly or indirectly, plus at least one individual controlling management (Customer Due Diligence Procedure v3.1, clause 3.2) [1].",
+    "Only a natural person can be an ultimate beneficial owner, and there may be more than one; the definition also captures persons exercising ultimate effective control, per the FATF Recommendations (2026-06) and Guidance on Beneficial Ownership of Legal Persons (2023-03) [2][3].",
+    "In the US, the ownership prong uses 25% of equity interests; where a trust holds 25% or more the trustee is the beneficial owner, and no ownership-prong identification is needed if no individual reaches 25% (FFIEC BSA/AML Examination Manual, Beneficial Ownership overview, 2018-05-05) [4].",
+    "In the UK, identify the beneficial owner and take reasonable measures to verify identity and understand any ownership and control structure; companies listed on a regulated market are exempt, and a senior managing official may be treated as beneficial owner only after all identification means are exhausted (MLR 2017, reg. 28) [5].",
+    "Note: from 2027-02-01, Customer Due Diligence Procedure v3.2, clause 4.6 will require documenting every intermediate ownership layer, with three or more layers, trusts, nominee or bearer shares escalated to Financial Crime Compliance before approval (pending) [S1]."
+   ],
+   "summary": "A beneficial owner is the natural person ultimately owning (25% or more) or controlling a legal entity customer, with US and UK variations in application.",
+   "followups": [
+    "How is indirect ownership through layers calculated?",
+    "What documents verify beneficial ownership for a trust?"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "What changed between CDD Procedure version 3.1 and 3.2?": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 1,
+   "retrieved": 3,
+   "steps": {
+    "expanded_query": [],
+    "query_terms": [
+     "changed",
+     "between",
+     "cdd",
+     "procedure",
+     "version"
+    ],
+    "by_source": {
+     "keyword": 4,
+     "vector": 6,
+     "graph": 0
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-CDD-PRO@3.1#0011",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "4.3",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 179.5,
+       "page": 2,
+       "bottom": 202.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Core CDD measures | Identify the beneficial owners as defined in clause 3.2 and take reasonable measures to verify their identity, so that the Bank is satisfied that it knows who the beneficial owners are.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.037,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-FAQ@1.0#0005",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "2.4",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 535.9,
+       "top": 538.5,
+       "page": 1,
+       "bottom": 561.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Beneficial owners | Question: Will the threshold change? Answer: Yes. From 2027-02-01, version 3.2 of the Procedure lowers the threshold to 10% or more for customers rated High. Until then the 25% threshold applies to all customers.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.254,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-FAQ@1.0#0001",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "1.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 323.0,
+       "page": 1,
+       "bottom": 359.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "1. About these answers | These answers were drawn from recurring questions raised with Financial Crime Compliance and anonymised by Knowledge Management. They explain the Customer Due Diligence Procedure (INT-CDD-PRO) and do not change it. If an answer and the Procedure differ, the Procedure applies.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.028,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "INT-CDD-PRO@3.1#0001",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "1.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 523.9,
+       "top": 323.0,
+       "page": 1,
+       "bottom": 373.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "1. Purpose | This Procedure sets out the minimum customer due diligence (CDD) steps that the Bank applies to every customer, in line with the Financial Crime Compliance Policy (INT-FCC-POL). It translates the Policy's risk-based approach into steps that relationship managers and the operations CDD centre can follow and evidence.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.026,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "INT-CDD-PRO@3.1#0005",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 395.5,
+       "top": 551.0,
+       "page": 1,
+       "bottom": 560.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | Customer due diligence (CDD): the measures in section 4 of this Procedure.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.003,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0081",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.2",
+     "page": 20,
+     "bbox": [
+      {
+       "x0": 62.2,
+       "x1": 310.5,
+       "top": 348.8,
+       "page": 20,
+       "bottom": 372.8,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "4.2 When CDD measures should be carried out s.3(1) & (1A), Sch.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.003,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0005",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 395.5,
+       "top": 658.0,
+       "page": 1,
+       "bottom": 667.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | Customer due diligence (CDD): the measures in section 4 of this Procedure.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.003,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-CDD-PRO@3.2#0009",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "3.5",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 149.5,
+       "page": 2,
+       "bottom": 172.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | For customers rated High under section 6, the Bank lowers the threshold in clause 3.2(a) to 10% or more, as a risk-based measure that goes beyond the minimum regional definitions.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.0,
+     "extras": []
+    },
+    {
+     "ref": "S3",
+     "chunk_id": "INT-CDD-PRO@3.2#0015",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "4.6",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 531.8,
+       "top": 505.5,
+       "page": 2,
+       "bottom": 555.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Core CDD measures | For legal persons, trusts and similar arrangements, take reasonable measures to understand and document the ownership and control structure, including every intermediate layer between the customer and its beneficial owners. Structures with three or more layers, or involving trusts, nominee shareholders or bearer shares, are escalated to Financial Crime Compliance for advice before approval.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.0,
+     "extras": []
+    },
+    {
+     "ref": "S4",
+     "chunk_id": "INT-CDD-PRO@3.2#0023",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "8.1",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 532.7,
+       "top": 288.5,
+       "page": 3,
+       "bottom": 325.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "8. Ongoing due diligence and updates | Customer records are reviewed on the cycle set by risk rating in INT-REV-REC and whenever a trigger event occurs, such as a change of ownership or control, a material change in activity, a possible match in sanctions or adverse media screening, or a doubt about information held.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.0,
+     "extras": []
+    }
+   ],
+   "terms": [],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "Version 3.2 is Pending Effective from 2027-02-01; until then Customer Due Diligence Procedure v3.1 (Effective 2026-04-01) applies, identifying and verifying beneficial owners under clause 4.3 [1][S1].",
+    "Beneficial ownership: new clause 3.5 lowers the clause 3.2(a) threshold to 10% or more for customers rated High, a risk-based measure beyond regional minima (pending) [S2]; the FAQ confirms 25% applies to all customers until then [2].",
+    "Ownership structure: new clause 4.6 requires documenting every intermediate layer for legal persons and trusts, with three or more layers, trusts, nominee shareholders or bearer shares escalated to Financial Crime Compliance before approval (pending) [S3].",
+    "Ongoing due diligence: clause 8.1 ties reviews to the risk-rating cycle plus trigger events such as ownership or control change, material activity change, possible sanctions or adverse media match, or doubt about information held (pending) [S4].",
+    "Note: from 2027-02-01, the Procedure's definitions and core measures change to version 3.2 (pending); the CDD definition in clause 3.1 itself is unchanged [S1]."
+   ],
+   "summary": "Version 3.2, pending from 2027-02-01, adds a 10% threshold for High-rated customers, layered-structure documentation with escalation, and trigger-based reviews; version 3.1 applies today.",
+   "followups": [
+    "Which ownership structures trigger escalation under the new clause 4.6?",
+    "What review cycle applies to High-rated customers today?"
+   ],
+   "cited": [
+    1,
+    2
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "Compare the beneficial ownership thresholds in the US, UK and Hong Kong.": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 5,
+   "steps": {
+    "expanded_query": [],
+    "query_terms": [
+     "compare",
+     "beneficial",
+     "ownership",
+     "thresholds",
+     "hong",
+     "kong",
+     "owner",
+     "threshold"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-FAQ@1.0#0005",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "2.4",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 535.9,
+       "top": 538.5,
+       "page": 1,
+       "bottom": 561.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Beneficial owners | Question: Will the threshold change? Answer: Yes. From 2027-02-01, version 3.2 of the Procedure lowers the threshold to 10% or more for customers rated High. Until then the 25% threshold applies to all customers.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.058,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "EXT-US-FFIEC-CDD@2018-05-05#0019",
+     "version_id": "EXT-US-FFIEC-CDD@2018-05-05",
+     "asset_id": "EXT-US-FFIEC-CDD",
+     "title_en": "FFIEC BSA/AML Examination Manual: Customer Due Diligence, Overview",
+     "title_zh": null,
+     "version_number": "2018-05-05",
+     "clause_no": null,
+     "page": 4,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 540.2,
+       "top": 73.6,
+       "page": 4,
+       "bottom": 754.6,
+       "page_h": 792.0,
+       "page_w": 612.0
+      }
+     ],
+     "text": "FFIEC BSA/AML Examination Manual 4 05/05/2018 requirements specified in the beneficial ownership rule. The beneficial ownership rule requires the bank to collect beneficial ownership information at the 25 percent ownership threshold regardless of the customer’s risk profile. In addition, the beneficial ownership rule does not require the bank to collect information regarding ownership or control for certain customers that are exempted or not included in the definition of legal entity customer, such as certain trusts, or certain other legal entity customers. 4",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2018-05-05",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Federal Financial Institutions Examination Council (FFIEC)",
+     "last_review_date": null,
+     "score": 0.179,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-UK-SUP@2.0#0005",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.0,
+       "top": 587.0,
+       "page": 1,
+       "bottom": 623.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | Under the UK Regulations a beneficial owner of a body corporate is an individual who owns or controls more than 25% of the shares or voting rights, or who otherwise controls it. The group threshold of 25% or more in INT-CDD-PRO is stricter and is applied.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 0.538,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0118",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.4.4",
+     "page": 26,
+     "bbox": [
+      {
+       "x0": 56.6,
+       "x1": 538.5,
+       "top": 570.8,
+       "page": 26,
+       "bottom": 756.6,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "4.4.4 If the ownership structure of a customer involves different types of legal persons or legal arrangements 30 , in determining who the beneficial owner is, an AI should pay attention to who has ultimate ownership or control over the customer, or who constitutes the controlling mind and management of the customer. 27 For example, an AI may obtain from a corporate customer its register of beneficial owners (e.g. the significant controller register maintained in accordance with the Companies Ordinance of Hong Kong). 28 Reasonable measures mean appropriate measures which are commensurate with the ML/TF risks. 29 For example, some jurisdictions maintain registers of beneficial owners which can be accessed by the public or FIs. 30 Similar to a corporation, a trust or other similar legal arrangement can also be part of an intermediate layer in an ownership structure, and should be dealt with in similar manner to a corporation being part of an intermediate layer.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.089,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-FATF-BO-LP@2023-03#0097",
+     "version_id": "EXT-FATF-BO-LP@2023-03",
+     "asset_id": "EXT-FATF-BO-LP",
+     "title_en": "Guidance on Beneficial Ownership of Legal Persons",
+     "title_zh": null,
+     "version_number": "2023-03",
+     "clause_no": null,
+     "page": 18,
+     "bbox": [
+      {
+       "x0": 65.2,
+       "x1": 496.2,
+       "top": 452.4,
+       "page": 18,
+       "bottom": 541.2,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "Beneficial ownership through ownership interests 37. Countries may use an ownership threshold to determine beneficial ownership based on ownership interests, e.g., any natural persons whose direct or indirect ownership reaches a certain percentage of shares in a company. Such a threshold should not exceed a maximum of 25%. Countries may consider combined ownership interests (e.g., shareholders working together).",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.352,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0195",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.9.8",
+     "page": 41,
+     "bbox": [
+      {
+       "x0": 62.2,
+       "x1": 533.5,
+       "top": 70.3,
+       "page": 41,
+       "bottom": 193.4,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "falling under paragraph 4.9.7(a) above, including an individual who is a beneficial owner of a legal person or trust of which the person falling under paragraph 4.9.7(a) is also a beneficial owner; or (b) an individual who is the beneficial owner of a legal person or trust that is set up for the benefit of a person falling under paragraph 4.9.7(a) above. Identification of and EDD measures for non-Hong Kong PEPs",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.053,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0007",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "3.3",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 532.3,
+       "top": 74.0,
+       "page": 2,
+       "bottom": 97.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | The group threshold of 25% or more is set so that one rule meets the United States test (25 percent or more) and is at least as strict as the United Kingdom and Hong Kong tests (more than 25%).",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.428,
+     "extras": []
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "BENEFICIAL_OWNER",
+     "name_en": "Beneficial Owner",
+     "name_zh": "受益所有人",
+     "definition_en": "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     "definition_zh": "最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#3.2"
+    },
+    {
+     "term_id": "OWNERSHIP_THRESHOLD",
+     "name_en": "Beneficial Ownership Threshold",
+     "name_zh": "受益所有权门槛",
+     "definition_en": "The percentage above which an owner is a beneficial owner: 25% or more in the group, lowered to 10% or more for High-rated customers from version 3.2.",
+     "definition_zh": "认定受益所有人的持股比例：集团标准为 25% 或以上；自 3.2 版起，高风险客户降为 10% 或以上。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.2#3.5"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "Group position first: a single threshold of 25% or more applies to all customers today, and it stays in place until 2027-02-01 (Customer Due Diligence Frequently Asked Questions v1.0, clause 2.4) [1].",
+    "United States: the beneficial ownership rule requires collection at the 25 percent ownership threshold regardless of the customer's risk profile, with certain legal entity customers exempted or excluded (FFIEC BSA/AML Examination Manual, Customer Due Diligence Overview, 2018-05-05, p.4) [2].",
+    "United Kingdom: the UK Regulations use more than 25% of shares or voting rights, or otherwise controlling the body corporate; the group's 25% or more is stricter and is the one applied (UK Regional Supplement to Customer Due Diligence v2.0, clause 3.1) [3].",
+    "Hong Kong: the Guideline on Anti-Money Laundering and Counter-Financing of Terrorism v2023-05, para. 4.4.4 focuses on ultimate ownership or control and the controlling mind and management; the current sources do not state a numeric HK threshold, so confirm it with Financial Crime Compliance through a policy query [4].",
+    "Note: from 2027-02-01, the threshold will change to 10% or more for customers rated High under Customer Due Diligence Procedure v3.2, clause 3.3 (pending), which also records the UK and HK tests as more than 25% [S1][1]."
+   ],
+   "summary": "The group applies 25% or more, matching the US 25 percent test and stricter than the UK's more than 25%, with a High-risk drop to 10% pending from 2027-02-01.",
+   "followups": [
+    "How should indirect or combined shareholdings be aggregated at the 25% threshold?",
+    "Which customer types are exempt from beneficial ownership collection in the US?"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "A customer has nominee shareholders. How often must its file be reviewed if it is rated High?": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 6,
+   "steps": {
+    "expanded_query": [],
+    "query_terms": [
+     "customer",
+     "has",
+     "nominee",
+     "shareholders",
+     "often",
+     "file",
+     "reviewed",
+     "rated",
+     "high",
+     "shareholder",
+     "arrangement"
+    ],
+    "by_source": {
+     "keyword": 5,
+     "vector": 5,
+     "graph": 1
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-REV-REC@1.3#0003",
+     "version_id": "INT-REV-REC@1.3",
+     "asset_id": "INT-REV-REC",
+     "title_en": "Customer Records Periodic Review and Record-Keeping Standard",
+     "title_zh": "客户资料定期复审与记录保存标准",
+     "version_number": "1.3",
+     "clause_no": "2.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 528.5,
+       "top": 473.5,
+       "page": 1,
+       "bottom": 496.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Periodic review | Review frequency by customer risk rating: High, every 12 months; Medium, every 24 months; Low, every 36 months.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-07",
+     "score": 0.357,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-EDD-STD@2.1#0011",
+     "version_id": "INT-EDD-STD@2.1",
+     "asset_id": "INT-EDD-STD",
+     "title_en": "High-Risk Customer Enhanced Due Diligence Standard",
+     "title_zh": "高风险客户强化尽调标准",
+     "version_number": "2.1",
+     "clause_no": "3.5",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 525.9,
+       "top": 180.5,
+       "page": 2,
+       "bottom": 203.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. EDD measures | Periodic review: High-rated customers are reviewed at least annually under the Customer Records Periodic Review and Record-Keeping Standard (INT-REV-REC).",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-01-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-27",
+     "score": 0.362,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-FAQ@1.0#0009",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "5.1",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 518.5,
+       "top": 59.0,
+       "page": 2,
+       "bottom": 95.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "5. Reviews | Question: How often must a customer file be reviewed? Answer: Every 12 months for High, 24 months for Medium and 36 months for Low risk customers, and earlier after a trigger event such as a change of ownership (INT-REV-REC).",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.984,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0210",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 33",
+     "page": 60,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 131.2,
+       "page": 60,
+       "bottom": 362.8,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "(6) When assessing whether there is a high risk of money laundering or terrorist financing in a particular situation, and the extent of the measures which should be taken to manage and mitigate that risk, relevant persons must take account of risk factors including, among other things— (a) customer risk factors, including whether— (i)the business relationship is conducted in unusual circumstances; (ii)the customer is resident in a geographical area of high risk (see sub-paragraph (c)); (iii)the customer is a legal person or legal arrangement that is a vehicle for holding personal assets; (iv)the customer is a company that has nominee shareholders or shares in bearer form; (v)the customer is a business that is cash intensive; (vi)the corporate structure of the customer is unusual or excessively complex given the nature of the company's business; [ F193 (vii)the customer is the beneficiary of a life insurance policy; (viii)the customer is a third country national who is applying for residence rights in or citizenship of [ F194 a state ] in exchange for transfers of capital, purchase of a property, government bonds or investment in corporate entities in [ F195 that state ] ; ]",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.066,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "INT-CDD-PRO@3.1#0017",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "6.2",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 501.0,
+       "page": 2,
+       "bottom": 537.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "6. Customer risk rating | A customer is rated High where one or more of the higher-risk factors listed in the High-Risk Customer Enhanced Due Diligence Standard (INT-EDD-STD) is present and is not mitigated. High-rated customers are subject to that Standard in addition to this Procedure.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.064,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0135",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.4.19",
+     "page": 29,
+     "bbox": [
+      {
+       "x0": 56.6,
+       "x1": 538.6,
+       "top": 614.5,
+       "page": 29,
+       "bottom": 756.6,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "4.4.19 For a customer identified to have nominee shareholders in its ownership structure, an AI should obtain satisfactory evidence of the identities of the nominees, and the persons on whose behalf they are acting, as well as the details of arrangements in place, in order to determine who the beneficial owner is. 33 For the avoidance of doubt, paragraphs 4.4.16 to 4.4.18 also apply to bearer share warrants, which refer to negotiable instruments that accord entitlement to ownership in a legal person to the person who possesses the physical bearer share warrant certificate, and any other similar warrants or instruments without traceability. In this regard, the reference to “bearer shares” or “shares” should also be read as “bearer share warrants” or “share warrant” respectively.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.125,
+     "extras": []
+    }
+   ],
+   "notices": [],
+   "terms": [
+    {
+     "term_id": "NOMINEE_SHAREHOLDER",
+     "name_en": "Nominee Shareholder",
+     "name_zh": "代名股东",
+     "definition_en": "A person registered as shareholder on behalf of another person, the nominator, who may be the real owner.",
+     "definition_zh": "代表他人（指定人）登记为股东的人，指定人可能才是真正的所有人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CSN@1.0#3.3"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "A High-rated customer file must be reviewed at least every 12 months (annually): Customer Records Periodic Review and Record-Keeping Standard v1.3, clause 2.2 [1], reinforced by High-Risk Customer Enhanced Due Diligence Standard v2.1, clause 3.5 [2].",
+    "Review must also happen earlier after a trigger event, such as a change of ownership, per Customer Due Diligence Frequently Asked Questions v1.0, clause 5.1 [3].",
+    "For context, the same cycle is 24 months for Medium and 36 months for Low risk customers (Customer Records Periodic Review and Record-Keeping Standard v1.3, clause 2.2) [1].",
+    "Nominee shareholders are a listed customer risk factor under the UK Money Laundering Regulations 2017, reg. 33(6)(a)(iv) [4]; a High rating applies where higher-risk factors are present and unmitigated (Customer Due Diligence Procedure v3.1, clause 6.2) [5].",
+    "In HK, for nominee shareholding the Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions) v2023-05, para. 4.4.19 requires evidence of the nominees' identities, the persons on whose behalf they act, and the arrangement details [6]."
+   ],
+   "summary": "High-rated files are reviewed at least annually, and sooner after a trigger event such as an ownership change.",
+   "followups": [
+    "Which events count as triggers for an earlier review?",
+    "What EDD measures apply to High-rated customers?"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "Who are the beneficial owners of a trust?": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 5,
+   "steps": {
+    "expanded_query": [],
+    "query_terms": [
+     "beneficial",
+     "owners",
+     "trust",
+     "owner",
+     "express"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "EXT-FATF-BO-LA@2024-03#0199",
+     "version_id": "EXT-FATF-BO-LA@2024-03",
+     "asset_id": "EXT-FATF-BO-LA",
+     "title_en": "Guidance on Beneficial Ownership and Transparency of Legal Arrangements",
+     "title_zh": null,
+     "version_number": "2024-03",
+     "clause_no": null,
+     "page": 31,
+     "bbox": [
+      {
+       "x0": 116.2,
+       "x1": 496.2,
+       "top": 687.9,
+       "page": 31,
+       "bottom": 750.6,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "a) Does the person identified as the beneficial owner meet the definition of a beneficial owner of the trust or the similar legal arrangement? i.e., is the person identified as beneficial owner the settlor/trustee/protector/beneficiary or object of a power of the trust/similar legal arrangement?",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2024-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.918,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-UK-SUP@2.0#0006",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 513.8,
+       "top": 646.5,
+       "page": 1,
+       "bottom": 683.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | For a trust, the beneficial owners are the settlor, the trustees, the beneficiaries or, where they are not yet determined, the class of persons in whose main interest the trust is set up, and any individual who has control over the trust.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 1.0,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0036",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 6",
+     "page": 11,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 330.8,
+       "page": 11,
+       "bottom": 593.3,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "6. —(1) In these Regulations, “beneficial owner”, in relation to a trust, means each of the following— (a) the settlor; (b) the trustees; (c) the beneficiaries; (d) where the individuals (or some of the individuals) benefiting from the trust have not been determined, the class of persons in whose main interest the trust is set up, or operates; (e) any individual who has control over the trust. (2) In paragraph (1)(e), “control” means a power (whether exercisable alone, jointly with another person or with the consent of another person) under the trust instrument or by law to— (a) dispose of, advance, lend, invest, pay or apply trust property; (b) vary or terminate the trust; (c) add or remove a person as a beneficiary or to or from a class of beneficiaries; (d) appoint or remove trustees or give another individual control over the trust; (e) direct, withhold consent to or veto the exercise of a power mentioned in sub-paragraphs (a) to (d). (3) In these Regulations, “beneficial owner”, in relation to a foundation or other legal arrangement similar to a trust, means those individuals who hold equivalent or similar positions to those set out",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.991,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0126",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.4.10",
+     "page": 28,
+     "bbox": [
+      {
+       "x0": 62.2,
+       "x1": 533.2,
+       "top": 195.8,
+       "page": 28,
+       "bottom": 332.2,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "s.1, Sch. 2 4.4.10 The AMLO defines the beneficial owner, in relation to a trust as: (a) a beneficiary or a class of beneficiaries of the trust entitled to a vested interest in the trust property, whether the interest is in possession or in remainder or reversion and whether it is defeasible or not; (b) the settlor of the trust; (c) the trustee of the trust; (d) a protector or enforcer of the trust; or (e) an individual who has ultimate control over the trust.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.996,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-US-FFIEC-BO@2018-05-05#0009",
+     "version_id": "EXT-US-FFIEC-BO@2018-05-05",
+     "asset_id": "EXT-US-FFIEC-BO",
+     "title_en": "FFIEC BSA/AML Examination Manual: Beneficial Ownership Requirements for Legal Entity Customers, Overview",
+     "title_zh": null,
+     "version_number": "2018-05-05",
+     "clause_no": null,
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 539.4,
+       "top": 152.6,
+       "page": 2,
+       "bottom": 261.3,
+       "page_h": 792.0,
+       "page_w": 612.0
+      }
+     ],
+     "text": "Under the ownership prong, a beneficial owner is each individual, if any , who, directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, owns 25 percent or more of the equity interests of a legal entity customer. 4 If a trust owns directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, 25 percent or more of the equity interests of a legal entity customer, the beneficial owner is the trustee. 5 Identification of a beneficial owner under the ownership prong is not required if no individual owns 25 percent or more of a legal entity customer. Therefore, all legal entity customers will have a total of between one and five beneficial owner(s) – one individual under",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2018-05-05",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Federal Financial Institutions Examination Council (FFIEC)",
+     "last_review_date": null,
+     "score": 0.974,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "INT-UK-SUP@2.0#0005",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.0,
+       "top": 587.0,
+       "page": 1,
+       "bottom": 623.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | Under the UK Regulations a beneficial owner of a body corporate is an individual who owns or controls more than 25% of the shares or voting rights, or who otherwise controls it. The group threshold of 25% or more in INT-CDD-PRO is stricter and is applied.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 0.952,
+     "extras": []
+    }
+   ],
+   "notices": [],
+   "terms": [
+    {
+     "term_id": "BENEFICIAL_OWNER",
+     "name_en": "Beneficial Owner",
+     "name_zh": "受益所有人",
+     "definition_en": "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     "definition_zh": "最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#3.2"
+    },
+    {
+     "term_id": "TRUST",
+     "name_en": "Trust",
+     "name_zh": "信托",
+     "definition_en": "A legal arrangement in which a trustee holds assets for beneficiaries under terms set by a settlor.",
+     "definition_zh": "受托人按照委托人设定的条款为受益人持有资产的法律安排。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-BO-MAN@2.0#5.1"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "Group-wide, the beneficial owners of a trust or similar legal arrangement are the settlor, trustee, protector, beneficiary, or object of a power, per Guidance on Beneficial Ownership and Transparency of Legal Arrangements v2024-03, page 31 [1].",
+    "UK: the United Kingdom Regional Supplement to Customer Due Diligence v2.0, clause 3.2 names the settlor, the trustees, the beneficiaries (or the class of persons in whose main interest the trust is set up where not yet determined), and any individual with control over the trust [2].",
+    "That UK position rests on the Money Laundering Regulations 2017, reg. 6, where \"control\" covers powers to apply trust property, vary or terminate the trust, add or remove beneficiaries or trustees, or veto such powers [3].",
+    "HK: the Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions) v2023-05, para. 4.4.10 adds beneficiaries or a class with a vested interest, the settlor, trustee, a protector or enforcer, and any individual with ultimate control [4].",
+    "US: under the FFIEC BSA/AML Examination Manual, Beneficial Ownership Requirements for Legal Entity Customers (2018-05-05, page 2), where a trust owns 25% or more of a legal entity customer's equity, the beneficial owner is the trustee [5]."
+   ],
+   "summary": "Trust beneficial owners are the settlor, trustees, beneficiaries (or class), protectors/enforcers and anyone controlling the trust, with regional variations in the UK, HK and US.",
+   "followups": [
+    "How is \"control\" over a trust evidenced in practice?",
+    "What documents are needed to verify trustees and settlors?"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "Can we still onboard customers by video call under the remote onboarding measures?": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 4,
+   "steps": {
+    "expanded_query": [],
+    "query_terms": [
+     "still",
+     "onboard",
+     "customers",
+     "video",
+     "call",
+     "remote",
+     "onboarding",
+     "measures",
+     "customer",
+     "physically",
+     "present",
+     "non-face-to-face"
+    ],
+    "by_source": {
+     "keyword": 5,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-FAQ@1.0#0008",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "4.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.9,
+       "top": 706.5,
+       "page": 1,
+       "bottom": 743.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Remote customers | Question: The customer cannot attend a branch. Can we still open the account? Answer: Yes, if the customer is not otherwise High risk. Apply at least one of the additional measures in section 7 of the Procedure. The former Temporary Remote Onboarding Measures (INT-REMOTE) no longer apply.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.846,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-CDD-PRO@3.1#0020",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "7.2",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 516.3,
+       "top": 702.5,
+       "page": 2,
+       "bottom": 725.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "7. Customers not physically present | These measures replace the Temporary Remote Onboarding Measures (INT-REMOTE), which expire on 2026-04-30.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.384,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-CDD-PRO@3.1#0018",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "6.3",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 524.8,
+       "top": 545.5,
+       "page": 2,
+       "bottom": 568.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "6. Customer risk rating | The extent of CDD measures is determined using a risk-based approach; every measure in section 4 is still applied to every customer.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.002,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0226",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.10.1",
+     "page": 46,
+     "bbox": [
+      {
+       "x0": 62.2,
+       "x1": 533.4,
+       "top": 278.6,
+       "page": 46,
+       "bottom": 539.2,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "s.9(1), Sch. 2 4.10.1 The AMLO permits AIs to establish business relationships through various channels, both face-to-face (e.g. branch) and non-face-to- face (e.g. internet). However, an AI should take additional measures to mitigate the risk (e.g. impersonation risk) associated with customers not physically present for identification purposes. Except for the situation specified in paragraph 4.10.2, if a customer has not been physically present for identification purposes, the AI should carry out at least one of the following additional measures to mitigate the risks posed: (a) further verifying the customer’s identity on the basis of documents, data or information referred to in section 2(1)(a) of Schedule 2 but not previously used for the purposes of verification of the customer’s identity under that section; (b) taking supplementary measures to verify information relating to the customer that has been obtained by the AI; or (c) ensuring that the payment or, if there is more than one payment, the first payment made in relation to the customer’s account is carried out through an account opened in the",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.001,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0232",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.10.5",
+     "page": 47,
+     "bbox": [
+      {
+       "x0": 157.2,
+       "x1": 533.4,
+       "top": 307.2,
+       "page": 47,
+       "bottom": 526.2,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "4.10.5 While the requirements to undertake additional measures generally apply to a customer that is a natural person, increased risk may arise if a customer that is not a natural person establishes a business relationship with an AI through a non-face-to-face channel, for example when the natural person acting on behalf of the customer to establish the business relationship is not physically present for identification purposes. In such a case, the AI should mitigate the increased risk (e.g. applying additional due diligence measures set out in paragraph 4.10.1 to such natural person, except where the AI has verified the identity of the natural person on the basis of data or information provided by a digital identification system (see paragraph 4.3.1)). In addition, where an AI is provided with copies of documents for identifying and verifying a legal person customer’s identity, an AI should also mitigate any increased risk (e.g. applying additional due diligence measures set out in paragraph 4.10.1).",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.001,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0246",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 38",
+     "page": 70,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 131.1,
+       "page": 70,
+       "bottom": 342.8,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "(b) in the case of remote payment transactions, the amount redeemed exceeds [ F217 £50 ] per transaction. ] (3) The issuer of the relevant payment instrument must carry out sufficient monitoring of its business relationship with the users of electronic money and of transactions made using the relevant payment instrument to enable it to detect any unusual or suspicious transactions. (4) A relevant person is not prevented from applying simplified customer due diligence measures in relation to electronic money because the conditions set out in paragraph (1) are not satisfied, provided that such measures are permitted under regulation 37. [ F218 (4A) Credit institutions and financial institutions, acting as acquirers for payment using an anonymous prepaid card issued in a third country, shall only accept payment where— (a) the anonymous prepaid card is subject to requirements in national legislation having an equivalent effect to those laid down in this regulation; and (b) the anonymous prepaid card satisfies those requirements. ] [ F219 (5) For the purposes of this regulation— (a) “acquirer” means a payment service provider contracting with a payee to accept and",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.002,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0022",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "7.2",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 521.6,
+       "top": 233.5,
+       "page": 3,
+       "bottom": 256.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "7. Customers not physically present | These measures replace the Temporary Remote Onboarding Measures (INT-REMOTE), which expired on 2026-04-30.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.415,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-REMOTE@1.0#0001",
+     "version_id": "INT-REMOTE@1.0",
+     "asset_id": "INT-REMOTE",
+     "title_en": "Temporary Remote Onboarding Measures",
+     "title_zh": "临时远程开户措施",
+     "version_number": "1.0",
+     "clause_no": "1.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 323.0,
+       "page": 1,
+       "bottom": 373.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "1. Purpose and duration | These Measures allow corporate customers to be onboarded without a branch visit while the Bank's digital onboarding process is being built. They apply from 2024-10-01 to 2026-04-30 inclusive, unless Financial Crime Compliance withdraws them earlier. Permanent requirements for customers not physically present will be added to the Customer Due Diligence Procedure (INT-CDD-PRO) before these Measures expire.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EXPIRED",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2024-10-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2024-09-13",
+     "score": 0.064,
+     "extras": []
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "NON_FACE_TO_FACE",
+     "name_en": "Customer Not Physically Present",
+     "name_zh": "非面对面客户",
+     "definition_en": "A customer identified without being physically present; at least one additional measure is applied to mitigate impersonation risk.",
+     "definition_zh": "未亲临现场完成身份识别的客户；须至少采取一项额外措施以降低冒名风险。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#7.1"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "Yes — a customer who cannot attend a branch can still be onboarded if not otherwise High risk, provided at least one additional measure in section 7 of the Procedure is applied; the Temporary Remote Onboarding Measures expired on 2026-04-30 and no longer apply [1][S2].",
+    "The permanent requirements now sit in Customer Due Diligence Procedure v3.1, clause 7.2, which replaces those temporary measures [2]; the extent of CDD is risk-based, but every measure in section 4 still applies to every customer (clause 6.3) [3].",
+    "In HK, at least one additional measure is required where the customer was not physically present for identification (AML Guideline para. 4.10.1), and the same risk mitigation applies to non-natural-person customers onboarded through a non-face-to-face channel or on copied documents (para. 4.10.5) [4][5].",
+    "Whether a video call specifically qualifies as an acceptable identification channel is not covered by the current sources; you can confirm it with Financial Crime Compliance through a policy query.",
+    "Note: from 2027-02-01, Customer Due Diligence Procedure v3.2, clause 7.2 will state that the temporary measures expired on 2026-04-30 (pending) [S1]."
+   ],
+   "summary": "Remote onboarding is still possible, but under the permanent non-face-to-face rules in the CDD Procedure, not the expired temporary measures.",
+   "followups": [
+    "Which additional measures in section 7 are acceptable for a remote individual customer?",
+    "How do the HK additional-measure options differ for corporate customers?"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "reason": null,
+   "closing": false
+  }
+ },
+ "zh": {
+  "法人客户的受益所有人是指谁？": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 6,
+   "steps": {
+    "expanded_query": [
+     "Who is the beneficial owner of a corporate client in banking compliance?"
+    ],
+    "query_terms": [
+     "beneficial",
+     "owner",
+     "legal",
+     "entity",
+     "customer",
+     "person",
+     "body",
+     "corporate",
+     "client",
+     "banking",
+     "compliance",
+     "due"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-CDD-PRO@3.1#0006",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "3.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.9,
+       "top": 568.5,
+       "page": 1,
+       "bottom": 632.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | Beneficial owner: the natural person or persons who ultimately own or control a customer, or on whose behalf a transaction is conducted. For legal entity customers the Bank identifies (a) every individual who owns or controls, directly or indirectly, 25% or more of the shares, voting rights or equity interests, and (b) at least one individual who exercises control over the management of the customer. The detailed method is set out in the Beneficial Ownership Verification Manual (INT-BO-MAN).",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.997,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "EXT-FATF-REC@2026-06#0738",
+     "version_id": "EXT-FATF-REC@2026-06",
+     "asset_id": "EXT-FATF-REC",
+     "title_en": "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation: The FATF Recommendations",
+     "title_zh": null,
+     "version_number": "2026-06",
+     "clause_no": null,
+     "page": 127,
+     "bbox": [
+      {
+       "x0": 62.4,
+       "x1": 551.5,
+       "top": 95.1,
+       "page": 127,
+       "bottom": 800.9,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "126  2012-2026 Terms Definitions Beneficial owner In the context of legal persons , beneficial owner refers to the natural person(s) who ultimately owns or controls a customer and/or the natural person on whose behalf a transaction is being conducted. It also includes those natural persons who exercise ultimate effective control over a legal person. Only a natural person can be an ultimate beneficial owner, and more than one natural person can be the ultimate beneficial owner of a given legal person.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2026-06-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.996,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "EXT-FATF-BO-LP@2023-03#0088",
+     "version_id": "EXT-FATF-BO-LP@2023-03",
+     "asset_id": "EXT-FATF-BO-LP",
+     "title_en": "Guidance on Beneficial Ownership of Legal Persons",
+     "title_zh": null,
+     "version_number": "2023-03",
+     "clause_no": null,
+     "page": 17,
+     "bbox": [
+      {
+       "x0": 129.9,
+       "x1": 465.5,
+       "top": 194.5,
+       "page": 17,
+       "bottom": 301.8,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "Box 2. Definition of “ beneficial owner ” Beneficial owner refers to the natural person(s) who ultimately 70 owns or controls a customer 71 and/or the natural person on whose behalf a transaction is being conducted. It also includes those natural persons who exercise ultimate effective control over a legal person or arrangement. Only a natural person can be an ultimate beneficial owner, and more than one natural person can be the ultimate beneficial owner of a given legal person or arrangement. 72",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.994,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "INT-UK-SUP@2.0#0005",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.0,
+       "top": 587.0,
+       "page": 1,
+       "bottom": 623.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | Under the UK Regulations a beneficial owner of a body corporate is an individual who owns or controls more than 25% of the shares or voting rights, or who otherwise controls it. The group threshold of 25% or more in INT-CDD-PRO is stricter and is applied.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 0.997,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0163",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 28",
+     "page": 47,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 131.2,
+       "page": 47,
+       "bottom": 355.4,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "(4) Subject to paragraph (5), where the customer is beneficially owned by another person, the relevant person must— (a) identify the beneficial owner; (b) take reasonable measures to verify the identity of the beneficial owner so that the relevant person is satisfied that it knows who the beneficial owner is; and (c) if the beneficial owner is a legal person, trust, company, foundation or similar legal arrangement take reasonable measures to understand the ownership and control structure of that legal person, trust, company, foundation or similar legal arrangement. (5) Paragraphs (3)(b) [ F152 , (3A) ] and (4) do not apply where the customer is a company which is listed on a regulated market. (6) If the customer is a body corporate, and paragraph (7) applies, the relevant person may treat the senior person in that body corporate responsible for managing it as its beneficial owner. (7) This paragraph applies if (and only if) the relevant person has exhausted all possible means of identifying the beneficial owner of the body corporate and— (a) has not succeeded in doing so, or (b) is not satisfied that the individual identified is in fact the beneficial owner.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.992,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "EXT-US-FFIEC-BO@2018-05-05#0009",
+     "version_id": "EXT-US-FFIEC-BO@2018-05-05",
+     "asset_id": "EXT-US-FFIEC-BO",
+     "title_en": "FFIEC BSA/AML Examination Manual: Beneficial Ownership Requirements for Legal Entity Customers, Overview",
+     "title_zh": null,
+     "version_number": "2018-05-05",
+     "clause_no": null,
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 539.4,
+       "top": 152.6,
+       "page": 2,
+       "bottom": 261.3,
+       "page_h": 792.0,
+       "page_w": 612.0
+      }
+     ],
+     "text": "Under the ownership prong, a beneficial owner is each individual, if any , who, directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, owns 25 percent or more of the equity interests of a legal entity customer. 4 If a trust owns directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, 25 percent or more of the equity interests of a legal entity customer, the beneficial owner is the trustee. 5 Identification of a beneficial owner under the ownership prong is not required if no individual owns 25 percent or more of a legal entity customer. Therefore, all legal entity customers will have a total of between one and five beneficial owner(s) – one individual under",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2018-05-05",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Federal Financial Institutions Examination Council (FFIEC)",
+     "last_review_date": null,
+     "score": 0.994,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0015",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "4.6",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 531.8,
+       "top": 505.5,
+       "page": 2,
+       "bottom": 555.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Core CDD measures | For legal persons, trusts and similar arrangements, take reasonable measures to understand and document the ownership and control structure, including every intermediate layer between the customer and its beneficial owners. Structures with three or more layers, or involving trusts, nominee shareholders or bearer shares, are escalated to Financial Crime Compliance for advice before approval.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.967,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-CDD-PRO@3.2#0023",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "8.1",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 532.7,
+       "top": 288.5,
+       "page": 3,
+       "bottom": 325.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "8. Ongoing due diligence and updates | Customer records are reviewed on the cycle set by risk rating in INT-REV-REC and whenever a trigger event occurs, such as a change of ownership or control, a material change in activity, a possible match in sanctions or adverse media screening, or a doubt about information held.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.965,
+     "extras": []
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "BENEFICIAL_OWNER",
+     "name_en": "Beneficial Owner",
+     "name_zh": "受益所有人",
+     "definition_en": "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     "definition_zh": "最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#3.2"
+    },
+    {
+     "term_id": "LEGAL_ENTITY_CUSTOMER",
+     "name_en": "Legal Entity Customer",
+     "name_zh": "法人客户",
+     "definition_en": "A corporation, limited liability company or other entity created by filing a public document with a Secretary of State or similar office, a general partnership, or a similar foreign entity that opens an account, subject to listed exclusions.",
+     "definition_zh": "通过向州务卿或类似机构提交公开文件设立的公司、有限责任公司或其他实体、普通合伙，以及在境外设立并开户的类似实体，列明的豁免情形除外。",
+     "region": [
+      "US"
+     ],
+     "source_clause": "EXT-US-CFR-1010-230#(e)"
+    },
+    {
+     "term_id": "LEGAL_PERSON",
+     "name_en": "Legal Person",
+     "name_zh": "法人",
+     "definition_en": "An entity other than a natural person that can establish a relationship with a bank, such as a company or partnership.",
+     "definition_zh": "能与银行建立业务关系的非自然人实体，如公司或合伙企业。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-UK-SUP@2.0#2.1"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "法人客户的受益所有人是最终拥有或控制客户的自然人：须识别直接或间接持有25%及以上股份、表决权或权益的每一位个人，并至少识别一名对客户管理行使控制的个人[1]。",
+    "受益所有人只能是自然人，且可以有多名；FATF定义还涵盖对法人行使最终有效控制的自然人，具体核实方法见《受益所有权核实手册》[2][3][1]。",
+    "英国地区：当地法规界定为持有或控制“超过25%”股份或表决权，或以其他方式控制法人；集团“25%及以上”门槛更严格，按集团口径执行[4][5]。",
+    "美国地区：所有权口径为直接或间接持有25%及以上权益的个人；若信托持股达25%及以上，以受托人为受益所有人；无个人达到25%时，所有权口径下无需识别[6]。",
+    "注意：自 2027-02-01 起，对法人、信托及类似安排须理解并记录客户至受益所有人之间的每一层股权与控制结构，三层及以上或涉及信托、代持股东、无记名股票的须先提交金融犯罪合规咨询再审批（待生效）[S1]。"
+   ],
+   "summary": "受益所有人是最终拥有或控制法人客户的自然人，集团按25%及以上持股加至少一名管理控制人识别。",
+   "followups": [
+    "无个人持股达25%时如何识别受益所有人？",
+    "多层股权结构的核实方法有哪些要求？"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "客户尽调程序 3.1 版和 3.2 版有哪些变化？": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 4,
+   "steps": {
+    "expanded_query": [
+     ""
+    ],
+    "query_terms": [],
+    "by_source": {
+     "keyword": 0,
+     "vector": 5,
+     "graph": 0
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-FAQ@1.0#0005",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "2.4",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 535.9,
+       "top": 538.5,
+       "page": 1,
+       "bottom": 561.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Beneficial owners | Question: Will the threshold change? Answer: Yes. From 2027-02-01, version 3.2 of the Procedure lowers the threshold to 10% or more for customers rated High. Until then the 25% threshold applies to all customers.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.689,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-CDD-PRO@3.1#0021",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "8.1",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 536.1,
+       "top": 757.5,
+       "page": 2,
+       "bottom": 780.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "8. Ongoing due diligence and updates | Customer records are reviewed on the cycle set by risk rating in INT-REV-REC and whenever a trigger event occurs, such as a change of ownership or control, a material change in activity, or a doubt about information",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.004,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-HK-SCR@1.1#0007",
+     "version_id": "INT-HK-SCR@1.1",
+     "asset_id": "INT-HK-SCR",
+     "title_en": "Sanctions Screening Supplement (Hong Kong)",
+     "title_zh": "制裁筛查补充规定（中国香港）",
+     "version_number": "1.1",
+     "clause_no": "3.4",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 519.1,
+       "top": 644.5,
+       "page": 1,
+       "bottom": 667.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. When screening takes place | Connected parties: screening under clauses 3.1 and 3.2 extends, on a risk-based approach, to connected parties of the customer such as directors and authorised signatories.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-08-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-06-29",
+     "score": 0.366,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0698",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 29",
+     "page": 208,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.1,
+       "top": 703.4,
+       "page": 208,
+       "bottom": 761.9,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "has been approved by the appropriate supervisory authority. Part 3 (customer due diligence) makes provision for customer due diligence measures. Regulations 27 to 32 identify what customer due diligence measures must be undertaken by relevant persons, and when those measures must be undertaken. Regulations 33 to 36 identify when enhanced customer due diligence measures must be applied by the relevant person in addition to the general",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.02,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "INT-CDD-PRO@3.1#0001",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "1.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 523.9,
+       "top": 323.0,
+       "page": 1,
+       "bottom": 373.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "1. Purpose | This Procedure sets out the minimum customer due diligence (CDD) steps that the Bank applies to every customer, in line with the Financial Crime Compliance Policy (INT-FCC-POL). It translates the Policy's risk-based approach into steps that relationship managers and the operations CDD centre can follow and evidence.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.012,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "INT-HK-SCR@1.1#0001",
+     "version_id": "INT-HK-SCR@1.1",
+     "asset_id": "INT-HK-SCR",
+     "title_en": "Sanctions Screening Supplement (Hong Kong)",
+     "title_zh": "制裁筛查补充规定（中国香港）",
+     "version_number": "1.1",
+     "clause_no": "1.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 536.7,
+       "top": 323.0,
+       "page": 1,
+       "bottom": 359.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "1. Purpose and scope | This Supplement sets the screening requirements for business booked in the Bank's Hong Kong operations. It applies to every customer regardless of risk rating, in addition to the Customer Due Diligence Procedure (INT-CDD-PRO).",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-08-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-06-29",
+     "score": 0.003,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0022",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "7.2",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 521.6,
+       "top": 233.5,
+       "page": 3,
+       "bottom": 256.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "7. Customers not physically present | These measures replace the Temporary Remote Onboarding Measures (INT-REMOTE), which expired on 2026-04-30.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.002,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-CDD-PRO@3.2#0009",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "3.5",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 149.5,
+       "page": 2,
+       "bottom": 172.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | For customers rated High under section 6, the Bank lowers the threshold in clause 3.2(a) to 10% or more, as a risk-based measure that goes beyond the minimum regional definitions.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.0,
+     "extras": []
+    },
+    {
+     "ref": "S3",
+     "chunk_id": "INT-CDD-PRO@3.2#0015",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "4.6",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 531.8,
+       "top": 505.5,
+       "page": 2,
+       "bottom": 555.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Core CDD measures | For legal persons, trusts and similar arrangements, take reasonable measures to understand and document the ownership and control structure, including every intermediate layer between the customer and its beneficial owners. Structures with three or more layers, or involving trusts, nominee shareholders or bearer shares, are escalated to Financial Crime Compliance for advice before approval.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.0,
+     "extras": []
+    },
+    {
+     "ref": "S4",
+     "chunk_id": "INT-CDD-PRO@3.2#0023",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "8.1",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 532.7,
+       "top": 288.5,
+       "page": 3,
+       "bottom": 325.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "8. Ongoing due diligence and updates | Customer records are reviewed on the cycle set by risk rating in INT-REV-REC and whenever a trigger event occurs, such as a change of ownership or control, a material change in activity, a possible match in sanctions or adverse media screening, or a doubt about information held.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.0,
+     "extras": []
+    }
+   ],
+   "terms": [],
+   "catalogue": [
+    {
+     "ref": "C1",
+     "line": "INT-CDD-PRO v3.1 | Customer Due Diligence Procedure | PROCEDURE, MANDATORY, source INTERNAL | status EFFECTIVE | effective 2026-04-01, next review 2027-04-01 | region ALL | domain CDD | classification GENERAL | owner RC_FCC, steward RC_KM | parent INT-FCC-POL | based on: EXT-FATF-REC Recommendation 10 (clauses 2.1, 2.2, 5.1, 6.3); EXT-US-CFR-1010-230 (d)(1) (clauses 3.2); EXT-UK-MLR-2017 reg. 5(1)(b) (clauses 3.2); EXT-HK-HKMA-AML para. 4.4.6 (clauses 3.2); EXT-FATF-REC Recommendation 10(a) (clauses 4.1); EXT-UK-MLR-2017 reg. 28(2)(a) (clauses 4.1); EXT-UK-MLR-2017 reg. 28(3) (clauses 4.2); EXT-FATF-REC Recommendation 10(b) (clauses 4.3); EXT-FATF-REC Recommendation 10(c) (clauses 4.4); EXT-US-FFIEC-CDD CDD Overview (clauses 4.4); EXT-FATF-REC Recommendation 10(d) (clauses 4.5); EXT-HK-HKMA-AML para. 4.10.1 (clauses 7.1); EXT-UK-MLR-2017 reg. 33(6)(b)(iii) (clauses 7.1); EXT-UK-MLR-2017 reg. 31(1)(c) (clauses 9.1)"
+    },
+    {
+     "ref": "C2",
+     "line": "INT-CDD-PRO v3.2 | Customer Due Diligence Procedure | PROCEDURE, MANDATORY, source INTERNAL | status PENDING_EFFECTIVE | effective 2027-02-01, next review 2028-02-01 | region ALL | domain CDD | classification GENERAL | owner RC_FCC, steward RC_KM | parent INT-FCC-POL | based on: EXT-FATF-REC Recommendation 10 (clauses 2.1, 2.2, 3.5, 5.1, 6.3); EXT-US-CFR-1010-230 (d)(1) (clauses 3.2); EXT-UK-MLR-2017 reg. 5(1)(b) (clauses 3.2); EXT-HK-HKMA-AML para. 4.4.6 (clauses 3.2); EXT-FATF-REC Recommendation 10(a) (clauses 4.1); EXT-UK-MLR-2017 reg. 28(2)(a) (clauses 4.1); EXT-UK-MLR-2017 reg. 28(3) (clauses 4.2); EXT-FATF-REC Recommendation 10(b) (clauses 4.3, 4.6); EXT-FATF-REC Recommendation 10(c) (clauses 4.4); EXT-US-FFIEC-CDD CDD Overview (clauses 4.4); EXT-FATF-REC Recommendation 10(d) (clauses 4.5); EXT-UK-MLR-2017 reg. 28(3A) (clauses 4.6); EXT-HK-HKMA-AML para. 4.10.1 (clauses 7.1); EXT-UK-MLR-2017 reg. 33(6)(b)(iii) (clauses 7.1); EXT-UK-MLR-2017 reg. 31(1)(c) (clauses 9.1)"
+    },
+    {
+     "ref": "C3",
+     "line": "INT-REMOTE v1.0 | Temporary Remote Onboarding Measures | PROCEDURE, MANDATORY, source INTERNAL | status EXPIRED | effective 2024-10-01, expiry 2026-04-30 | region ALL | domain CDD | classification GENERAL | owner RC_FCC, steward RC_KM | parent INT-CDD-PRO | based on: EXT-HK-HKMA-AML para. 4.10.1 (clauses 4.1); EXT-UK-MLR-2017 reg. 33(6)(b)(iii) (clauses 4.1)"
+    }
+   ],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "现行为《客户尽职调查程序》v3.1（2026-04-01 生效）；v3.2 待 2027-02-01 生效，变化集中在受益所有人门槛、架构穿透、持续尽调触发与非面对面开户 [C1][C2]。",
+    "受益所有人门槛：现行对所有客户适用 25%；v3.2 第 3.5 条对高风险客户降至 10% 及以上 [1][S2]。",
+    "v3.2 第 4.6 条新增：须了解并记录每一中间层级；三层及以上或含信托、代持股东、无记名股份的架构，审批前报金融犯罪合规咨询 [S3]。",
+    "持续尽调触发：v3.1 第 8.1 条为股权或控制权变更、活动重大变化、信息存疑；v3.2 第 8.1 条增列制裁或负面媒体筛查疑似匹配 [2][S4]。",
+    "注意：自 2027-02-01 起，非面对面客户措施将由 v3.2 第 7.2 条承接，取代已于 2026-04-30 到期的《临时远程开户措施》（待生效）[S1][C3]。"
+   ],
+   "summary": "v3.2 尚未生效，2027-02-01 起在门槛、架构穿透、复核触发和远程开户四方面收紧，在此之前仍按 v3.1 执行。",
+   "followups": [
+    "高风险客户 10% 门槛如何与现行 25% 并行准备？",
+    "多层架构报金融犯罪合规咨询需要哪些材料？"
+   ],
+   "cited": [
+    1,
+    2
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "比较美国、英国、香港的受益所有人持股门槛。": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 4,
+   "steps": {
+    "expanded_query": [
+     "compare beneficial ownership shareholding thresholds United States United Kingdom Hong Kong banking compliance"
+    ],
+    "query_terms": [
+     "beneficial",
+     "owner",
+     "compare",
+     "ownership",
+     "shareholding",
+     "thresholds",
+     "united",
+     "states",
+     "kingdom",
+     "hong",
+     "kong",
+     "banking"
+    ],
+    "by_source": {
+     "keyword": 5,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-UK-SUP@2.0#0005",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.0,
+       "top": 587.0,
+       "page": 1,
+       "bottom": 623.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | Under the UK Regulations a beneficial owner of a body corporate is an individual who owns or controls more than 25% of the shares or voting rights, or who otherwise controls it. The group threshold of 25% or more in INT-CDD-PRO is stricter and is applied.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 0.964,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "EXT-US-FFIEC-CDD@2018-05-05#0019",
+     "version_id": "EXT-US-FFIEC-CDD@2018-05-05",
+     "asset_id": "EXT-US-FFIEC-CDD",
+     "title_en": "FFIEC BSA/AML Examination Manual: Customer Due Diligence, Overview",
+     "title_zh": null,
+     "version_number": "2018-05-05",
+     "clause_no": null,
+     "page": 4,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 540.2,
+       "top": 73.6,
+       "page": 4,
+       "bottom": 754.6,
+       "page_h": 792.0,
+       "page_w": 612.0
+      }
+     ],
+     "text": "FFIEC BSA/AML Examination Manual 4 05/05/2018 requirements specified in the beneficial ownership rule. The beneficial ownership rule requires the bank to collect beneficial ownership information at the 25 percent ownership threshold regardless of the customer’s risk profile. In addition, the beneficial ownership rule does not require the bank to collect information regarding ownership or control for certain customers that are exempted or not included in the definition of legal entity customer, such as certain trusts, or certain other legal entity customers. 4",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2018-05-05",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Federal Financial Institutions Examination Council (FFIEC)",
+     "last_review_date": null,
+     "score": 0.837,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-EDD-STD@2.1#0009",
+     "version_id": "INT-EDD-STD@2.1",
+     "asset_id": "INT-EDD-STD",
+     "title_en": "High-Risk Customer Enhanced Due Diligence Standard",
+     "title_zh": "高风险客户强化尽调标准",
+     "version_number": "2.1",
+     "clause_no": "3.3",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 507.9,
+       "top": 103.5,
+       "page": 2,
+       "bottom": 126.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. EDD measures | Ownership: apply the lower beneficial ownership threshold once it is in force under INT-CDD-PRO, and escalate complex structures to Financial Crime Compliance.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-01-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-27",
+     "score": 0.804,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-FATF-BO-LP@2023-03#0097",
+     "version_id": "EXT-FATF-BO-LP@2023-03",
+     "asset_id": "EXT-FATF-BO-LP",
+     "title_en": "Guidance on Beneficial Ownership of Legal Persons",
+     "title_zh": null,
+     "version_number": "2023-03",
+     "clause_no": null,
+     "page": 18,
+     "bbox": [
+      {
+       "x0": 65.2,
+       "x1": 496.2,
+       "top": 452.4,
+       "page": 18,
+       "bottom": 541.2,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "Beneficial ownership through ownership interests 37. Countries may use an ownership threshold to determine beneficial ownership based on ownership interests, e.g., any natural persons whose direct or indirect ownership reaches a certain percentage of shares in a company. Such a threshold should not exceed a maximum of 25%. Countries may consider combined ownership interests (e.g., shareholders working together).",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.921,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-FATF-BO-LP@2023-03#0117",
+     "version_id": "EXT-FATF-BO-LP@2023-03",
+     "asset_id": "EXT-FATF-BO-LP",
+     "title_en": "Guidance on Beneficial Ownership of Legal Persons",
+     "title_zh": null,
+     "version_number": "2023-03",
+     "clause_no": null,
+     "page": 21,
+     "bbox": [
+      {
+       "x0": 65.2,
+       "x1": 496.2,
+       "top": 286.8,
+       "page": 21,
+       "bottom": 427.8,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "Beneficial ownership in respect of different types of legal persons • Companies without shares : Beneficial owners of companies that do not issue shares will not be captured by any ownership threshold expressed in share ownership. This includes for example non-stock companies in the United States, or companies limited by guarantee in Britain. These types of companies are commonly used by not-for-profit entities, but they can also be used by for- profit entities. Furthermore, companies may be able to switch from stock to non-stock, or vice versa. In some cases, companies without shares have been marketed by TCSPs as a means to defeat beneficial ownership disclosure and tax rules applicable to a foreign company that is either directly or indirectly",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.883,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "EXT-FATF-BO-LP@2023-03#0173",
+     "version_id": "EXT-FATF-BO-LP@2023-03",
+     "asset_id": "EXT-FATF-BO-LP",
+     "title_en": "Guidance on Beneficial Ownership of Legal Persons",
+     "title_zh": null,
+     "version_number": "2023-03",
+     "clause_no": null,
+     "page": 30,
+     "bbox": [
+      {
+       "x0": 65.2,
+       "x1": 496.2,
+       "top": 232.4,
+       "page": 30,
+       "bottom": 352.7,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "c) To co-operate with financial institutions/DNFBPs to provide adequate, accurate and up-to-date information on the com pany’s beneficial ownership information. 77. As a starting point, countries should require companies to maintain a list of their shareholders or members 48 , that competent authorities can access upon request. However, this alone will not be sufficient, as shareholder registers contain information on legal ownership but not necessarily on beneficial ownership (see section 4 on beneficial ownership information). Countries should consider the following in implementing this approach:",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-03-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.839,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0009",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "3.5",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 149.5,
+       "page": 2,
+       "bottom": 172.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | For customers rated High under section 6, the Bank lowers the threshold in clause 3.2(a) to 10% or more, as a risk-based measure that goes beyond the minimum regional definitions.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.695,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-CDD-PRO@3.2#0015",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "4.6",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 531.8,
+       "top": 505.5,
+       "page": 2,
+       "bottom": 555.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Core CDD measures | For legal persons, trusts and similar arrangements, take reasonable measures to understand and document the ownership and control structure, including every intermediate layer between the customer and its beneficial owners. Structures with three or more layers, or involving trusts, nominee shareholders or bearer shares, are escalated to Financial Crime Compliance for advice before approval.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.584,
+     "extras": []
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "BENEFICIAL_OWNER",
+     "name_en": "Beneficial Owner",
+     "name_zh": "受益所有人",
+     "definition_en": "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     "definition_zh": "最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#3.2"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "集团统一门槛为持股或表决权 25% 及以上，各地区在此基础上执行；英国本地法规为\"超过 25%\"，集团标准更严故予适用[1]。",
+    "美国：受益所有权规则要求按 25% 持股门槛收集受益所有人信息，不因客户风险状况而变，部分豁免或非法人客户定义内的主体除外[2]。",
+    "英国：本地定义为持股或表决权超过 25%，或以其他方式控制该法人的个人；实务中按集团 25% 及以上执行[1]。",
+    "香港：现行资料未覆盖香港的受益所有人持股门槛，可通过政策咨询向金融犯罪合规确认。",
+    "注意：自 2027-02-01 起，高风险客户门槛将调整为 10% 及以上（待生效）[S1]；生效后按更低门槛执行并将复杂结构上报金融犯罪合规[3]。"
+   ],
+   "summary": "美英均落在 25% 水平且以更严的集团 25% 及以上为准，香港门槛需另行确认，高风险客户 2027-02-01 起降至 10%。",
+   "followups": [
+    "高风险客户 10% 门槛生效前如何过渡？",
+    "无股本公司如何识别受益所有人？"
+   ],
+   "cited": [
+    1,
+    2,
+    3
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "客户有代名股东，若评为高风险，多久复审一次？": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 4,
+   "steps": {
+    "expanded_query": [
+     "customer with nominee shareholder rated high risk how often periodic review frequency banking compliance"
+    ],
+    "query_terms": [
+     "nominee",
+     "shareholder",
+     "arrangement",
+     "customer",
+     "rated",
+     "high",
+     "risk",
+     "often",
+     "periodic",
+     "review",
+     "frequency",
+     "banking"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 4
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-REV-REC@1.3#0003",
+     "version_id": "INT-REV-REC@1.3",
+     "asset_id": "INT-REV-REC",
+     "title_en": "Customer Records Periodic Review and Record-Keeping Standard",
+     "title_zh": "客户资料定期复审与记录保存标准",
+     "version_number": "1.3",
+     "clause_no": "2.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 528.5,
+       "top": 473.5,
+       "page": 1,
+       "bottom": 496.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Periodic review | Review frequency by customer risk rating: High, every 12 months; Medium, every 24 months; Low, every 36 months.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-07",
+     "score": 0.961,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-EDD-STD@2.1#0003",
+     "version_id": "INT-EDD-STD@2.1",
+     "asset_id": "INT-EDD-STD",
+     "title_en": "High-Risk Customer Enhanced Due Diligence Standard",
+     "title_zh": "高风险客户强化尽调标准",
+     "version_number": "2.1",
+     "clause_no": "2.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 536.1,
+       "top": 438.0,
+       "page": 1,
+       "bottom": 488.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Higher-risk factors | Customer factors: the business relationship is conducted in unusual circumstances; the customer is a legal person or arrangement used to hold personal assets; nominee shareholders or bearer shares are present; the business is cash intensive; or the corporate structure is unusual or excessively complex for the nature of the business.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-01-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-27",
+     "score": 0.772,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0210",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 33",
+     "page": 60,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 131.2,
+       "page": 60,
+       "bottom": 362.8,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "(6) When assessing whether there is a high risk of money laundering or terrorist financing in a particular situation, and the extent of the measures which should be taken to manage and mitigate that risk, relevant persons must take account of risk factors including, among other things— (a) customer risk factors, including whether— (i)the business relationship is conducted in unusual circumstances; (ii)the customer is resident in a geographical area of high risk (see sub-paragraph (c)); (iii)the customer is a legal person or legal arrangement that is a vehicle for holding personal assets; (iv)the customer is a company that has nominee shareholders or shares in bearer form; (v)the customer is a business that is cash intensive; (vi)the corporate structure of the customer is unusual or excessively complex given the nature of the company's business; [ F193 (vii)the customer is the beneficiary of a life insurance policy; (viii)the customer is a third country national who is applying for residence rights in or citizenship of [ F194 a state ] in exchange for transfers of capital, purchase of a property, government bonds or investment in corporate entities in [ F195 that state ] ; ]",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.709,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "INT-EDD-STD@2.1#0006",
+     "version_id": "INT-EDD-STD@2.1",
+     "asset_id": "INT-EDD-STD",
+     "title_en": "High-Risk Customer Enhanced Due Diligence Standard",
+     "title_zh": "高风险客户强化尽调标准",
+     "version_number": "2.1",
+     "clause_no": "2.4",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 519.0,
+       "top": 646.5,
+       "page": 1,
+       "bottom": 669.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Higher-risk factors | The presence of one factor does not automatically make a customer High risk; the operations CDD centre records how the factors combine and whether they are mitigated.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-01-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-27",
+     "score": 0.682,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "INT-CDD-PRO@3.1#0017",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "6.2",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 501.0,
+       "page": 2,
+       "bottom": 537.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "6. Customer risk rating | A customer is rated High where one or more of the higher-risk factors listed in the High-Risk Customer Enhanced Due Diligence Standard (INT-EDD-STD) is present and is not mitigated. High-rated customers are subject to that Standard in addition to this Procedure.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.624,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "INT-EDD-STD@2.1#0004",
+     "version_id": "INT-EDD-STD@2.1",
+     "asset_id": "INT-EDD-STD",
+     "title_en": "High-Risk Customer Enhanced Due Diligence Standard",
+     "title_zh": "高风险客户强化尽调标准",
+     "version_number": "2.1",
+     "clause_no": "2.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 530.1,
+       "top": 526.0,
+       "page": 1,
+       "bottom": 549.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "2. Higher-risk factors | Geographic factors: the customer is resident in, or has material activity connected with, a jurisdiction that the Bank's country risk list rates High.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-01-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-11-27",
+     "score": 0.587,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0009",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "3.5",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 149.5,
+       "page": 2,
+       "bottom": 172.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Definitions | For customers rated High under section 6, the Bank lowers the threshold in clause 3.2(a) to 10% or more, as a risk-based measure that goes beyond the minimum regional definitions.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.486,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-CDD-PRO@3.2#0023",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "8.1",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 532.7,
+       "top": 288.5,
+       "page": 3,
+       "bottom": 325.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "8. Ongoing due diligence and updates | Customer records are reviewed on the cycle set by risk rating in INT-REV-REC and whenever a trigger event occurs, such as a change of ownership or control, a material change in activity, a possible match in sanctions or adverse media screening, or a doubt about information held.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.302,
+     "extras": []
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "NOMINEE_SHAREHOLDER",
+     "name_en": "Nominee Shareholder",
+     "name_zh": "代名股东",
+     "definition_en": "A person registered as shareholder on behalf of another person, the nominator, who may be the real owner.",
+     "definition_zh": "代表他人（指定人）登记为股东的人，指定人可能才是真正的所有人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CSN@1.0#3.3"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "评为高风险的客户须每 12 个月复审一次；中风险每 24 个月、低风险每 36 个月（《客户资料定期复审与记录保存标准》v1.3 第 2.2 条）[1]。",
+    "代名股东属客户类高风险因素（《高风险客户强化尽调标准》v2.1 第 2.1 条）[2]，其依据为英国 2017 年洗钱条例第 33(6)(a)(iv) 条[3]。",
+    "仅存在单一因素不自动构成高风险，运营客户尽职调查中心须记录各因素如何组合及是否已被缓释（同标准第 2.4 条）[4]。",
+    "高风险因素存在且未被缓释时评为高风险，并须在尽职调查程序之外额外适用该强化尽调标准（《客户尽职调查程序》v3.1 第 6.2 条）[5]。",
+    "注意：自 2027-02-01 起，复审除按风险等级周期外，遇所有权或控制权变更等触发事件亦须进行（待生效）[S2]。"
+   ],
+   "summary": "高风险客户每 12 个月复审一次，代名股东是高风险因素但不单独决定评级。",
+   "followups": [
+    "高风险客户还须采取哪些强化尽调措施？",
+    "哪些触发事件会引发周期外的提前复审？"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "信托的受益所有人包括哪些人？": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 5,
+   "steps": {
+    "expanded_query": [
+     "who are the beneficial owners of a trust beneficial ownership identification"
+    ],
+    "query_terms": [
+     "beneficial",
+     "owner",
+     "trust",
+     "express",
+     "owners",
+     "ownership",
+     "identification",
+     "beneficiaries",
+     "settlor",
+     "trustee"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 2
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "EXT-FATF-REC@2026-06#0739",
+     "version_id": "EXT-FATF-REC@2026-06",
+     "asset_id": "EXT-FATF-REC",
+     "title_en": "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation: The FATF Recommendations",
+     "title_zh": null,
+     "version_number": "2026-06",
+     "clause_no": null,
+     "page": 127,
+     "bbox": [
+      {
+       "x0": 73.2,
+       "x1": 551.5,
+       "top": 231.8,
+       "page": 127,
+       "bottom": 338.6,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "In the context of legal arrangements, beneficial owner includes: (i) the settlor(s); (ii) the trustee(s); (iii) the protector(s) (if any); (iv) each beneficiary, or where applicable, the class of beneficiaries and objects of a power; and (v) any other natural person(s) exercising ultimate effective control over the arrangement. In the case of a legal arrangement similar to an express trust, beneficial owner refers to the natural person(s) holding an equivalent position to those referred above. When the trustee and any other party to the legal arrangement is a legal person, the beneficial owner of that legal person should be identified. Beneficiaries",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "STANDARD_SETTER",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2026-06-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Financial Action Task Force (FATF)",
+     "last_review_date": null,
+     "score": 0.993,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-UK-SUP@2.0#0006",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 513.8,
+       "top": 646.5,
+       "page": 1,
+       "bottom": 683.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | For a trust, the beneficial owners are the settlor, the trustees, the beneficiaries or, where they are not yet determined, the class of persons in whose main interest the trust is set up, and any individual who has control over the trust.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 0.992,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0036",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 6",
+     "page": 11,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 330.8,
+       "page": 11,
+       "bottom": 593.3,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "6. —(1) In these Regulations, “beneficial owner”, in relation to a trust, means each of the following— (a) the settlor; (b) the trustees; (c) the beneficiaries; (d) where the individuals (or some of the individuals) benefiting from the trust have not been determined, the class of persons in whose main interest the trust is set up, or operates; (e) any individual who has control over the trust. (2) In paragraph (1)(e), “control” means a power (whether exercisable alone, jointly with another person or with the consent of another person) under the trust instrument or by law to— (a) dispose of, advance, lend, invest, pay or apply trust property; (b) vary or terminate the trust; (c) add or remove a person as a beneficiary or to or from a class of beneficiaries; (d) appoint or remove trustees or give another individual control over the trust; (e) direct, withhold consent to or veto the exercise of a power mentioned in sub-paragraphs (a) to (d). (3) In these Regulations, “beneficial owner”, in relation to a foundation or other legal arrangement similar to a trust, means those individuals who hold equivalent or similar positions to those set out",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.977,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-HK-HKMA-AML@2023-05#0126",
+     "version_id": "EXT-HK-HKMA-AML@2023-05",
+     "asset_id": "EXT-HK-HKMA-AML",
+     "title_en": "Guideline on Anti-Money Laundering and Counter-Financing of Terrorism (For Authorized Institutions)",
+     "title_zh": null,
+     "version_number": "2023-05",
+     "clause_no": "para. 4.4.10",
+     "page": 28,
+     "bbox": [
+      {
+       "x0": 62.2,
+       "x1": 533.2,
+       "top": 195.8,
+       "page": 28,
+       "bottom": 332.2,
+       "page_h": 841.92,
+       "page_w": 595.32
+      }
+     ],
+     "text": "s.1, Sch. 2 4.4.10 The AMLO defines the beneficial owner, in relation to a trust as: (a) a beneficiary or a class of beneficiaries of the trust entitled to a vested interest in the trust property, whether the interest is in possession or in remainder or reversion and whether it is defeasible or not; (b) the settlor of the trust; (c) the trustee of the trust; (d) a protector or enforcer of the trust; or (e) an individual who has ultimate control over the trust.",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "HK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2023-06-01",
+     "supersedes": "EXT-HK-HKMA-AML@2018-10",
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Hong Kong Monetary Authority (HKMA)",
+     "last_review_date": null,
+     "score": 0.985,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "EXT-US-FFIEC-BO@2018-05-05#0009",
+     "version_id": "EXT-US-FFIEC-BO@2018-05-05",
+     "asset_id": "EXT-US-FFIEC-BO",
+     "title_en": "FFIEC BSA/AML Examination Manual: Beneficial Ownership Requirements for Legal Entity Customers, Overview",
+     "title_zh": null,
+     "version_number": "2018-05-05",
+     "clause_no": null,
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 539.4,
+       "top": 152.6,
+       "page": 2,
+       "bottom": 261.3,
+       "page_h": 792.0,
+       "page_w": 612.0
+      }
+     ],
+     "text": "Under the ownership prong, a beneficial owner is each individual, if any , who, directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, owns 25 percent or more of the equity interests of a legal entity customer. 4 If a trust owns directly or indirectly, through any contract, arrangement, understanding, relationship or otherwise, 25 percent or more of the equity interests of a legal entity customer, the beneficial owner is the trustee. 5 Identification of a beneficial owner under the ownership prong is not required if no individual owns 25 percent or more of a legal entity customer. Therefore, all legal entity customers will have a total of between one and five beneficial owner(s) – one individual under",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2018-05-05",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "Federal Financial Institutions Examination Council (FFIEC)",
+     "last_review_date": null,
+     "score": 0.965,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "INT-UK-SUP@2.0#0005",
+     "version_id": "INT-UK-SUP@2.0",
+     "asset_id": "INT-UK-SUP",
+     "title_en": "United Kingdom Regional Supplement to Customer Due Diligence",
+     "title_zh": "英国地区客户尽职调查补充规定",
+     "version_number": "2.0",
+     "clause_no": "3.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.0,
+       "top": 587.0,
+       "page": 1,
+       "bottom": 623.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "3. Beneficial owners | Under the UK Regulations a beneficial owner of a body corporate is an individual who owns or controls more than 25% of the shares or voting rights, or who otherwise controls it. The group threshold of 25% or more in INT-CDD-PRO is stricter and is applied.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2025-11-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2025-09-24",
+     "score": 0.961,
+     "extras": []
+    }
+   ],
+   "notices": [],
+   "terms": [
+    {
+     "term_id": "BENEFICIAL_OWNER",
+     "name_en": "Beneficial Owner",
+     "name_zh": "受益所有人",
+     "definition_en": "The natural person who ultimately owns or controls a customer. The group identifies anyone holding 25% or more and at least one control person.",
+     "definition_zh": "最终拥有或控制客户的自然人。本集团识别持有 25% 或以上权益的所有个人，并至少识别一名控制人。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-CDD-PRO@3.1#3.2"
+    },
+    {
+     "term_id": "TRUST",
+     "name_en": "Trust",
+     "name_zh": "信托",
+     "definition_en": "A legal arrangement in which a trustee holds assets for beneficiaries under terms set by a settlor.",
+     "definition_zh": "受托人按照委托人设定的条款为受益人持有资产的法律安排。",
+     "region": [
+      "ALL"
+     ],
+     "source_clause": "INT-BO-MAN@2.0#5.1"
+    }
+   ],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "集团口径：信托等法律安排的受益所有人包括委托人、受托人、保护人（如有）、受益人或受益人类别及权力对象，以及行使最终有效控制的自然人[1]。",
+    "若受托人或安排的其他参与方为法人，还应识别该法人的受益所有人；类似信托的安排按同等职位的自然人认定[1]。",
+    "英国：《英国地区客户尽职调查补充规定》v2.0 第3.2条为委托人、受托人、受益人（尚未确定时为其主要利益设立信托的人群类别）及控制信托的个人[2]，控制权定义见2017年反洗钱条例第6条[3]。",
+    "香港：《打击洗钱及恐怖分子资金筹集指引（认可机构适用）》v2023-05 第4.4.10段：享有既得利益的受益人或受益人类别、委托人、受托人、保护人或执行人、对信托有最终控制权的个人[4]。",
+    "美国：信托直接或间接持有法人客户25%或以上股权时，按所有权标准认定的受益所有人为受托人[5]。"
+   ],
+   "summary": "信托受益所有人涵盖委托人、受托人、受益人（或类别）、保护人及最终控制人，各地区表述略有差异。",
+   "followups": [
+    "英国条例中“控制信托”具体指哪些权力？",
+    "受托人为公司时如何穿透识别其受益所有人？"
+   ],
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "reason": null,
+   "closing": false
+  },
+  "现在还能按远程开户临时措施用视频方式开户吗？": {
+   "as_of": "2026-12-20",
+   "compare_date": null,
+   "regions": [],
+   "mode": "CURRENT",
+   "outside_access": 0,
+   "retrieved": 4,
+   "steps": {
+    "expanded_query": [
+     "Can bank accounts still be opened via video under temporary remote account opening measures?"
+    ],
+    "query_terms": [
+     "bank",
+     "accounts",
+     "still",
+     "opened",
+     "via",
+     "video",
+     "temporary",
+     "remote",
+     "account",
+     "opening",
+     "measures",
+     "verification"
+    ],
+    "by_source": {
+     "keyword": 6,
+     "vector": 6,
+     "graph": 0
+    },
+    "reranked": 6
+   },
+   "evidence": [
+    {
+     "ref": "1",
+     "chunk_id": "INT-CDD-PRO@3.1#0020",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "7.2",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 516.3,
+       "top": 702.5,
+       "page": 2,
+       "bottom": 725.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "7. Customers not physically present | These measures replace the Temporary Remote Onboarding Measures (INT-REMOTE), which expire on 2026-04-30.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.858,
+     "extras": []
+    },
+    {
+     "ref": "2",
+     "chunk_id": "INT-FAQ@1.0#0008",
+     "version_id": "INT-FAQ@1.0",
+     "asset_id": "INT-FAQ",
+     "title_en": "Customer Due Diligence Frequently Asked Questions",
+     "title_zh": "客户尽调常见问答",
+     "version_number": "1.0",
+     "clause_no": "4.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 534.9,
+       "top": 706.5,
+       "page": 1,
+       "bottom": 743.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Remote customers | Question: The customer cannot attend a branch. Can we still open the account? Answer: Yes, if the customer is not otherwise High risk. Apply at least one of the additional measures in section 7 of the Procedure. The former Temporary Remote Onboarding Measures (INT-REMOTE) no longer apply.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "ADVISORY_RECORD",
+     "asset_type": "FAQ",
+     "effective_date": "2026-12-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-26",
+     "score": 0.977,
+     "extras": []
+    },
+    {
+     "ref": "3",
+     "chunk_id": "INT-CDD-PRO@3.1#0014",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "5.1",
+     "page": 2,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 532.3,
+       "top": 369.0,
+       "page": 2,
+       "bottom": 392.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "5. Timing of verification | Verification of the customer and its beneficial owners must be completed before the account is opened or the first transaction is carried out.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.627,
+     "extras": []
+    },
+    {
+     "ref": "4",
+     "chunk_id": "EXT-UK-MLR-2017@2026-07-03#0183",
+     "version_id": "EXT-UK-MLR-2017@2026-07-03",
+     "asset_id": "EXT-UK-MLR-2017",
+     "title_en": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+     "title_zh": null,
+     "version_number": "2026-07-03",
+     "clause_no": "reg. 30",
+     "page": 52,
+     "bbox": [
+      {
+       "x0": 90.0,
+       "x1": 505.3,
+       "top": 611.1,
+       "page": 52,
+       "bottom": 765.6,
+       "page_h": 841.89,
+       "page_w": 595.276
+      }
+     ],
+     "text": "[ F163 Insolvent bank customers 30ZA. —(1) Subject to paragraphs (2) and (3), a credit institution may permit an insolvent bank customer to open an account and transact from it before completing customer due diligence measures. (2) Before permitting an insolvent bank customer to open an account and transact from it under paragraph (1), the credit institution must— (a) identify the customer in accordance with regulation 28(2)(a); and (b) where applicable, identify a person purporting to act on the customer’s behalf and verify that such person is authorised so to act in accordance with regulation 28(10)(a) and (b). (3) After permitting an insolvent bank customer to open an account and transact from it under paragraph (1), the credit institution must—",
+     "classification": "PUBLIC",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "UK"
+     ],
+     "source_type": "REGULATOR",
+     "asset_type": "EXTERNAL_REGULATION",
+     "effective_date": "2017-06-26",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": "UK Government (legislation.gov.uk)",
+     "last_review_date": null,
+     "score": 0.398,
+     "extras": []
+    },
+    {
+     "ref": "5",
+     "chunk_id": "INT-CDD-PRO@3.1#0022",
+     "version_id": "INT-CDD-PRO@3.1",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.1",
+     "clause_no": "9.1",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 537.1,
+       "top": 100.5,
+       "page": 3,
+       "bottom": 137.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "9. Inability to complete CDD | Where the Bank cannot apply the measures in section 4, it must not open the account or carry out the transaction, must terminate any existing relationship in line with the exit process, and must consider whether an internal suspicion report is required.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2026-04-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-03-03",
+     "score": 0.357,
+     "extras": []
+    },
+    {
+     "ref": "6",
+     "chunk_id": "INT-US-SUP@1.2#0007",
+     "version_id": "INT-US-SUP@1.2",
+     "asset_id": "INT-US-SUP",
+     "title_en": "United States Regional Supplement to Customer Due Diligence",
+     "title_zh": "美国地区客户尽职调查补充规定",
+     "version_number": "1.2",
+     "clause_no": "4.2",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 519.1,
+       "top": 689.5,
+       "page": 1,
+       "bottom": 712.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Certification | The Bank may rely on the information supplied by the individual opening the account, unless staff know of facts that would reasonably call its reliability into question.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EFFECTIVE",
+     "region": [
+      "US"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "STANDARD",
+     "effective_date": "2026-02-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-01-05",
+     "score": 0.262,
+     "extras": []
+    }
+   ],
+   "notices": [
+    {
+     "ref": "S1",
+     "chunk_id": "INT-CDD-PRO@3.2#0021",
+     "version_id": "INT-CDD-PRO@3.2",
+     "asset_id": "INT-CDD-PRO",
+     "title_en": "Customer Due Diligence Procedure",
+     "title_zh": "客户尽职调查程序",
+     "version_number": "3.2",
+     "clause_no": "7.1",
+     "page": 3,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 538.3,
+       "top": 145.5,
+       "page": 3,
+       "bottom": 195.5,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "7. Customers not physically present | Where a customer is not physically present for identification, the Bank applies at least one additional measure: (a) verification against an additional independent document or data source not previously used; (b) supplementary checks on the information provided; or (c) a first payment through an account in the customer's own name at a regulated institution.",
+     "classification": "GENERAL",
+     "lifecycle_status": "PENDING_EFFECTIVE",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2027-02-01",
+     "supersedes": "INT-CDD-PRO@3.1",
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2026-11-19",
+     "score": 0.197,
+     "extras": []
+    },
+    {
+     "ref": "S2",
+     "chunk_id": "INT-REMOTE@1.0#0004",
+     "version_id": "INT-REMOTE@1.0",
+     "asset_id": "INT-REMOTE",
+     "title_en": "Temporary Remote Onboarding Measures",
+     "title_zh": "临时远程开户措施",
+     "version_number": "1.0",
+     "clause_no": "4.1",
+     "page": 1,
+     "bbox": [
+      {
+       "x0": 57.0,
+       "x1": 525.4,
+       "top": 542.0,
+       "page": 1,
+       "bottom": 592.0,
+       "page_h": 841.8898,
+       "page_w": 595.2756
+      }
+     ],
+     "text": "4. Additional measures | Because the customer is not physically present for identification, at least one additional measure is applied: verification against an independent data source not previously used, supplementary checks on the information obtained, or a first payment from an account in the customer's own name at a regulated institution.",
+     "classification": "GENERAL",
+     "lifecycle_status": "EXPIRED",
+     "region": [
+      "ALL"
+     ],
+     "source_type": "INTERNAL",
+     "asset_type": "PROCEDURE",
+     "effective_date": "2024-10-01",
+     "supersedes": null,
+     "owner_dept": "RC_FCC",
+     "issuing_body": null,
+     "last_review_date": "2024-09-13",
+     "score": 0.619,
+     "extras": []
+    }
+   ],
+   "terms": [],
+   "catalogue": [],
+   "intent": "POLICY_QUESTION",
+   "refused": false,
+   "points": [
+    "不能再按临时措施办理：《临时远程开户措施》v1.0 已于 2026-04-30 到期，由《客户尽职调查程序》v3.1 第 7 章替代 [S2][1]。",
+    "客户无法到网点仍可开户，前提是不属于高风险，并至少采用第 7 章的一项额外措施（《客户尽调常见问答》v1.0 第 4.1 条）[2]。",
+    "客户及受益所有人的身份核实须在开户或首笔交易发生前完成（《客户尽职调查程序》v3.1 第 5.1 条）[3]。",
+    "视频方式是否算作可接受的核实/额外措施，现行资料未涵盖；可通过政策咨询向金融犯罪合规部确认。",
+    "注意：自 2027-02-01 起，非面对面开户的额外措施将明确为独立文件或数据源核验、补充核查、或本人名下受监管机构账户首笔付款（待生效）[S1]。"
+   ],
+   "summary": "临时远程开户措施已到期，远程开户须改按《客户尽职调查程序》v3.1 第 7 章执行。",
+   "followups": [
+    "第 7 章的额外措施具体有哪些？",
+    "高风险客户能否远程开户？"
+   ],
+   "cited": [
+    1,
+    2,
+    3
+   ],
+   "reason": null,
+   "closing": false
+  }
+ }
+}

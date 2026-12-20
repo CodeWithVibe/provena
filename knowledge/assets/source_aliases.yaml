@@ -1,0 +1,24 @@
+# How users name sources in questions (personal project simulation). When a question names a source, retrieval also
+# searches inside it, including versions that are not in force (shown as version notices).
+# Titles and registry short names are matched automatically; list only additional phrases here (lower case).
+aliases:
+  EXT-FATF-REC: [fatf recommendation, "fatf r.", fatf 建议]
+  EXT-FATF-BO-LP: [fatf guidance on beneficial ownership of legal persons, fatf guidance on legal persons]
+  EXT-FATF-BO-LA: [fatf guidance on legal arrangements, fatf guidance on beneficial ownership of legal arrangements]
+  EXT-US-CFR-1010-230: [31 cfr, "1010.230", fincen cdd rule, beneficial ownership rule]
+  EXT-US-FFIEC-CDD: [ffiec manual, ffiec cdd, ffiec]
+  EXT-US-FFIEC-BO: [ffiec beneficial ownership, certification form, ffiec]
+  EXT-UK-MLR-2017: [uk regulation, uk regulations, money laundering regulations, mlr, 英国法规, 英国反洗钱条例]
+  EXT-HK-HKMA-AML: [hkma, 香港金管局, 金管局]
+  INT-FCC-POL: [financial crime compliance policy, fcc policy, 金融犯罪合规政策]
+  INT-CDD-PRO: [cdd procedure, customer due diligence procedure, 客户尽调程序, 尽调程序]
+  INT-BO-MAN: [verification manual, bo manual, 受益所有人核实手册]
+  INT-CSN: [advisory note, 咨询意见, 二线意见]
+  INT-EDD-STD: [edd standard, enhanced due diligence standard, 强化尽调标准]
+  INT-US-SUP: [us supplement, 美国补充规定]
+  INT-UK-SUP: [uk supplement, 英国补充规定]
+  INT-HK-SCR: [screening procedure, hong kong screening, 香港筛查程序]
+  INT-REV-REC: [review and record, record keeping procedure, 复审与记录]
+  INT-REMOTE: [remote onboarding, video call, 远程开户, 视频开户]
+  INT-TRAIN: [training manual, aml training, 培训手册]
+  INT-FAQ: [cdd faq, 常见问答]

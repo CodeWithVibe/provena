@@ -1,0 +1,52 @@
+# Provena ontology v1.0: node and relationship types of the knowledge graph. Personal project simulation.
+# Layering: the ontology defines types; the graph (knowledge/graph_seed.yaml plus edges derived from the
+# catalogue) holds instances. FIBO alignment is given only where the correspondence is clear; other classes
+# are local to Provena and marked fibo: null.
+ontology_version: "1.0"
+fibo_base: https://spec.edmcouncil.org/fibo/ontology/
+
+classes:
+  # Knowledge layer: what the platform manages
+  Asset:          {zh: 知识资产, desc: "A governed document identity that persists across versions.", desc_zh: "受治理的文件身份，跨版本不变", fibo: null}
+  Version:        {zh: 版本, desc: "One version of an asset with its own lifecycle status and dates.", desc_zh: "资产的一个版本，有自己的生命周期状态和日期", fibo: null}
+  Clause:         {zh: 条款, desc: "A numbered provision of a version, with page coordinates.", desc_zh: "版本中的编号条款，含页面坐标", fibo: null}
+  ExternalSource: {zh: 外部资料, desc: "A public regulatory text admitted through the licence gate.", desc_zh: "经许可审查接入的公开监管文本", fibo: null}
+  Term:           {zh: 术语, desc: "A glossary concept with definition, region and source clause.", desc_zh: "术语表概念，含定义、地区和出处条款", fibo: null}
+  Department:     {zh: 部门, desc: "An owner or steward of assets.", desc_zh: "资产的负责方或维护方", fibo: null}
+  Region:         {zh: 地区, desc: "A jurisdiction scope used for filtering.", desc_zh: "用于过滤的司法辖区范围", fibo: FND/Law/Jurisdiction/Jurisdiction}
+  IssuingBody:    {zh: 发布机构, desc: "A regulator or standard setter publishing an external source.", desc_zh: "发布外部资料的监管机构或标准制定机构", fibo: FBC/FunctionalEntities/RegulatoryAgencies/RegulatoryAgency}
+  # Domain layer: the concepts the documents talk about (instances are Term nodes with a domain class)
+  Customer:       {zh: 客户, desc: "A party that has, or seeks, a business relationship.", desc_zh: "已建立或寻求建立业务关系的一方", fibo: null}
+  LegalPerson:    {zh: 法人, desc: "An entity other than a natural person.", desc_zh: "自然人以外的实体", fibo: BE/LegalEntities/LegalPersons/LegalPerson}
+  Trust:          {zh: 信托, desc: "A legal arrangement holding assets for beneficiaries.", desc_zh: "为受益人持有资产的法律安排", fibo: BE/Trusts/Trusts/Trust}
+  TrustRole:      {zh: 信托角色, desc: "Settlor, trustee, protector or beneficiary.", desc_zh: "委托人、受托人、保护人或受益人", fibo: null}
+  OwnershipConcept: {zh: 所有权概念, desc: "Beneficial ownership tests, thresholds and structures.", desc_zh: "受益所有权的判定标准、门槛与结构", fibo: null}
+  DueDiligenceMeasure: {zh: 尽调措施, desc: "A CDD or EDD measure.", desc_zh: "客户尽职调查或强化尽调措施", fibo: null}
+  RiskFactor:     {zh: 风险因素, desc: "A characteristic that raises financial crime risk.", desc_zh: "提高金融犯罪风险的特征", fibo: null}
+  ScreeningConcept: {zh: 筛查概念, desc: "Lists, matches and parties in sanctions screening.", desc_zh: "制裁筛查中的名单、匹配与相关方", fibo: null}
+  GovernanceConcept: {zh: 治理概念, desc: "Policy framework, roles, exceptions and records.", desc_zh: "政策框架、职责、例外与记录", fibo: null}
+
+relationships:
+  # Derived automatically from the catalogue (no manual entry)
+  HAS_VERSION:    {from: Asset, to: Version, zh: 有版本}
+  SUPERSEDES:     {from: Version, to: Version, zh: 取代}
+  HAS_CLAUSE:     {from: Version, to: Clause, zh: 含条款}
+  CHILD_OF:       {from: Asset, to: Asset, zh: 下位文件}
+  REFERS_TO:      {from: Asset, to: Asset, zh: 引用}
+  APPLIES_IN:     {from: Asset, to: Region, zh: 适用于}
+  OWNED_BY:       {from: Asset, to: Department, zh: 负责方}
+  STEWARDED_BY:   {from: Asset, to: Department, zh: 维护方}
+  BASED_ON:       {from: Clause, to: ExternalSource, zh: 依据, props: [locator, quote]}
+  ISSUED_BY:      {from: ExternalSource, to: IssuingBody, zh: 发布机构}
+  DEFINED_IN:     {from: Term, to: Clause, zh: 定义于}
+  MENTIONS:       {from: Clause, to: Term, zh: 提及}
+  # Curated in knowledge/graph_seed.yaml, each with a basis clause
+  VARIANT_OF:     {from: Term, to: Term, zh: 地区变体}
+  PART_OF:        {from: Term, to: Term, zh: 组成部分}
+  IS_A:           {from: Term, to: Term, zh: 属于}
+  ROLE_IN:        {from: Term, to: Term, zh: 角色}
+  TRIGGERS:       {from: Term, to: Term, zh: 触发}
+  REQUIRES:       {from: Term, to: Term, zh: 要求}
+  DETERMINES:     {from: Term, to: Term, zh: 决定}
+  LEADS_TO:       {from: Term, to: Term, zh: 导致}
+  APPLIES_TO:     {from: Term, to: Term, zh: 适用对象}
