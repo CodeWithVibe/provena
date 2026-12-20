@@ -123,12 +123,12 @@ Owns technical execution: ingestion, indexing, release and platform configuratio
 | Function | Where | Purpose |
 |---|---|---|
 | Bell | Top bar | Three kinds of notice: For me, Date reminders and Progress updates |
-| Messages | Top bar | Consultations and feedback from business units |
 | Request details | Platform lists | Progress bar with the current step and days spent; Field compare, Source compare and Work discussion open on the right |
 | Field correction | Request details | Request a correction to a field filled by another party; the owner makes the change |
 | Lifecycle calendar | Lifecycle management | Effective, expiry and review dates |
 | Language | Top bar | Switch between English and Chinese |
-| Help | Bottom left | Getting started, Common tasks, Data dictionary summary, About and Support |
+| Style | Top bar | Switch between Light and Dark |
+| Help | Bottom left | Getting started, Features, Build your own, About and Contact the author; content follows the current role |
 
 ---
 

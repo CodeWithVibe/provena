@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md) · [Back to the project home](../README.md)
 
-▶ **Watch first** (about 10 minutes): [01 Business units](../app/frontend/public/videos/provena-video1.mp4) · [02 Compliance](../app/frontend/public/videos/provena-video2.mp4) · [03 Knowledge operations](../app/frontend/public/videos/provena-video3.mp4) · [04 Tech and audit](../app/frontend/public/videos/provena-video4.mp4)
+▶ **Watch first** (about 10 minutes): [four demo videos on the project home](../README.md#demo-videos) — Business units · Compliance · Knowledge operations · Tech and audit
 
 ## Where to start
 

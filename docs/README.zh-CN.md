@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文** · [返回项目首页](../README.zh-CN.md)
 
-▶ **先看视频**（约 10 分钟）：[01 业务部门](../app/frontend/public/videos/provena-video1.mp4) · [02 合规治理](../app/frontend/public/videos/provena-video2.mp4) · [03 知识运营](../app/frontend/public/videos/provena-video3.mp4) · [04 技术与审计](../app/frontend/public/videos/provena-video4.mp4)
+▶ **先看视频**（约 10 分钟）：[项目首页的四段演示视频](../README.zh-CN.md#演示视频)——业务部门 · 合规治理 · 知识运营 · 技术与审计
 
 ## 从哪里开始
 
