@@ -26,12 +26,23 @@ Building a high-quality knowledge management system is the first task of any ent
 
 ## Demo videos
 
-Click a thumbnail to play. The interface is in English with English and Chinese subtitles.
+Press play to watch in the page. The interface is in English with English and Chinese subtitles.
 
-| | |
-|---|---|
-| [![01 Business units get answers they can trace](app/frontend/public/videos/poster1.jpg)](app/frontend/public/videos/provena-video1.mp4)<br>**01 · Business units get answers they can trace** · 2:09<br>Provenance, versions, regions, access and feedback | [![02 Compliance keeps knowledge governed](app/frontend/public/videos/poster2.jpg)](app/frontend/public/videos/provena-video2.mp4)<br>**02 · Compliance keeps knowledge governed** · 3:13<br>Lifecycle, cataloguing, acceptance, release and field changes |
-| [![03 Knowledge operations close every gap](app/frontend/public/videos/poster3.jpg)](app/frontend/public/videos/provena-video3.mp4)<br>**03 · Knowledge operations close every gap** · 2:00<br>Adoption metrics, knowledge quality, knowledge gaps and feedback | [![04 Built to be audited, end to end](app/frontend/public/videos/poster4.jpg)](app/frontend/public/videos/provena-video4.mp4)<br>**04 · Built to be audited, end to end** · 2:15<br>Parsing, indexing, release, retrieval evaluation and the audit log |
+**01 · Business units get answers they can trace** · 2:09<br>Provenance, versions, regions, access and feedback
+
+https://github.com/user-attachments/assets/826dd10c-5a7c-408c-b896-77c96a0d2be5
+
+**02 · Compliance keeps knowledge governed** · 3:13<br>Lifecycle, cataloguing, acceptance, release and field changes
+
+https://github.com/user-attachments/assets/15eb1437-bdef-42ef-9a39-28323d07e70c
+
+**03 · Knowledge operations close every gap** · 2:00<br>Adoption metrics, knowledge quality, knowledge gaps and feedback
+
+https://github.com/user-attachments/assets/07a2d1ba-45b5-40db-8360-d0167cb4ba00
+
+**04 · Built to be audited, end to end** · 2:15<br>Parsing, indexing, release, retrieval evaluation and the audit log
+
+https://github.com/user-attachments/assets/698ca8b2-8ec7-471a-a46b-7f38ab361b0d
 
 ## Highlights
 
@@ -113,7 +124,7 @@ More: [Architecture and evaluation](docs/architecture.md).
 ./app/start.sh
 ```
 
-3. Open http://127.0.0.1:15173 and sign in with one of the five demo accounts. Demo accounts need no password.
+3. Open `http://127.0.0.1:15173` and sign in with one of the five demo accounts. Demo accounts need no password.
 
 To use your own models and knowledge documents, see [Build your own assistant](docs/build-your-own.md).
 

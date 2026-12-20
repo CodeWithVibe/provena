@@ -8,7 +8,7 @@
 
 | Step | What to do |
 |---|---|
-| Start | Run the project as described on the [project home](../README.md#run-it-locally), then open http://127.0.0.1:15173 |
+| Start | Run the project as described on the [project home](../README.md#run-it-locally), then open `http://127.0.0.1:15173` |
 | Sign in | Choose one of the five demo accounts on the sign-in page; no password is needed |
 | Language | Switch between English and Chinese from the top bar; the whole application follows |
 | Sign out | Click the account name in the top bar and choose Sign out |

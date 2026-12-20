@@ -26,12 +26,23 @@
 
 ## 演示视频
 
-点击缩略图即可播放。软件界面为英文，配中英双语字幕。
+点击播放即可在页面内观看。软件界面为英文，配中英双语字幕。
 
-| | |
-|---|---|
-| [![01 业务部门：每个回答都有出处](app/frontend/public/videos/poster1.jpg)](app/frontend/public/videos/provena-video1.mp4)<br>**01 · 业务部门：每个回答都有出处** · 2:09<br>溯源、版本、地区、权限与反馈 | [![02 合规治理：知识管得好](app/frontend/public/videos/poster2.jpg)](app/frontend/public/videos/provena-video2.mp4)<br>**02 · 合规治理：知识管得好** · 3:13<br>生命周期、编目、验收、发布与字段变更 |
-| [![03 知识运营：补齐每一个缺口](app/frontend/public/videos/poster3.jpg)](app/frontend/public/videos/provena-video3.mp4)<br>**03 · 知识运营：补齐每一个缺口** · 2:00<br>推广指标、知识质量、知识缺口与反馈 | [![04 技术与审计：全程可审计](app/frontend/public/videos/poster4.jpg)](app/frontend/public/videos/provena-video4.mp4)<br>**04 · 技术与审计：全程可审计** · 2:15<br>解析与索引、发布、检索评估与审计日志 |
+**01 · 业务部门：每个回答都有出处** · 2:09<br>溯源、版本、地区、权限与反馈
+
+https://github.com/user-attachments/assets/826dd10c-5a7c-408c-b896-77c96a0d2be5
+
+**02 · 合规治理：知识管得好** · 3:13<br>生命周期、编目、验收、发布与字段变更
+
+https://github.com/user-attachments/assets/15eb1437-bdef-42ef-9a39-28323d07e70c
+
+**03 · 知识运营：补齐每一个缺口** · 2:00<br>推广指标、知识质量、知识缺口与反馈
+
+https://github.com/user-attachments/assets/07a2d1ba-45b5-40db-8360-d0167cb4ba00
+
+**04 · 技术与审计：全程可审计** · 2:15<br>解析与索引、发布、检索评估与审计日志
+
+https://github.com/user-attachments/assets/698ca8b2-8ec7-471a-a46b-7f38ab361b0d
 
 ## 亮点
 
@@ -113,7 +124,7 @@ flowchart TB
 ./app/start.sh
 ```
 
-3. 打开 http://127.0.0.1:15173，选择 5 个演示账号之一登录。演示账号无需密码。
+3. 打开 `http://127.0.0.1:15173`，选择 5 个演示账号之一登录。演示账号无需密码。
 
 如需使用自己的模型与知识文档，见[建立你的知识智能助手](docs/build-your-own.zh-CN.md)。
 
