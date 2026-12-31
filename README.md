@@ -65,41 +65,50 @@ https://github.com/user-attachments/assets/698ca8b2-8ec7-471a-a46b-7f38ab361b0d
 
 ```mermaid
 flowchart TB
-  subgraph A["① Answer loop · every question"]
+  subgraph OFF["Offline · Knowledge ingestion pipeline (on source change)"]
     direction LR
-    Q([Question]) --> I[Intent routing<br>query planning] --> F[Governance<br>filters] --> S[Hybrid search<br>keyword · vector · graph] --> R[RRF fusion<br>reranking] --> E{Evidence<br>check}
-    E -- sufficient --> ANS([Answer with clause citations])
-    E -- insufficient --> REF([Refusal and consultation hint])
-  end
-  subgraph G["③ Governance loop · every change"]
-    direction LR
-    FB[Feedback and<br>consultations] --> GAP[Knowledge gaps<br>and tickets] --> WF[Lifecycle workflow<br>request · catalogue · approve<br>ingest · accept · release] --> IDX[Parsing · clause chunking<br>vector index · graph]
-  end
-  subgraph V["② Evaluation loop · continuous measurement"]
-    direction LR
-    EV1[Retrieval evaluation<br>context recall · context precision<br>answer correctness · permission leaks] ~~~ EV2[Live monitoring<br>no-evidence rate · sources per question<br>answer time] ~~~ EV3[Knowledge quality<br>sampled accuracy · useful feedback] ~~~ EV4[Adoption<br>active users · first-contact resolution<br>consultation deflection]
+    A1["Source intake<br>new · revised"] --> A2["Metadata cataloguing<br>classification · licence<br>review and approval"] --> A3["Parsing and chunking<br>clause-level segments<br>metadata inheritance"] --> A4["Indexing<br>embeddings · full text<br>graph construction"] --> A5["Acceptance and release<br>retrievable upon release"]
   end
   subgraph KB["Knowledge base"]
     direction LR
-    PG[(PostgreSQL + pgvector<br>assets · versions · chunks<br>metadata · vector index)] ~~~ NEO[(Neo4j<br>ontology and knowledge graph)]
+    PG[("PostgreSQL + pgvector<br>assets · clauses<br>metadata · embeddings")] ~~~ NEO[("Neo4j<br>ontology<br>knowledge graph")]
   end
-  A -- feedback · unanswered · consultations --> G
-  A -- usage data --> V
-  V -- quality issues --> G
-  G -- new versions --> KB
-  V -- tuning --> KB
-  KB -- evidence --> A
-  classDef node fill:#ffffff,stroke:#9fb3cc,color:#1b2d4f
-  classDef ends fill:#eaf2fc,stroke:#5b8fd0,color:#1b2d4f
-  class I,F,S,R,FB,GAP,WF,IDX,EV1,EV2,EV3,EV4 node
-  class Q,ANS,REF ends
-  style A fill:#f6f9fd,stroke:#b9cbe3
-  style G fill:#f6fbf7,stroke:#bcd8c3
-  style V fill:#fdfaf4,stroke:#e2d2b0
-  style KB fill:#f7f7f8,stroke:#c9ccd1
+  subgraph ON["Online · Retrieval-augmented generation (per query)"]
+    direction TB
+    subgraph R1["Query understanding and retrieval"]
+      direction LR
+      Q(["User query"]) --> B1["Intent classification<br>off-topic handling"] --> B2["Query planning<br>term expansion<br>query decomposition"] --> B3["Governance pre-filtering<br>classification · licence<br>effective dates"] --> B4["Hybrid retrieval<br>keyword · vector · graph"]
+    end
+    subgraph R2["Evidence validation and grounded generation"]
+      direction LR
+      B5["RRF fusion and reranking<br>relevance scoring"] --> B6{"Evidence<br>sufficiency"}
+      B6 -- sufficient --> B7["Grounded generation<br>LLM · evidence only"] --> ANS(["Answer with<br>clause-level citations"])
+      B6 -- insufficient --> REF(["Decline to answer<br>suggest consultation"])
+    end
+    R1 --> R2
+  end
+  subgraph IMP["Continuous improvement"]
+    direction LR
+    C1["Evaluation and monitoring<br>retrieval evaluation<br>answer sampling"] --> C2["Knowledge gap review<br>unanswered · feedback<br>consultations"] --> C3["Change request<br>re-enters ingestion"]
+  end
+  OFF -- publish --> KB
+  KB -- retrieve --> ON
+  ON -- usage and feedback --> IMP
+  classDef off fill:#e9f6f1,stroke:#5aa88c,color:#123f33
+  classDef on fill:#eef0fc,stroke:#7f86d6,color:#262a63
+  classDef gray fill:#ffffff,stroke:#a9b0ba,color:#2b323c
+  class A1,A2,A3,A4,A5 off
+  class Q,B1,B2,B3,B4,B5,B6,B7,ANS on
+  class PG,NEO,REF,C1,C2,C3 gray
+  style OFF fill:#f8fcfa,stroke:#b9d9cc,color:#1b2d4f
+  style KB fill:#f7f7f8,stroke:#c9ccd1,color:#1b2d4f
+  style ON fill:#fafaff,stroke:#c6c9ec,color:#1b2d4f
+  style IMP fill:#f7f7f8,stroke:#c9ccd1,color:#1b2d4f
+  style R1 fill:#ffffff,stroke:#dcdef4,color:#4a4f8a
+  style R2 fill:#ffffff,stroke:#dcdef4,color:#4a4f8a
 ```
 
-Three loops keep the assistant improving. The **answer loop** plans, filters, runs hybrid search, fuses and reranks, and checks evidence before answering. The **evaluation loop** measures retrieval evaluation, live monitoring, knowledge quality and adoption, then tunes models, parsing and chunking. The **governance loop** turns feedback, gaps and quality issues into governed new knowledge. A daily job keeps lifecycle status current, and the audit log records all three loops.
+The system has an offline and an online part, joined by the knowledge base. **Offline ingestion** runs when a source is added or revised: metadata is catalogued and approved first, then the text is chunked by clause and indexed, and it becomes retrievable only after acceptance and release. **Online answering** runs for every query: query planning, governance pre-filtering, hybrid retrieval, reranking and an evidence check come before the answer is generated from the evidence. **Continuous improvement** measures retrieval evaluation, live monitoring, knowledge quality and adoption, and turns feedback and knowledge gaps into change requests that re-enter ingestion. A daily job keeps lifecycle status current, the audit log records every change, and each answer keeps its retrieval trace.
 
 | Layer | Technology |
 |---|---|

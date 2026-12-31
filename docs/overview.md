@@ -107,10 +107,10 @@ This gives technology audit and internal audit precise provenance. For any answe
 
 1. **Governance inside retrieval.** Access, licence, status, validity and region are mandatory conditions of every search, not interface filters.
 2. **The clause as the unit of evidence.** Sources are chunked by clause and chunks inherit asset metadata, so every answer can be checked and audited point by point.
-3. **Ontology-driven GraphRAG.** A versioned ontology and knowledge graph serve query expansion, graph search and answer explanation, giving agents structured context about the business.
+3. **Ontology-driven GraphRAG.** A versioned ontology and knowledge graph serve query expansion, graph retrieval and answer explanation, giving agents structured context about the business.
 4. **Knowledge in time.** Any question can be answered as of any date, with version differences and advance notice of pending changes.
 5. **Field-level accountability.** The data dictionary names the owner of each field, and corrections go through requests rather than direct edits.
-6. **Three loops.** The answer, governance and evaluation loops connect: feedback and gaps drive new knowledge, and evaluation drives model and chunking adjustments.
+6. **A closed improvement loop.** Offline ingestion, online answering and continuous improvement connect: feedback and gaps drive new knowledge into ingestion, and evaluation drives model and chunking adjustments.
 7. **AI measured by business outcomes.** Beyond retrieval metrics: first-contact resolution, consultation deflection, sampled accuracy and knowledge gaps.
 8. **Replaceable models.** Embedding, reranking, answer and helper models are set by purpose and can be switched or deployed on premises, with no lock-in to any provider.
 

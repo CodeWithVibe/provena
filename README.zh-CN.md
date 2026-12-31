@@ -65,41 +65,50 @@ https://github.com/user-attachments/assets/698ca8b2-8ec7-471a-a46b-7f38ab361b0d
 
 ```mermaid
 flowchart TB
-  subgraph A["① 回答回路 · 每一个问题"]
+  subgraph OFF["离线 · 知识入库（资料新增或更新时）"]
     direction LR
-    Q([提问]) --> I[意图识别<br>查询规划] --> F[治理过滤] --> S[混合检索<br>关键词 · 向量 · 图谱] --> R[RRF 融合<br>重排序] --> E{证据核验}
-    E -- 充分 --> ANS([带条款引用的回答])
-    E -- 不足 --> REF([拒答并提示转咨询])
-  end
-  subgraph G["③ 治理回路 · 每一次变更"]
-    direction LR
-    FB[反馈与咨询] --> GAP[知识缺口<br>与工单] --> WF[生命周期流程<br>申请 · 编目 · 批准<br>接入 · 验收 · 发布] --> IDX[解析 · 条款级切分<br>向量索引 · 图谱]
-  end
-  subgraph V["② 评估回路 · 持续度量"]
-    direction LR
-    EV1[检索评估<br>上下文召回率 · 上下文精确率<br>回答正确性 · 越权泄露] ~~~ EV2[线上监测<br>无依据率 · 每问资料数<br>回答耗时] ~~~ EV3[知识质量<br>抽检准确率 · 有用反馈率] ~~~ EV4[推广使用<br>活跃用户 · 首问解决率 · 咨询分流率]
+    A1["资料申请<br>新增 · 更新"] --> A2["元数据编目与批准<br>版本 · 密级 · 许可审查"] --> A3["解析切分<br>按条款 · 继承元数据"] --> A4["建立索引与图谱<br>向量化 · 全文索引 · 图谱"] --> A5["验收发布<br>发布后可检索"]
   end
   subgraph KB["知识库"]
     direction LR
-    PG[(PostgreSQL + pgvector<br>知识资产 · 版本 · 元数据<br>切分片段 · 向量索引)] ~~~ NEO[(Neo4j<br>本体与知识图谱)]
+    PG[("PostgreSQL + pgvector<br>资产 · 条款 · 元数据 · 向量")] ~~~ NEO[("Neo4j<br>本体 · 知识图谱")]
   end
-  A -- 反馈 · 未答出 · 咨询 --> G
-  A -- 使用数据 --> V
-  V -- 质量问题 --> G
-  G -- 新版本入库 --> KB
-  V -- 调优 --> KB
-  KB -- 证据 --> A
-  classDef node fill:#ffffff,stroke:#9fb3cc,color:#1b2d4f
-  classDef ends fill:#eaf2fc,stroke:#5b8fd0,color:#1b2d4f
-  class I,F,S,R,FB,GAP,WF,IDX,EV1,EV2,EV3,EV4 node
-  class Q,ANS,REF ends
-  style A fill:#f6f9fd,stroke:#b9cbe3
-  style G fill:#f6fbf7,stroke:#bcd8c3
-  style V fill:#fdfaf4,stroke:#e2d2b0
-  style KB fill:#f7f7f8,stroke:#c9ccd1
+  subgraph ON["在线 · 检索问答（用户每次提问时）"]
+    direction TB
+    subgraph R1["理解与检索"]
+      direction LR
+      Q(["用户提问"]) --> B1["意图识别<br>非业务直接回复"] --> B2["查询规划<br>术语扩充 · 拆分"] --> B3["治理过滤<br>密级 · 许可 · 时效"] --> B4["混合检索<br>关键词 · 向量 · 图谱"]
+    end
+    subgraph R2["核验与回答"]
+      direction LR
+      B5["融合重排<br>按相关度排序"] --> B6{"证据核验"}
+      B6 -- 充分 --> B7["大模型生成<br>仅依据证据"] --> ANS(["带条款引用的回答"])
+      B6 -- 不足 --> REF(["拒答并提示转咨询"])
+    end
+    R1 --> R2
+  end
+  subgraph IMP["持续改进"]
+    direction LR
+    C1["评估与监测<br>检索评估 · 抽检"] --> C2["知识缺口与工单<br>未答出 · 反馈 · 咨询"] --> C3["更新申请<br>回到离线入库"]
+  end
+  OFF -- 写入 --> KB
+  KB -- 取出证据 --> ON
+  ON -- 使用与反馈 --> IMP
+  classDef off fill:#e9f6f1,stroke:#5aa88c,color:#123f33
+  classDef on fill:#eef0fc,stroke:#7f86d6,color:#262a63
+  classDef gray fill:#ffffff,stroke:#a9b0ba,color:#2b323c
+  class A1,A2,A3,A4,A5 off
+  class Q,B1,B2,B3,B4,B5,B6,B7,ANS on
+  class PG,NEO,REF,C1,C2,C3 gray
+  style OFF fill:#f8fcfa,stroke:#b9d9cc,color:#1b2d4f
+  style KB fill:#f7f7f8,stroke:#c9ccd1,color:#1b2d4f
+  style ON fill:#fafaff,stroke:#c6c9ec,color:#1b2d4f
+  style IMP fill:#f7f7f8,stroke:#c9ccd1,color:#1b2d4f
+  style R1 fill:#ffffff,stroke:#dcdef4,color:#4a4f8a
+  style R2 fill:#ffffff,stroke:#dcdef4,color:#4a4f8a
 ```
 
-三个回路让助手持续进化。**回答回路**在作答前完成查询规划、治理过滤、混合检索、融合重排与证据核验；**评估回路**从检索评估、线上指标、知识质量与推广使用四个层面持续度量，并据此调整模型、解析与切分方法；**治理回路**把反馈、知识缺口与质量问题转化为受治理的新知识。每日任务自动更新生命周期状态，审计日志记录三个回路的全部过程。
+系统分为离线与在线两部分，以知识库衔接。**离线入库**在资料新增或更新时进行：先编目元数据并批准，再按条款切分、建立索引，验收发布后才可检索。**在线问答**在每次提问时进行：依次完成查询规划、治理过滤、混合检索、融合重排与证据核验，再依据证据生成回答。**持续改进**从检索评估、线上指标、知识质量与推广使用四个层面度量，把反馈与知识缺口转化为更新申请，重新进入离线入库。每日任务自动更新生命周期状态，审计日志记录每次变更，每个回答都保存检索过程。
 
 | 层 | 技术 |
 |---|---|

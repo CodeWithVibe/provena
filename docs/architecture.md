@@ -10,7 +10,7 @@
 |---|---|---|
 | Interfaces | React, TypeScript, Vite | Knowledge Assistant and Knowledge Management Platform; all text comes from the data dictionary |
 | Application service | FastAPI (Python) | Identity and access, lifecycle workflow, metadata and field ownership, evaluation, adoption and quality metrics, audit log |
-| Retrieval | Agentic retrieval pipeline | Intent routing, query planning, governance filters, hybrid search, fusion and reranking, evidence check |
+| Retrieval | Agentic retrieval pipeline | Intent classification, query planning, governance pre-filtering, hybrid retrieval, fusion and reranking, evidence sufficiency check |
 | Knowledge store | PostgreSQL with pgvector | Knowledge assets, versions, clauses, chunks, metadata, vector and full-text indexes, workflow and logs |
 | Graph | Neo4j | Ontology and knowledge graph |
 | Models | Configured by purpose | Embedding, reranking, answer and helper models |
@@ -31,14 +31,16 @@ Design principle: access is enforced in the back end, and the front end shows on
 
 ## 3. Agentic retrieval pipeline
 
+**Offline and online.** Cataloguing, parsing, chunking, embedding and indexing are completed offline, before any question is asked. The stages below run online for every query, because retrieval and reranking take the query itself as input.
+
 | Stage | Role |
 |---|---|
-| Intent routing | Separates policy questions from identity, small talk, help and out-of-scope questions; non-business questions get a direct reply, and repeated off-topic turns are closed politely |
+| Intent classification | Separates policy questions from identity, small talk, help and out-of-scope questions; non-business questions get a direct reply, and repeated off-topic turns are closed politely |
 | Query planning | Expands the query with standard terms and synonyms from the glossary; the helper model rewrites cross-language questions; region or version comparisons are split into sub-queries |
-| Governance filters | Classification, licence, lifecycle status, validity date and region are pre-retrieval conditions; material outside the user's access is only counted |
-| Hybrid search | Keyword search (full-text index), vector search (pgvector) and graph search (clauses linked to the query's terms and their one-hop neighbours) run in parallel |
+| Governance pre-filtering | Classification, licence, lifecycle status, validity date and region are pre-retrieval conditions; material outside the user's access is only counted |
+| Hybrid retrieval | Keyword search (full-text index), vector search (pgvector) and graph search (clauses linked to the query's terms and their one-hop neighbours) run in parallel |
 | Fusion and reranking | Reciprocal rank fusion (RRF) merges the three result lists; a reranking model then orders passages by relevance and keeps the most relevant |
-| Evidence check | Passages below a relevance threshold are not used as evidence; without sufficient evidence the assistant refuses and suggests a consultation |
+| Evidence sufficiency | Passages below a relevance threshold are not used as evidence; without sufficient evidence the assistant refuses and suggests a consultation |
 | Grounded generation | The answer model answers only from the given passages; citation numbers are renumbered in order of appearance; the question text is treated as data, not instructions |
 
 Every answer keeps its retrieval trace: the expanded query, hits per path, the reranked passages and the cited evidence, visible in the interface and the audit trail.
@@ -56,7 +58,9 @@ Where the correspondence is clear, the ontology is aligned with FIBO, the Financ
 
 **Where relations come from.** Has version, supersedes, has clause, refers to, applies in, owned by, based on, mentions and defined in are derived automatically from the catalogue. Domain relations such as variant of, part of, is a, triggers, requires, determines, leads to and applies to are curated, each with a basis clause.
 
-**Three uses.** Query expansion (standard terms and synonyms), graph search (clauses linked to a term's one-hop neighbours), and answer explanation (2D and 3D graph views).
+**How it is updated.** Vector and full-text indexes are updated as sources are ingested; the graph is rebuilt from the catalogue when the demo data is initialised or reset.
+
+**Three uses.** Query expansion (standard terms and synonyms), graph retrieval (clauses linked to a term's one-hop neighbours), and answer explanation (2D and 3D graph views).
 
 ## 5. Models
 
